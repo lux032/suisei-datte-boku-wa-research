@@ -1,0 +1,3396 @@
+{
+  "metadata": {
+    "project": "星街すいせい《だって僕は》Phase II 深度科研项目 — 研究组 E（日本现代文学与日语歌词精读）",
+    "work_title_jp": "だって僕は",
+    "artist_jp": "星街すいせい",
+    "youtube_id": "vPuFd6XJcM4",
+    "release_date": "2026-12-09",
+    "lyricists": [
+      "星街すいせい",
+      "TAKU INOUE"
+    ],
+    "composer": "TAKU INOUE",
+    "arrangers": [
+      "TAKU INOUE",
+      "永山ひろなお"
+    ],
+    "mv_lyric_designer": "Kazuhiro Niwa",
+    "methodology": {
+      "textual_basis": "基于 Phase I 三源校勘基线（4K MV 画面字幕 / Uta-Net・Oricon 出版文本 / 无损音频）重新独立逐字逐拍核校",
+      "direct_auditory_audit": "亲自逐段精听无损音频 research/audio/original_16bit.wav 全部四段窗口（00:17-01:01.5 / 01:00.5-01:57.5 / 01:56-02:54 / 02:52-04:00），逐拍核验咬字、い抜き省略、停顿呼吸、重音与元音共鸣",
+      "visual_manuscript_audit": "直接检视 4K 裁切帧 00:27.80-00:28.62（笔尖双线划改英文手稿），实证字迹为 '...olding open' / 'There were too...'，严守证据分级红线",
+      "epistemic_grading_standard": "S/A级=一手文本或官方访谈确证；B/C级=强结构互文或有依据之阐释假说；D级/排除=日本文化一般共性或原型巧合，严禁牵强宣称直接致敬"
+    },
+    "script_statistics": {
+      "lexical_lines": 40,
+      "non_lexical_vocalizations": 2,
+      "total_annotated_units": 42,
+      "total_script_characters_excl_punct_space": 427,
+      "kanji_count": 108,
+      "kanji_ratio_pct": 25.29,
+      "hiragana_count": 319,
+      "hiragana_ratio_pct": 74.71,
+      "katakana_count": 0,
+      "katakana_ratio_pct": 0.0,
+      "latin_count": 0,
+      "latin_ratio_pct": 0.0,
+      "first_person_boku_count": 2,
+      "first_person_boku_first_appearance_s": 141.8,
+      "second_person_kimi_count": 0,
+      "punctuation_inventory": {
+        "question_mark_fullwidth": 3,
+        "japanese_corner_brackets": "「らしい」(L26)",
+        "western_double_quotes": "“大切なもの”(L30)"
+      }
+    }
+  },
+  "phase1_corrections_from_direct_auditory_audit": [
+    {
+      "id": "CORR-E01",
+      "line_ref": "L07 (00:52-00:53)",
+      "phase1_claim": "sung_phonetic_kana 记作『ほしがひとつほおをぬらした』（现代口语读音『ほお』）",
+      "group_e_verified_finding": "亲自精听 original_16bit.wav 确证星街清晰发出第二个送气辅音『ほ・ほ・を』（古典抒情歌词读音『ほほ』），既避免『ho-o-o』三连元音浑浊，又在全曲首个强混爆发点提供清晰起振",
+      "evidence_tier": "S（无损音频直接实听核验）"
+    },
+    {
+      "id": "CORR-E02",
+      "line_ref": "L15 vs L16 (01:36-01:46)",
+      "phase1_claim": "将 L15『迷っている』与 L16『探している』一并标为缩约『まよってる / さがしてる』，且 L15 音拍数记为 14",
+      "group_e_verified_finding": "亲自精听 original_16bit.wav 确证两句存在精密的【非对称省略】：L15 清晰完整唱出全部六拍『ま・よっ・て・い・る』（未省『い』！反而句首『もう』在快拍上压缩近一拍，产生『あれからも／あれからもう』听觉双关）；唯有 L16 真实发生い抜き缩约，唱作五拍『さ・が・し・て・る』（书面17拍→实唱16拍），形成“迷茫沉滞（ている）× 搜寻律动（てる）”的声学语义反差！",
+      "evidence_tier": "S（无损音频直接实听核验）"
+    },
+    {
+      "id": "CORR-E03",
+      "line_ref": "L04 (00:36-00:38)",
+      "phase1_claim": "仅笼统描述为『gentle downward phrasing ending in soft sigh-like だったな』",
+      "group_e_verified_finding": "实听发现词内跨拍断句：『立ち止まりそうだっ』后出现明显节拍悬停，随后飘浮轻吐『たな』，以词干断裂直接听觉模拟『立ち止まる（差点停步）』的顿挫感",
+      "evidence_tier": "S（无损音频直接实听核验）"
+    },
+    {
+      "id": "CORR-E04",
+      "line_ref": "L26 (02:22-02:23)",
+      "phase1_claim": "未记录『僕だけの』与『「らしい」』之间的声学停顿",
+      "group_e_verified_finding": "实听发现在『僕だけの』与『「らしい」』间刻意插入长达 ~1.0 秒的戏剧休止，以时间留白物理唱出“有声日式钩括号”",
+      "evidence_tier": "S（无损音频直接实听核验）"
+    },
+    {
+      "id": "CORR-E05",
+      "line_ref": "L40 (03:20-03:27)",
+      "phase1_claim": "记录了 7.2s 全句时长与 C5 强混，未点破延音落点的语法反讽",
+      "group_e_verified_finding": "实听确证全曲最辉煌、长达 ~3.5 秒（03:23.8-03:27.4）的巅峰延音并非落在『僕』或『星』上，而是倾注在原因助词『ら』（だから）上——将全曲最强声能托举在“之所以如此的理由”本身！",
+      "evidence_tier": "S（无损音频直接实听核验）"
+    },
+    {
+      "id": "CORR-E06",
+      "line_ref": "L12 / L36 mora count typo",
+      "phase1_claim": "Phase 1 的 vocal_note 文本误写为『22 morae』，而同条目的 mora_count 字段写为 21",
+      "group_e_verified_finding": "逐拍精确核验：な-い-ま-ぜ-の-か-ん-じょ-う-で-な-に-か-を-つ-か-も-う-と-し-て = 严格 21 音拍",
+      "evidence_tier": "S（音拍程序精确校验）"
+    }
+  ],
+  "core_pragmatic_studies": {
+    "datte_five_pragmatic_spectrum": [
+      {
+        "function": "1. 辩解（言い訳）",
+        "typical_jp_usage": "面对指责或落差时的防御性托词（例：だって仕方なかったんだもん）",
+        "role_in_song": "作为底色微弱残存，赋予『だって僕は星だから』一丝不完美的凡人血肉与自我保护后的坦诚，使其绝不显得高傲自大"
+      },
+      {
+        "function": "2. 撒娇（甘え）",
+        "typical_jp_usage": "向亲密信赖对象展示任性或寻求体谅（例：だって会いたかったんだもん）",
+        "role_in_song": "微弱回响于与粉丝/昔日自己的亲密互信之中，与L31-32『ねえ 聞いてよ』的亲近感暗通款曲"
+      },
+      {
+        "function": "3. 反驳/抗辩（反論・抗弁）",
+        "typical_jp_usage": "对质疑、否定或世俗框架的倔强顶撞（例：無理だよ→だってやってみないと！）",
+        "role_in_song": "核心动力层之一：对抗“月並みな正解”、对抗外界质疑虚拟歌手/偶像天花板、对抗“摔倒那么多次早就该退场”的世俗逻辑"
+      },
+      {
+        "function": "4. 自我确认（自己確認・自己説得）",
+        "typical_jp_usage": "动摇时向内心重申存在理由的信念定锚",
+        "role_in_song": "贯穿2021→2026的内在主轴：在迷茫与断轨之后，不再是对外炫耀，而是含泪确认自己为何依然站在这里"
+      },
+      {
+        "function": "5. 倒置因果说明（後置理由提示）",
+        "typical_jp_usage": "先陈述事实/行为A，再以『だってBだから』倒置补出根本原因",
+        "role_in_song": "构成本曲终极句法奇迹：与L38及L41形成【双向因果回环】：L38『まだここで歌ってる』←（倒置解释）L40『だって僕は星だから』→（顺接驱动）L41『まだここで歌ってる』！"
+      }
+    ],
+    "datte_subterranean_echo_chain": [
+      {
+        "line_id": 9,
+        "surface": "光っていたって",
+        "grammatical_category": "口語逆接譲歩接続助詞「〜たって（←てあっても）」",
+        "role": "首次埋入与『だって』同源的音韵回声"
+      },
+      {
+        "line_id": 17,
+        "surface": "何ができるかだって",
+        "grammatical_category": "句内取り立て副助詞「だって（＝さえも）」",
+        "role": "『だって』首次正文现身，却以自我贬抑的副助词形态潜伏"
+      },
+      {
+        "line_id": 27,
+        "surface": "光っていたって",
+        "grammatical_category": "口語逆接譲歩接続助詞",
+        "role": "落サビ私语回声"
+      },
+      {
+        "line_id": 33,
+        "surface": "光っていたって",
+        "grammatical_category": "口語逆接譲歩接続助詞",
+        "role": "终副歌晨曦回声"
+      },
+      {
+        "line_id": 40,
+        "surface": "だって僕は星だから",
+        "grammatical_category": "句首接続詞「だって」＋「だから」呼応",
+        "role": "延迟200.2秒彻底爆发，完成标题补全与语法升华"
+      }
+    ],
+    "five_functions_of_particle_de": [
+      {
+        "type": "断定助动词『だ』连用形中止法",
+        "examples": [
+          "L01 こんな午後で"
+        ],
+        "effect": "悬置开篇时空，令记忆如未完句缓缓淌开"
+      },
+      {
+        "type": "人数・孤立状态限定",
+        "examples": [
+          "L06 一人きりで"
+        ],
+        "effect": "凸显周围再无他人的绝对独处"
+      },
+      {
+        "type": "附带状况・情感手段",
+        "examples": [
+          "L12/L36 ないまぜの感情で"
+        ],
+        "effect": "先作情绪背景/工具，经L30『が』加冕后在L36升华为内在燃料"
+      },
+      {
+        "type": "时间临界点限定",
+        "examples": [
+          "L08 もう少しで夜"
+        ],
+        "effect": "定格黄昏滑向黑夜的最后临界刻度"
+      },
+      {
+        "type": "动作现场场所格",
+        "examples": [
+          "L14/L38/L41 まだここで歌ってる"
+        ],
+        "effect": "将宏大星辰锚定于此时此地的实体发声现场"
+      }
+    ],
+    "orthographic_poetics_highlights": [
+      {
+        "pair": "ひとつ (L07) vs 一つ (L10/28/34)",
+        "analysis": "全曲4次『ひとつ』，唯独眼泪之星用平假名柔化脆弱液态感，三次追寻之星全用汉字横画锚定坚定信念"
+      },
+      {
+        "pair": "分からなくて (L17) vs わかってる (L19)",
+        "analysis": "同词异写：L17汉字表客观理性上分不清能力边界，L19平假名表内心深处难以启齿却痛彻明了的情感自觉"
+      },
+      {
+        "pair": "宛てのない夜 (L16)",
+        "analysis": "不用『当て』而用书信收件人专用汉字『宛て』，听觉留存“漫无目的”、视觉叠加“无处投递的信/歌声”双关"
+      },
+      {
+        "pair": "ないまぜ (L12/30/36)",
+        "analysis": "避生僻汉字『綯い交ぜ』而取全平假名，以圆润连笔视觉化多股丝线拧绞难分且越拧越韧的物理触感"
+      },
+      {
+        "pair": "だからいまもここにいる (L21)",
+        "analysis": "全曲唯一长达11拍的全平假名句子（连『今』都卸去汉字），于摇滚高潮中呈现极致赤诚透明的肉身在场感"
+      },
+      {
+        "pair": "「らしい」(L26) vs “大切なもの”(L30)",
+        "analysis": "双套引号严密分工：日式单钩括号标示元语言反标签化自我定义，西式弯双引号标示跨文本（《Stellar Stellar》→《小王子》）直接引文"
+      }
+    ],
+    "literary_intertextuality_evidence_tiers": [
+      {
+        "tier": "Tier 1 — 明确引用 / 官方确证（S / A 级）",
+        "items": [
+          {
+            "source": "星街すいせい《Stellar Stellar》（2021，词：星街すいせい，曲：TAKU INOUE）",
+            "evidence": "官方采访（音楽ナタリー、BARKS、THE FIRST TIMES 等）明确宣告《だって僕は》为其5周年官方回应曲；直引原句『だって僕は星だから』、双引号明引『“大切なもの”』、回应『震えていた』『描いた』『そうだ』并彻底翻转『太陽なんていらない→朝阳白昼星』『星だった→まだここで歌ってる』。",
+            "grade": "S"
+          },
+          {
+            "source": "圣埃克苏佩里《小王子》（Le Petit Prince / 『星の王子さま』）→ 经由《Stellar Stellar》中介之二级确证互文",
+            "evidence": "2021年音楽ナタリー《Still Still Stellar》官方专访中，星街本人亲口证实创作《Stellar Stellar》2番Aメロ陷入瓶颈时精读《小王子》，从而写下『本当に大切なものは目に見えないみたいなんだ』（对应法语 L'essentiel est invisible pour les yeux. / 内藤濯『かんじんなことは、目には見えないんだよ』/ 河野万里子『いちばんたいせつなことは、目に見えない』）；2026年《だって僕は》在官方采访中明确以此句为起点回答“那份‘大切なもの’究竟是什么”，并在L30用西式双引号明引『“大切なもの”』。",
+            "grade": "A（一级源流确证 + 二级明引继承）"
+          },
+          {
+            "source": "星街すいせい《綺麗事》（2025，词曲：星街すいせい，编：TAKU INOUE）及《GHOST》（2021）等自作曲谱系",
+            "evidence": "《綺麗事》『綺麗事を吐くその口が嫌いだから歌を歌うんだ』『カラーフィルターの奥で笑ってる』『今日も転げ落ちる』与本曲L20『綺麗な言葉じゃ足りないこと』、L18『少し張り付いた笑顔だった』、L13/37『幾度も転んだ』属同一创作者半年内连续主题演化；L32『聞いてよ』直接翻转《GHOST》『僕のこの声が聞こえてる？』。",
+            "grade": "A"
+          }
+        ]
+      },
+      {
+        "tier": "Tier 2 — 强结构互文可能 / 文化听觉底色（B / C 级）",
+        "items": [
+          {
+            "source": "《小王子》“五千朵玫瑰 vs 唯一被驯服的一朵”伦理结构",
+            "evidence": "官方未单点玫瑰典故，但因星街确证精读过《小王子》，其“多数外观相同者（何千）vs 唯有投入心血后独一无二的那一个（たった一つ）”结构与L09-10高度同构。",
+            "grade": "B/C"
+          },
+          {
+            "source": "BUMP OF CHICKEN（藤原基央：《天体観測》《銀河鉄道》《ray》）代际抒情范式",
+            "evidence": "星街公开为BUMP听众并多次翻唱其作品（背景确证）；藤原基央开创的“『僕』第一人称＋彗星/夜空＋拥抱痛苦而非消除痛苦（《ray》『あの痛みは忘れたって消えやしない』）＋穿越黑夜奔向晨光”构成2000–2020年代日本吉他摇滚/网络歌姬共享的代际诗学母语（非逐句直接致敬）。",
+            "grade": "B"
+          },
+          {
+            "source": "宫泽贤治《银河铁道之夜》视觉原型（严格限定于 MV 影像层面，剥离歌词文本！）",
+            "evidence": "歌词全文0次出现“列车/铁道/银河/车站”；MV中的星空古典列车与断轨站台激活了自《银河铁道之夜》经由松本零士《银河铁道999》沉淀为日本动画公共语法的“银河列车”原型（属导演涌元トモタカ/视觉侧的文化母题承继，无星街/TAKU INOUE明言致敬宫泽贤治的一手证言）。",
+            "grade": "B（仅限MV视觉原型）/ C（歌词中追问本质之结构平行）"
+          },
+          {
+            "source": "宫泽贤治《よだかの星》（夜鹰之星）结尾语法—存在论平行",
+            "evidence": "《よだかの星》名句结尾『そしてよだかの星は燃えつづけました……今でもまだ燃えています』与本曲L41『まだここで歌ってる』在“带着卑微伤痛化作星辰＋以『今でもまだ〜ている』持续现在时收尾”上高度同构，但无一手致敬证据，严格定为结构平行。",
+            "grade": "C"
+          },
+          {
+            "source": "MV 00:28 金笔双线划去英文手稿（'...olding open / There were too...'）的“弃用外来语诗学宣言”假说",
+            "evidence": "画面事实经4K裁切确证（S级视觉事实），但将其阐释为对应0%外来语歌词的“修辞减法宣言”并无导演/词人明言证实，须与“日本动画常见英文装饰道具惯例（B–C级）”并置呈报。",
+            "grade": "C"
+          }
+        ]
+      },
+      {
+        "tier": "Tier 3 — 日本文化一般共性 / 原型巧合（D 级或明确排除直接致敬）",
+        "items": [
+          {
+            "source": "宫泽贤治《星めぐりの歌》（星巡之歌）",
+            "evidence": "星座童谣列举与本曲极简内省诗学路径迥异，无文本或旋律证据，明确排除直接致敬。",
+            "grade": "D（排除直接致敬）"
+          },
+          {
+            "source": "中岛美雪《地上の星》《宙船》",
+            "evidence": "共享日语流行曲“星辰反尊卑隐喻”与“非柔弱女性主体”广义谱系，无直接引用或致敬证据，仅作日本流行歌词史坐标参照。",
+            "grade": "D（文化史类型对照）"
+          },
+          {
+            "source": "YOASOBI（《群青》《夜に駆ける》）与令和朝焼け/疾走系",
+            "evidence": "虽同属索尼 Echoes 厂牌且共享令和“黑夜奔向朝焼け”时代情绪，但本曲在语言策略上反而逆向弃绝英文潮词与高速小说化叙事，属同期生态对照而非垂直致敬。",
+            "grade": "C/D（同期生态对照，非致敬）"
+          },
+          {
+            "source": "日本近代抒情诗（中原中也、立原道造、萩原朔太郎）“街の果て/黄昏/独语”",
+            "evidence": "属日本近代诗歌百年沉淀的公共抒情词库与私小说底色，严禁牵强附会为单篇引用。",
+            "grade": "D（文化底层语汇，排除直接致敬）"
+          }
+        ]
+      }
+    ]
+  },
+  "lines": [
+    {
+      "line_id": 1,
+      "section": "Verse 1",
+      "audio_section_id": "S03",
+      "start_s": 18.5,
+      "end_s": 22.3,
+      "is_non_lexical": false,
+      "jp_text": "始まりはそうだ こんな午後で",
+      "mv_screen_text": "始まりはそうだ | こんな午後で (L/R split)",
+      "written_kana": "はじまりはそうだこんなごごで",
+      "verified_sung_kana": "はじまりはそうだこんなごごで",
+      "written_mora_count": 14,
+      "sung_mora_count": 14,
+      "mora_per_sec": 3.68,
+      "particles": [
+        {
+          "surface": "は",
+          "grammatical_role": "主題提示・係助詞",
+          "pragmatic_nuance": "将『始まり』确立为整首回望叙事的已知宏观主题（不带『が』的新信息突兀感，似翻开一本早就放在手边的日记）"
+        },
+        {
+          "surface": "で",
+          "grammatical_role": "断定助動詞「だ」連用形（中止法）",
+          "pragmatic_nuance": "非场所格助词，而是『こんな午後だ』的中止形；刻意不以句号终结，令开头悬浮在未完的追忆气息中，平滑衔接L02"
+        }
+      ],
+      "conjunctions": [],
+      "tense_aspect": {
+        "form": "無時制（中止法「で」+ 現在談話標識「そうだ」）",
+        "written_vs_sung_elision": "一致（無省略）",
+        "temporal_function": "由2026年“此刻”的叙述声音（そうだ）推开时间之门，将画面引向记忆中“这样一个午后”"
+      },
+      "verbs_transitivity": [
+        {
+          "lemma": "始まる",
+          "surface": "始まり（連用形名詞化）",
+          "transitivity": "自動詞（名詞化）",
+          "agency_note": "采用自动词名词化『始まり』而非他动词『始めたこと』，将起点写成一个自然发生、几乎不由意志掌控的时刻"
+        }
+      ],
+      "modality_sentence_final": {
+        "form": "挿入的確認「そうだ」＋中止形「で」",
+        "pragmatic_effect": "『そうだ』并非《Stellar Stellar》里高亢戏剧性的自我宣言，而是突然想起细节时的轻声自言自语（“对了，起点是这样一个午后呢”）"
+      },
+      "syntax_rhetoric": {
+        "word_order_or_ellipsis": "主語「始まりは」と述語「こんな午後で」の間に談話標識「そうだ」を割り込ませる口語的挿入語順",
+        "rhetorical_devices": [
+          "談話挿入（Parenthesis）",
+          "指示詞『こんな』による現場共在感（近称コソアドの記憶喚起用法）",
+          "低体温・日常語による脱神話化"
+        ],
+        "register_balance": "温和口语叙述体（日常独白基调）"
+      },
+      "orthography_punctuation": {
+        "kanji_kana_choices": "『始まり』『午後』用日常汉字，『そうだ』『こんな』用平假名；不用生僻『午后』，凸显平凡无奇的午后感",
+        "punctuation_marks": [
+          "半角空格（语义呼吸顿挫）"
+        ],
+        "visual_typography_note": "MV左右分栏排布，将『始まりはそうだ』与『こんな午後で』拆为记忆起笔的两半"
+      },
+      "prosody_vocal_audit": {
+        "pitch_contour_and_dynamics": "亲自精听original_16bit.wav(00:18.5-00:22.3)：明亮而克制的实声胸混，非刻意虚弱气声，在明快流行摇滚节拍上平实吐字",
+        "breath_and_caesura": "『そうだ』与『こんな午後で』间有自然半拍语流停顿；句尾『で』温润悬留",
+        "accent_and_articulation": "『そうだ』保留自然口语起伏（そう略扬、だ轻落），『ごごで』咬字清晰平缓"
+      },
+      "untranslatable_emotion": {
+        "core_element": "そうだ ＋ こんな午後で",
+        "literal_zh": "开始是对了，在这样的午后（且……）",
+        "idiomatic_zh": "一切的起点，对了，就在这样一个午后",
+        "translation_loss": "中文难以同时保留近称指示词『こんな』（把2018年午后拉到眼前2026年午后叠加的时空重叠感）与断定中止形『で』的悬而不决"
+      },
+      "elliptical_interpretations": {
+        "omitted_elements": "『（何の／誰の）始まり』『こんな午後で（あった／始まった）』",
+        "primary_reading": "2018年星街すいせい个人势出道起点与2026年MV卧室此刻的午后重叠",
+        "alternative_readings": [
+          "指向“与听众相遇的那一刻”（听众各自点开星街视频的某个普通午后）",
+          "指向“今天（メジャーデビュー这一新章节）的起点也恰是这样一个普通的午后”，完成过去与现在的闭环"
+        ]
+      }
+    },
+    {
+      "line_id": 2,
+      "section": "Verse 1",
+      "audio_section_id": "S03",
+      "start_s": 22.8,
+      "end_s": 27.6,
+      "is_non_lexical": false,
+      "jp_text": "少し寒かったな 震えていたんだっけ",
+      "mv_screen_text": "少し寒かったな | 震えていたんだっけ (L/R split)",
+      "written_kana": "すこしさむかったなふるえていたんだっけ",
+      "verified_sung_kana": "すこしさむかったなふるえていたんだっけ",
+      "written_mora_count": 19,
+      "sung_mora_count": 19,
+      "mora_per_sec": 3.96,
+      "particles": [
+        {
+          "surface": "な",
+          "grammatical_role": "詠嘆・自問の終助詞",
+          "pragmatic_nuance": "朝向自己内心的微叹，带有历经岁月后的体谅与温存"
+        },
+        {
+          "surface": "っけ",
+          "grammatical_role": "記憶確認の終助詞",
+          "pragmatic_nuance": "极其口语化的回忆确认：“当时是在发抖来着吧？”制造出柔和的时间滤镜与微妙的自我解嘲"
+        }
+      ],
+      "conjunctions": [],
+      "tense_aspect": {
+        "form": "形容詞過去「寒かった」＋ 過去継続アスペクト「震えていた」＋ 説明の「んだ」＋「っけ」",
+        "written_vs_sung_elision": "重要核验：书面与演唱均完整保留『震えていた』（未缩约成『震えてた』），与L03口语缩约『信じてた』形成刻意节奏对照",
+        "temporal_function": "将《Stellar Stellar》里撕裂般的当场创伤（部屋の隅で膝を抱えて震えていた），远景化为可以微笑确认的陈年记忆"
+      },
+      "verbs_transitivity": [
+        {
+          "lemma": "震える",
+          "surface": "震えていた",
+          "transitivity": "自動詞",
+          "agency_note": "非意志性的生理战栗（寒冷与不安双重原因），主体处于纯粹被动承受状态"
+        }
+      ],
+      "modality_sentence_final": {
+        "form": "「〜かったな」＋「〜んだっけ」",
+        "pragmatic_effect": "副词『少し』刻意轻描淡写（控えめ表現），叠加『んだっけ』的记忆柔焦，呈现“已经走过严寒”的成年视角"
+      },
+      "syntax_rhetoric": {
+        "word_order_or_ellipsis": "省略主语（僕／私）与原因（寒くて／怖くて），将物理寒冷与心理恐惧混融",
+        "rhetorical_devices": [
+          "控えめ表現（Understatement：『少し』）",
+          "跨曲台词回调（《Stellar Stellar》『震えていた』）",
+          "身体感觉的双关（寒さ×恐怖）"
+        ],
+        "register_balance": "亲密口语独白体（『んだっけ』为高度生活化日语口语）"
+      },
+      "orthography_punctuation": {
+        "kanji_kana_choices": "『少し』『寒かった』『震えて』皆用标准汉字，后缀『な』『んだっけ』以平假名收软",
+        "punctuation_marks": [
+          "半角空格"
+        ],
+        "visual_typography_note": "左右分栏对应“体感温度”与“身体颤抖”两重回忆层"
+      },
+      "prosody_vocal_audit": {
+        "pitch_contour_and_dynamics": "亲自精听original_16bit.wav(00:22.8-00:27.6)：『すこしさむかったな』轻盈下落，『ふるえていたんだっけ』清晰吐出完整『いた』",
+        "breath_and_caesura": "『な』与『ふるえて』之间有极细微口语换气",
+        "accent_and_articulation": "『んだっけ』尾音『け』带微妙的口语轻挑/悬停感，精准还原日语“来着吗”的语气轮廓"
+      },
+      "untranslatable_emotion": {
+        "core_element": "少し寒かったな ＋ 震えていたんだっけ",
+        "literal_zh": "有点冷呢，是在发抖来着吗",
+        "idiomatic_zh": "当时还有点冷呢，我那时是在发抖来着吧",
+        "translation_loss": "中文『来着吗』偏疑问或刻意装傻，极易丢失日语『んだっけ』中『のだ（回溯解释）』+『っけ（淡淡怀念与轻度自嘲）』并存的温柔距离感"
+      },
+      "elliptical_interpretations": {
+        "omitted_elements": "发抖的主语与原因（因寒冷？因落选与孤独？还是因未知的兴奋？）",
+        "primary_reading": "2018年3月早春出道前后，星街独自面对不安与严寒的房间记忆",
+        "alternative_readings": [
+          "向当年旧日自己发出的对话确认（“你那时冷得发抖来着吧？”）",
+          "对过去创伤的温和“祛魅”——连自己当年发抖得有多厉害，如今都已淡到需要用『んだっけ』来确认"
+        ]
+      }
+    },
+    {
+      "line_id": 3,
+      "section": "Verse 1",
+      "audio_section_id": "S03",
+      "start_s": 28.0,
+      "end_s": 33.0,
+      "is_non_lexical": false,
+      "jp_text": "訳もなく信じてた未来に空回って",
+      "mv_screen_text": "訳もなく信じてた未来に空回って (vertical center)",
+      "written_kana": "わけもなくしんじてたみらいにからまわって",
+      "verified_sung_kana": "わけもなくしんじてたみらいにからまわって",
+      "written_mora_count": 20,
+      "sung_mora_count": 20,
+      "mora_per_sec": 4.0,
+      "particles": [
+        {
+          "surface": "も",
+          "grammatical_role": "取り立て助詞（全面否定強調）",
+          "pragmatic_nuance": "『訳もなく』=连一点像样的理由/依据都没有，突出年轻时盲目而纯粹的笃信"
+        },
+        {
+          "surface": "に",
+          "grammatical_role": "格助詞（対象・原因・方向）",
+          "pragmatic_nuance": "『未来に空回って』的『に』极为精妙：既指“朝着那个未来拼命用力却打滑”，又含“受困于那个幻想未来而徒劳消耗”的双重格关系"
+        }
+      ],
+      "conjunctions": [],
+      "tense_aspect": {
+        "form": "連体修飾の口語過去継続「信じてた（い抜き）」＋ 動詞テ形中止「空回って」",
+        "written_vs_sung_elision": "书面已主动省去『い』写作『信じてた』，演唱亦同；使长达20拍的定语从句紧绷疾走，听感上模拟车轮打滑空转的急促感",
+        "temporal_function": "连接L02的静态寒冷与L04的停滞低落，描绘持续受挫的过渡过程"
+      },
+      "verbs_transitivity": [
+        {
+          "lemma": "信じる",
+          "surface": "信じてた",
+          "transitivity": "他動詞",
+          "agency_note": "全曲第一个他动词，但被降格为修饰『未来』的定语且加上『訳もなく』，凸显盲信的脆弱"
+        },
+        {
+          "lemma": "空回る",
+          "surface": "空回って",
+          "transitivity": "自動詞",
+          "agency_note": "高度具象的机械/车轮自动词——越是拼命输出动力，齿轮/轮胎越是不咬合地面，绝妙精准地写出“努力却无回报”的失重感"
+        }
+      ],
+      "modality_sentence_final": {
+        "form": "テ形接続（原因・経緯提示）",
+        "pragmatic_effect": "未完结的『て』把挫败动量直接甩入L04『塞ぎこんで立ち止まりそうだったな』"
+      },
+      "syntax_rhetoric": {
+        "word_order_or_ellipsis": "长定语『訳もなく信じてた』紧贴『未来』，压缩节奏制造呼吸逼仄感",
+        "rhetorical_devices": [
+          "机械意象隐喻（空回る）",
+          "高密度20拍疾走句法（音拍密度映射徒劳焦灼）"
+        ],
+        "register_balance": "口语连体缩约（信じてた）+ 日常生动动词（空回る）"
+      },
+      "orthography_punctuation": {
+        "kanji_kana_choices": "『訳』『信じ』『未来』『空回』全用表意清晰的汉字，视觉重心沉重，与MV中纵书定格房间三阶段延时摄影形成轴心对照",
+        "punctuation_marks": [],
+        "visual_typography_note": "全曲首次出现中央纵书（縦書き），紧接00:28金笔划去英文草稿之后，确立日语自白脊柱"
+      },
+      "prosody_vocal_audit": {
+        "pitch_contour_and_dynamics": "亲自精听original_16bit.wav(00:28.0-00:33.0)：紧贴16分音符切分急促推进，咬字利落紧实",
+        "breath_and_caesura": "一口气贯通20音拍，几乎无明显中顿，强化『空回る』的喘不过气感",
+        "accent_and_articulation": "『からまわっ・て』带有轻弹跳的促音切分，把挫败唱出青春期的急躁脉动"
+      },
+      "untranslatable_emotion": {
+        "core_element": "未来に空回って",
+        "literal_zh": "对着未来空转着",
+        "idiomatic_zh": "朝着毫无根据却笃信的未来徒劳打转",
+        "translation_loss": "日语『未来に空回る』以一个格助词『に』直接把抽象时间『未来』与物理动作『空转』焊接在一起，中文被迫加“面对/朝着/徒劳”等中介词，稀释了原句的紧凑冲击力"
+      },
+      "elliptical_interpretations": {
+        "omitted_elements": "主语省略；『訳もなく信じてた』的“未来”具体内容省略",
+        "primary_reading": "个人势与INNK时期屡遭落选却坚信自己能成为偶像的盲目冲撞",
+        "alternative_readings": [
+          "不仅限于2018-2019，也可涵盖成名后盲目相信“只要登上大舞台就会圆满”却陷入空虚的循环"
+        ]
+      }
+    },
+    {
+      "line_id": 4,
+      "section": "Verse 1",
+      "audio_section_id": "S03",
+      "start_s": 33.4,
+      "end_s": 39.2,
+      "is_non_lexical": false,
+      "jp_text": "塞ぎこんで立ち止まりそうだったな",
+      "mv_screen_text": "塞ぎこんで立ち止まりそうだったな (horizontal)",
+      "written_kana": "ふさぎこんでたちどまりそうだったな",
+      "verified_sung_kana": "ふさぎこんでたちどまりそうだったな",
+      "written_mora_count": 17,
+      "sung_mora_count": 17,
+      "mora_per_sec": 2.93,
+      "particles": [
+        {
+          "surface": "な",
+          "grammatical_role": "詠嘆・回想の終助詞",
+          "pragmatic_nuance": "与L02『寒かったな』首尾呼应，收束Aメロ1的卧室回想四行诗"
+        }
+      ],
+      "conjunctions": [],
+      "tense_aspect": {
+        "form": "様態助動詞過去「〜そうだった」＋ 終助詞「な」",
+        "written_vs_sung_elision": "一致；但实听发现极罕见的词内跨拍断句（见声乐精听）",
+        "temporal_function": "样态『〜そうだった』（差点就要……）精准标定历史事实：**濒临放弃，但终究没有真正停下**（与L22『止まらない』构成全曲动词远程呼应）"
+      },
+      "verbs_transitivity": [
+        {
+          "lemma": "塞ぎこむ",
+          "surface": "塞ぎこんで",
+          "transitivity": "自動詞（複合動詞）",
+          "agency_note": "内向萎缩型复合自动词：把情绪死死堵在胸口/封闭在房间深处"
+        },
+        {
+          "lemma": "立ち止まる",
+          "surface": "立ち止まりそうだった",
+          "transitivity": "自動詞（複合動詞）",
+          "agency_note": "行进中断型自动词；Aメロ1四句全线由自动词主导，刻画早期主体受困于内耗"
+        }
+      ],
+      "modality_sentence_final": {
+        "form": "様態「そう」＋ 過去断定「だった」＋ 自省詠嘆「な」",
+        "pragmatic_effect": "劫后余生般的轻叹——承认当时离放弃只差毫厘"
+      },
+      "syntax_rhetoric": {
+        "word_order_or_ellipsis": "连用两枚心理—行为复合自动词（塞ぎこむ→立ち止まる），由内闭推向停步",
+        "rhetorical_devices": [
+          "复合自动词递进",
+          "远程反义伏笔（立ち止まりそうだった → L22 止まらない）"
+        ],
+        "register_balance": "偏抒情书面词汇『塞ぎこむ』配口语收尾『だったな』"
+      },
+      "orthography_punctuation": {
+        "kanji_kana_choices": "『塞ぎこんで』将补助动词『込む』改写为平假名『こんで』，减轻汉字密度，柔化沉重压抑的视觉笔划",
+        "punctuation_marks": [],
+        "visual_typography_note": "回归横排字幕，对应卧室床边低头看手机的疲惫画面"
+      },
+      "prosody_vocal_audit": {
+        "pitch_contour_and_dynamics": "亲自精听original_16bit.wav(00:33.4-00:39.2)重大新发现：『ふさぎこんで たちどまりそうだっ』后出现明显节拍悬停，再单独轻吐『たなーーー』！",
+        "breath_and_caesura": "在助动词『そうだったな』内部（00:36.8-00:37.5）制造词内切分断句，像脚步骤停后才落下的一声叹息",
+        "accent_and_articulation": "『たな』脱离主词干飘浮在鼓点过渡上，听觉上直接具象化『立ち止まる（差点停下）』的顿挫"
+      },
+      "untranslatable_emotion": {
+        "core_element": "立ち止まりそうだったな（及声乐词内断句『そうだっ／たな』）",
+        "literal_zh": "郁闷封闭着，好像快要停下脚步了呢",
+        "idiomatic_zh": "陷入低谷，险些就要停下脚步了呢",
+        "translation_loss": "中文“差点/险些”偏客观事后评估，丢失日语『〜そうだったな』混合“当时真有那种摇摇欲坠的征兆”与“现在回头轻抚旧伤”的温热自语感"
+      },
+      "elliptical_interpretations": {
+        "omitted_elements": "主语与具体困境细节省略",
+        "primary_reading": "早期数次落选与无人问津时期，濒临放弃偶像梦想的崩溃边缘",
+        "alternative_readings": [
+          "也可读作武道馆等目标达成后的倦怠低谷期——每一次人生中场都曾面临“差点停下”的诱惑"
+        ]
+      }
+    },
+    {
+      "line_id": 5,
+      "section": "Pre-Chorus 1",
+      "audio_section_id": "S04",
+      "start_s": 40.0,
+      "end_s": 44.3,
+      "is_non_lexical": false,
+      "jp_text": "街の外れ 滲んだ夕暮れ",
+      "mv_screen_text": "街の外れ 滲んだ夕暮れ (L)",
+      "written_kana": "まちのはずれにじんだゆうぐれ",
+      "verified_sung_kana": "まちのはずれにじんだゆうぐれ",
+      "written_mora_count": 14,
+      "sung_mora_count": 14,
+      "mora_per_sec": 3.26,
+      "particles": [
+        {
+          "surface": "の",
+          "grammatical_role": "連体修飾の格助詞",
+          "pragmatic_nuance": "定位边缘空间『街の外れ』——既非市中心聚光灯下，也未彻底脱离人间"
+        }
+      ],
+      "conjunctions": [],
+      "tense_aspect": {
+        "form": "結果状態の連体形「滲んだ」＋ 体言止め（無時制名詞句）",
+        "written_vs_sung_elision": "一致（無省略）",
+        "temporal_function": "日周时间推进第二格：午後（L01）→ 夕暮れ（L05）；以日本和歌式体言止め凝固一幅黄昏画框"
+      },
+      "verbs_transitivity": [
+        {
+          "lemma": "滲む",
+          "surface": "滲んだ",
+          "transitivity": "自動詞",
+          "agency_note": "水彩/墨汁/泪光自然扩散晕染的自动词——夕阳晚霞在眼眶泪水中模糊了边界，悄然为L07『頬を濡らした』埋下生理伏笔"
+        }
+      ],
+      "modality_sentence_final": {
+        "form": "体言止め（名詞終止）",
+        "pragmatic_effect": "省略『で』『に』等空间格助词，使画面获得俳句/短歌般的凝练余韵"
+      },
+      "syntax_rhetoric": {
+        "word_order_or_ellipsis": "两段名词短语并置（街の外れ / 滲んだ夕暮れ），省略场所格助词『で／に』",
+        "rhetorical_devices": [
+          "体言止め",
+          "脚韻／類韻（はずれ hazure × ゆうぐれ yūgure：-u-e + re 尾韵呼应！）",
+          "视觉—泪水通感（滲む）"
+        ],
+        "register_balance": "雅致现代诗/TAKU INOUE式都市抒情书面语感"
+      },
+      "orthography_punctuation": {
+        "kanji_kana_choices": "选用高表现力汉字『滲んだ』（不用平假名『にじんだ』），以繁密的三点水笔画视觉化晚霞与泪光交融的水渍质感；『街』（繁华城镇）而非『町』（行政区划），带有现代都市边缘的孤独感",
+        "punctuation_marks": [
+          "半角空格"
+        ],
+        "visual_typography_note": "置于画面左侧，对应满地废稿旋涡中的孤影"
+      },
+      "prosody_vocal_audit": {
+        "pitch_contour_and_dynamics": "亲自精听original_16bit.wav(00:40.0-00:44.3)：伴奏切换为宽阔舒缓的半拍抒情推进，人声线条优雅舒展",
+        "breath_and_caesura": "『まちのはずれ』与『にじんだゆうぐれ』工整对仗，中顿清晰",
+        "accent_and_articulation": "『はずれ』与『ゆうぐれ』的『れ』形成清晰对称的乐句落点，尾音温润延展"
+      },
+      "untranslatable_emotion": {
+        "core_element": "滲んだ夕暮れ ＋ はずれ／ゆうぐれ尾韵",
+        "literal_zh": "街市边缘，洇开的黄昏",
+        "idiomatic_zh": "在城市的边缘，晕染开来的黄昏里",
+        "translation_loss": "中文很难在保留『街の外れ』边陲孤独感的同时，兼顾『滲む』兼具“墨迹洇纸/晚霞溶天/眼泪糊眼”的三重语义以及『hazure / yūgure』的天然音韵回环"
+      },
+      "elliptical_interpretations": {
+        "omitted_elements": "场所格助词（で／に）及观察主体省略",
+        "primary_reading": "尚未进入主流舞台中心、在主流音乐界边缘徘徊的黄昏独行者",
+        "alternative_readings": [
+          "也可读作“虚拟与现实交界处的都市边缘”（二次元与三次元之间的边缘地带）"
+        ]
+      }
+    },
+    {
+      "line_id": 6,
+      "section": "Pre-Chorus 1",
+      "audio_section_id": "S04",
+      "start_s": 44.6,
+      "end_s": 49.2,
+      "is_non_lexical": false,
+      "jp_text": "一人きりで 歌を歌ってた",
+      "mv_screen_text": "一人きりで歌を歌ってた (R)",
+      "written_kana": "ひとりきりでうたをうたってた",
+      "verified_sung_kana": "ひとりきりでうたをうたってた",
+      "written_mora_count": 14,
+      "sung_mora_count": 14,
+      "mora_per_sec": 3.04,
+      "particles": [
+        {
+          "surface": "きり",
+          "grammatical_role": "副助詞（排他限定）",
+          "pragmatic_nuance": "比单纯『一人で』更强调“彻底孤立无援、周围再无他人”的寂寥感"
+        },
+        {
+          "surface": "で",
+          "grammatical_role": "格助詞（人数・状態限定）",
+          "pragmatic_nuance": "标示动作发生时的孤身状态（本曲五种『で』之二）"
+        },
+        {
+          "surface": "を",
+          "grammatical_role": "格助詞（同族目的語）",
+          "pragmatic_nuance": "特设同源宾语『歌を歌う』：凸显在什么都没有的孤立处境中，“歌”是唯一握在手里的实体"
+        }
+      ],
+      "conjunctions": [],
+      "tense_aspect": {
+        "form": "過去継続の口語縮約「歌ってた（い抜き）」",
+        "written_vs_sung_elision": "书面与演唱一致省去『い』（歌ってた），保持自然亲切的回忆语调，与副歌现在进行时『まだここで歌ってる』（L14/38/41）形成“过去孤唱 → 此刻仍在唱”的时态直连",
+        "temporal_function": "勾勒星街成为“大家面前的偶像”之前的原初状态——无人倾听时也早已在唱"
+      },
+      "verbs_transitivity": [
+        {
+          "lemma": "歌う",
+          "surface": "歌ってた",
+          "transitivity": "他動詞（同族目的語『歌を』付）",
+          "agency_note": "全曲首次以『歌う』作核心谓语！注意从L06带宾语的『歌を歌ってた』，到副歌L14/38/41脱落宾语的绝对化『まだここで歌ってる』，“唱歌”从一项具体行为升华为存在本身"
+        }
+      ],
+      "modality_sentence_final": {
+        "form": "過去継続平叙「〜てた」",
+        "pragmatic_effect": "不加任何感叹词或煽情修饰，以白描平叙句沉淀孤独分量"
+      },
+      "syntax_rhetoric": {
+        "word_order_or_ellipsis": "省略主语与听众（谁に聞かせるでもなく）",
+        "rhetorical_devices": [
+          "同族目的語修辞（歌を歌う / cognate object）",
+          "音节对仗（与L05同为14音拍，7+7节奏对称）"
+        ],
+        "register_balance": "质朴日常和语口语体"
+      },
+      "orthography_punctuation": {
+        "kanji_kana_choices": "『一人きり』的『一人』汉字与『きり』平假名形成冷寂孤立感；MV画面省去中间空格，出版歌词库保留空格",
+        "punctuation_marks": [
+          "半角空格（出版库有，MV屏幕省略）"
+        ],
+        "visual_typography_note": "居右呼应L05居左，与旋涡废稿中低吟的身影相映"
+      },
+      "prosody_vocal_audit": {
+        "pitch_contour_and_dynamics": "亲自精听original_16bit.wav(00:44.6-00:49.2)：清澈温润的中音区胸混，咬字真挚克制",
+        "breath_and_caesura": "尽管MV字幕省略空格，人声在『ひとりきりで』后明确留出约一拍旋律换气，随后平稳送出『うたをうたってた』",
+        "accent_and_articulation": "『うたをうたってた』促音轻柔收束，不带自怜哭腔，反而显出清澈的孤勇"
+      },
+      "untranslatable_emotion": {
+        "core_element": "一人きりで ＋ 歌を歌ってた",
+        "literal_zh": "仅一个人地唱着歌",
+        "idiomatic_zh": "孤身一人唱着歌",
+        "translation_loss": "中文“孤身一人”略显书面沧桑，不易传达日语『一人きり』带有几分孩童独自留在房间里的无助与干净感；且中文“唱着歌”无法区分日语『歌ってた（过去日常缩约）』与『歌っていた（完整书面）』的亲近度差异"
+      },
+      "elliptical_interpretations": {
+        "omitted_elements": "主语、歌唱对象、场所（承接L05街の外れ）",
+        "primary_reading": "出道前及早期无人关注的房间里独自练歌/投稿的时光",
+        "alternative_readings": [
+          "即便身处万人聚光灯下，创作者在创作深处本质上仍总是『一人きりで歌を歌ってた』的精神独处"
+        ]
+      }
+    },
+    {
+      "line_id": 7,
+      "section": "Pre-Chorus 1",
+      "audio_section_id": "S04",
+      "start_s": 49.8,
+      "end_s": 54.8,
+      "is_non_lexical": false,
+      "jp_text": "星がひとつ頬を濡らした",
+      "mv_screen_text": "星がひとつ | 頬を濡らした (L/R split around eye close-up)",
+      "written_kana": "ほしがひとつほほをぬらした",
+      "verified_sung_kana": "ほしがひとつほほをぬらした",
+      "written_mora_count": 13,
+      "sung_mora_count": 13,
+      "mora_per_sec": 2.6,
+      "particles": [
+        {
+          "surface": "が",
+          "grammatical_role": "格助詞（現象文・新情報主語）",
+          "pragmatic_nuance": "全曲第一次出现『星』，且以『星が』作现象描写主语——如同夜空中突然坠落一颗新星，突兀而闪耀"
+        },
+        {
+          "surface": "を",
+          "grammatical_role": "格助詞（他動詞直接目的語）",
+          "pragmatic_nuance": "将『頬（脸颊）』置于承受者位置，被『星』而非『涙』打湿"
+        }
+      ],
+      "conjunctions": [],
+      "tense_aspect": {
+        "form": "他動詞完了過去「濡らした」",
+        "written_vs_sung_elision": "【推翻第一阶段误记！】Phase 1将『頬を』转写为现代口语『ほおを』，但亲自精听original_16bit.wav(00:52-00:53)确证星街清晰咬出第二个送气辅音『ほ・ほ・を』（古典抒情歌词读音『ほほ』），既避免『ho-o-o』三连元音浑浊，又在强混爆发点赋予清晰辅音起振！",
+        "temporal_function": "一瞬间完成的抒情结晶时刻（落泪＝生星），成为全曲由“卧室凡俗记忆”跃入“星空宇宙”的魔法开关"
+      },
+      "verbs_transitivity": [
+        {
+          "lemma": "濡らす",
+          "surface": "濡らした",
+          "transitivity": "他動詞（無生物主語構文）",
+          "agency_note": "极其精绝的日语诗学无生物主语他动句！不说『僕は泣いた（我哭了）』，而让『星』充当施事主语去『濡らす（打湿）』脸颊——既克制回避直白哭诉，又一举完成“泪滴即星辰”的隐喻熔接"
+        }
+      ],
+      "modality_sentence_final": {
+        "form": "平叙完了「〜た」",
+        "pragmatic_effect": "客观记录奇迹般的瞬间，克制中暗涌汹涌情绪"
+      },
+      "syntax_rhetoric": {
+        "word_order_or_ellipsis": "省略『僕の（頬）』，但身体部位默认归属说话人",
+        "rhetorical_devices": [
+          "隐喻（Metaphor：星＝涙）",
+          "无生物主语他动句",
+          "全曲汉字/平假名神级对照：此处『ひとつ』用平假名，而副歌三次『たった一つ』全用汉字『一つ』！"
+        ],
+        "register_balance": "高度凝练的现代抒情诗体（古典读音『ほほ』+ 诗性隐喻）"
+      },
+      "orthography_punctuation": {
+        "kanji_kana_choices": "【核心表記发现】全曲『ひとつ』共现4次，唯独L07用平假名『ひとつ』，以柔和圆润的假名形态摹写泪珠滚落脸颊的脆弱液态感；而副歌三次追寻之星皆用汉字『一つ』，以刀刻般的横画锚定唯一信念！同时『頬』保留汉字强化皮肤触觉",
+        "punctuation_marks": [],
+        "visual_typography_note": "MV中左右分置于眼眸特写两侧，瞳孔中同时映出青色星芒与泪光"
+      },
+      "prosody_vocal_audit": {
+        "pitch_contour_and_dynamics": "亲自精听original_16bit.wav(00:49.8-00:54.8)：全曲第一个强声压爆发点！『ほしがひとつ』起势清亮，『ほほをぬらした』骤然推开宽阔饱满的高位强混，峰值爆发在00:53-00:54！",
+        "breath_and_caesura": "『ひとつ』后微顿蓄力，随即整句爆发『ほほをぬらした』",
+        "accent_and_articulation": "确证咬字为『ほ・ほ・を』（非『ほおを』），『ぬらした』收音干脆，为下一句L08骤降轻声腾出巨大动态悬崖"
+      },
+      "untranslatable_emotion": {
+        "core_element": "星がひとつ頬を濡らした（平假名『ひとつ』＋古典音『ほほ』＋无生物他动）",
+        "literal_zh": "星星一颗打湿了脸颊",
+        "idiomatic_zh": "一颗星辰打湿了脸颊",
+        "translation_loss": "中文翻译彻底丧失了『ひとつ（平假名泪星）』与L10『一つ（汉字目标星）』的视觉表記对位，也丢失了『ほほ』这一刻意选用古典诗音的听觉优雅度"
+      },
+      "elliptical_interpretations": {
+        "omitted_elements": "脸颊所有者（僕）与“星为何能打湿脸颊”的显性比喻词（ように）均省略",
+        "primary_reading": "眼泪化作一颗星辰滑落脸颊（呼应《天球》『全部涙になって星の海を流れていった』与《Stellar Stellar》『きっとあの星も泣いてるんだ』）",
+        "alternative_readings": [
+          "也可读作“天上某颗星辰的光芒（或他人的泪光）落进我的眼底、打湿了我的脸颊”，模糊了自我与他星的边界"
+        ]
+      }
+    },
+    {
+      "line_id": 8,
+      "section": "Pre-Chorus 1",
+      "audio_section_id": "S04",
+      "start_s": 56.3,
+      "end_s": 58.6,
+      "is_non_lexical": false,
+      "jp_text": "もう少しで夜",
+      "mv_screen_text": "もう少しで夜 (L)",
+      "written_kana": "もうすこしでよる",
+      "verified_sung_kana": "もうすこしでよる",
+      "written_mora_count": 8,
+      "sung_mora_count": 8,
+      "mora_per_sec": 3.48,
+      "particles": [
+        {
+          "surface": "で",
+          "grammatical_role": "格助詞（時間・状態の限界点）",
+          "pragmatic_nuance": "『もう少しで』标示逼近临界点的最后一点余量（再差一点点就入夜了）"
+        }
+      ],
+      "conjunctions": [],
+      "tense_aspect": {
+        "form": "体言止め（未来切迫・無動詞名詞句）",
+        "written_vs_sung_elision": "一致（無省略）",
+        "temporal_function": "完成第一段完整日周推演：午後（L01）→ 夕暮れ（L05）→ 夜（L08），正式步入星光得以显现的黑夜剧场"
+      },
+      "verbs_transitivity": [],
+      "modality_sentence_final": {
+        "form": "体言止め（省略『になる／が来る』）",
+        "pragmatic_effect": "仅8音拍的极简留白，如大幕拉开前屏息听见的最后一声钟响"
+      },
+      "syntax_rhetoric": {
+        "word_order_or_ellipsis": "彻底省略动词谓语『になる』，留下赤裸的时间名词『夜』",
+        "rhetorical_devices": [
+          "体言止め",
+          "极简短句制造副歌前声学—语义悬崖",
+          "时间递进（午後→夕暮れ→夜）"
+        ],
+        "register_balance": "透明素朴的日常和语"
+      },
+      "orthography_punctuation": {
+        "kanji_kana_choices": "『少し』与L02呼应，『夜』独立于句尾如深蓝幕布落下",
+        "punctuation_marks": [],
+        "visual_typography_note": "画面左侧极简呈现，随后画面与音乐在00:58-01:01轰然引爆副歌"
+      },
+      "prosody_vocal_audit": {
+        "pitch_contour_and_dynamics": "亲自精听original_16bit.wav(00:56.3-00:58.6)：紧接L07爆发后骤然回落为晶莹、纤细、略带气声的轻柔头混，反差极具戏剧张力",
+        "breath_and_caesura": "『もうすこしで』后微顿半拍，轻柔托出『よ・るーーー』；随后留出约2.5秒钢琴与弦乐铺冲",
+        "accent_and_articulation": "『よる』尾音轻盈悬起、微含期待而非恐惧——因为唯有黑夜来临，星辰才能被看见"
+      },
+      "untranslatable_emotion": {
+        "core_element": "もう少しで夜（体言止め＋动静悬崖）",
+        "literal_zh": "再一点点就夜",
+        "idiomatic_zh": "再过片刻就是黑夜了",
+        "translation_loss": "中文补足“就是……了”后变成了陈述句，削弱了日语无动词体言止め『もう少しで夜』那种如胶片静帧般悬在暮色边界上的心跳停顿感"
+      },
+      "elliptical_interpretations": {
+        "omitted_elements": "谓语『になる／が訪れる』省略",
+        "primary_reading": "黄昏终结、黑夜降临，进入属于“星”与《Stellar Stellar》的舞台时间",
+        "alternative_readings": [
+          "亦可隐喻“孤独、迷茫与考验（夜）即将全面降临”，既含奔赴星空的悸动，亦藏踏入未知黑暗的忐忑"
+        ]
+      }
+    },
+    {
+      "line_id": 9,
+      "section": "Chorus 1",
+      "audio_section_id": "S05",
+      "start_s": 61.1,
+      "end_s": 63.8,
+      "is_non_lexical": false,
+      "jp_text": "何千と光っていたって",
+      "mv_screen_text": "何千と光っていたって (L)",
+      "written_kana": "なんぜんとひかっていたって",
+      "verified_sung_kana": "なんぜんとひかっていたって",
+      "written_mora_count": 13,
+      "sung_mora_count": 13,
+      "mora_per_sec": 4.81,
+      "particles": [
+        {
+          "surface": "と",
+          "grammatical_role": "格助詞（概数・数量副詞化）",
+          "pragmatic_nuance": "『何千と』强调压倒性的庞大数量（成千上万），远胜平淡的『たくさん』"
+        },
+        {
+          "surface": "たって",
+          "grammatical_role": "接続助詞（口語逆接仮定・譲歩「〜ても」）",
+          "pragmatic_nuance": "【重大音韵形态发现】『〜たって』在日语历史语法上正是『〜てあっても』的口语缩约，与核心词『だって（であっても）』同源同音！副歌三次『光っていたって』在全曲暗中布下『だ／たって』的音韵回声阵，为L40『だって僕は星だから』做潜意识声学预热！"
+        }
+      ],
+      "conjunctions": [],
+      "tense_aspect": {
+        "form": "継続アスペクト「光っていた」＋ 譲歩「って」",
+        "written_vs_sung_elision": "完整唱出『ひかっていたって』（保留『い』），促音『っ』极具弹性爆发力",
+        "temporal_function": "让步条件从句，铺陈背景中无数闪烁的光点，为L10『たった一つ』制造强烈反差"
+      },
+      "verbs_transitivity": [
+        {
+          "lemma": "光る",
+          "surface": "光っていたって",
+          "transitivity": "自動詞",
+          "agency_note": "自然发光的群星/无数对手/观众荧光棒；以自动词刻画漫天喧嚣的光海背景"
+        }
+      ],
+      "modality_sentence_final": {
+        "form": "口語譲歩「〜たって」",
+        "pragmatic_effect": "带有不服输、不被庞大背景淹没的倔强口吻（“哪怕有几千道光芒在闪”）"
+      },
+      "syntax_rhetoric": {
+        "word_order_or_ellipsis": "省略发光主语（星が／誰かが／ペンライトが）",
+        "rhetorical_devices": [
+          "数量极致对比（何千 × L10 たった一つ）",
+          "音韵伏笔（〜たって 预演 だって）"
+        ],
+        "register_balance": "雅语概数『何千と』+ 锐利口语让步『〜たって』的雅俗碰撞"
+      },
+      "orthography_punctuation": {
+        "kanji_kana_choices": "『何千』『光』用汉字撑开宏阔视觉尺度",
+        "punctuation_marks": [],
+        "visual_typography_note": "全乐队爆发瞬间横排入场，画面切入飞驰星空的银河列车"
+      },
+      "prosody_vocal_audit": {
+        "pitch_contour_and_dynamics": "亲自精听original_16bit.wav(01:01.1-01:03.8)：副歌正拍强力胸混起爆，音拍密度飙升至4.81拍/秒（全曲最快区间）",
+        "breath_and_caesura": "一口气急推无缝衔入L10『たった一つを』",
+        "accent_and_articulation": "『なんぜん』鼻音饱满、『ひかっていたって』双促音刀切般利落"
+      },
+      "untranslatable_emotion": {
+        "core_element": "何千と光っていたって（『〜たって』的口语倔强与『だって』同源回声）",
+        "literal_zh": "就算几千地闪耀着",
+        "idiomatic_zh": "纵使有成千上万道光芒闪耀",
+        "translation_loss": "中文“纵使/哪怕”丢失了日语『〜たって』既口语倔强、又与全曲歌名『だって』构成跨段落押韵回声的深层听觉纽带"
+      },
+      "elliptical_interpretations": {
+        "omitted_elements": "闪耀的主语完全省略",
+        "primary_reading": "夜空中的万千星辰 / 演艺圈与VTuber业界成千上万闪耀的同行与偶像",
+        "alternative_readings": [
+          "演唱会观众席上挥舞的成千上万支荧光棒",
+          "世间成千上万种成功范本、选项与他人定义的“光辉道路”"
+        ]
+      }
+    },
+    {
+      "line_id": 10,
+      "section": "Chorus 1",
+      "audio_section_id": "S05",
+      "start_s": 63.8,
+      "end_s": 66.5,
+      "is_non_lexical": false,
+      "jp_text": "たった一つを描いていた",
+      "mv_screen_text": "たった一つを描いていた (R)",
+      "written_kana": "たったひとつをえがいていた",
+      "verified_sung_kana": "たったひとつをえがいていた",
+      "written_mora_count": 13,
+      "sung_mora_count": 13,
+      "mora_per_sec": 4.81,
+      "particles": [
+        {
+          "surface": "を",
+          "grammatical_role": "格助詞（創造・表象の対象）",
+          "pragmatic_nuance": "『描く』的宾语被压缩为纯粹数量词『たった一つ』，故意隐去实体名词，迫使L11发问『その星の名前は何？』"
+        }
+      ],
+      "conjunctions": [],
+      "tense_aspect": {
+        "form": "過去継続アスペクト「描いていた」（非縮約）",
+        "written_vs_sung_elision": "书面与演唱均保留完整『ていた』（えがいていた），较口语『描いてた』更具庄重与执念厚度",
+        "temporal_function": "表达贯穿漫长过去的持续心象描画——从当年房间里一直画到此刻"
+      },
+      "verbs_transitivity": [
+        {
+          "lemma": "描く",
+          "surface": "描いていた",
+          "transitivity": "他動詞",
+          "agency_note": "主动创造性他动词！标志着主体从Aメロ的被动自动词内耗，转向主动在内心构筑理想星图的创作主体；直接呼应《Stellar Stellar》『僕の心の奥で描いた』"
+        }
+      ],
+      "modality_sentence_final": {
+        "form": "過去継続平叙「〜ていた」",
+        "pragmatic_effect": "坚定、笃定、排他性的执着回溯"
+      },
+      "syntax_rhetoric": {
+        "word_order_or_ellipsis": "省略主语（僕）及『一つ』所指代的具体名词（星／夢／歌／君）",
+        "rhetorical_devices": [
+          "极值对偶（何千 vs たった一つ）",
+          "跨曲词汇互文（《Stellar Stellar》『描いた』）",
+          "表記对位（汉字『一つ』对比L07平假名『ひとつ』）"
+        ],
+        "register_balance": "口语强调副词『たった』+ 书面体『一つを描いていた』"
+      },
+      "orthography_punctuation": {
+        "kanji_kana_choices": "刻意采用汉字『一つ』而非L07的平假名『ひとつ』，使唯一目标如一枚棱角分明的星标钉在视线中央",
+        "punctuation_marks": [],
+        "visual_typography_note": "居右与L09居左形成“漫天群星 vs 唯一描画”的视觉天平"
+      },
+      "prosody_vocal_audit": {
+        "pitch_contour_and_dynamics": "亲自精听original_16bit.wav(01:03.8-01:06.5)：与L09保持同等高能疾走速度（4.81拍/秒），明亮清脆地冲向高音区",
+        "breath_and_caesura": "从L09无缝气口直接砸下促音『たった』",
+        "accent_and_articulation": "『たった』促音切分极具攻击性与决绝感，『えがいていた』尾音干脆利落收束"
+      },
+      "untranslatable_emotion": {
+        "core_element": "たった一つを描いていた（汉字『一つ』＋未指名宾语）",
+        "literal_zh": "仅仅描绘着唯一一个",
+        "idiomatic_zh": "我所描绘的始终唯有那唯一一颗",
+        "translation_loss": "中文为通顺常被迫补出量词“一颗（星）”，提前泄露天机；日语『たった一つ』在L11出现『その星』之前保留着抽象的悬念——那“唯一一个”既可以是星，也可以是梦、理想、舞台或某个人"
+      },
+      "elliptical_interpretations": {
+        "omitted_elements": "主语省略；『たった一つ』的修饰中心名词省略",
+        "primary_reading": "星街心中始终描绘的唯一目标——成为独一无二的明星/歌者（自我投影）",
+        "alternative_readings": [
+          "指向《Stellar Stellar》这首绕不开的巅峰代表作（无数作品中那颗最耀眼也最沉重的星）",
+          "指向屏幕前独一无二的“那位听众/理解者”（B/C级共鸣《小王子》千万朵玫瑰中唯一被驯服的一朵）"
+        ]
+      }
+    },
+    {
+      "line_id": 11,
+      "section": "Chorus 1",
+      "audio_section_id": "S05",
+      "start_s": 66.6,
+      "end_s": 71.1,
+      "is_non_lexical": false,
+      "jp_text": "その星の名前は何？",
+      "mv_screen_text": "その星の名前は何？ (R)",
+      "written_kana": "そのほしのなまえはなに",
+      "verified_sung_kana": "そのほしのなまえはなに",
+      "written_mora_count": 11,
+      "sung_mora_count": 11,
+      "mora_per_sec": 2.44,
+      "particles": [
+        {
+          "surface": "の",
+          "grammatical_role": "連体修飾格助詞",
+          "pragmatic_nuance": "由指示词『その（那颗）』首次把L10抽象的『たった一つ』具名指认为『星』"
+        },
+        {
+          "surface": "は",
+          "grammatical_role": "主題提示・係助詞",
+          "pragmatic_nuance": "将『名前（身份/命名权）』推至焦点，迫问本质"
+        }
+      ],
+      "conjunctions": [],
+      "tense_aspect": {
+        "form": "現在疑問文（無動詞体言疑問「〜は何？」）",
+        "written_vs_sung_elision": "一致",
+        "temporal_function": "从L10的过去描画『描いていた』骤然切入当下此刻的追问（现在时态），把过去的谜题抛到今天的听众面前"
+      },
+      "verbs_transitivity": [],
+      "modality_sentence_final": {
+        "form": "直接疑問「何？」",
+        "pragmatic_effect": "非礼貌『何ですか』，而是赤裸、迫切、略带挑衅与自我诘问的『何？』"
+      },
+      "syntax_rhetoric": {
+        "word_order_or_ellipsis": "省略发问者与被问者（谁在问谁？）",
+        "rhetorical_devices": [
+          "全曲A-B-A设问弧线起点（L11 名前は何？→ L29 行方はどこ？→ L35 名前は何？）",
+          "延迟200秒的修辞谜题"
+        ],
+        "register_balance": "简净直白的日常口语提问"
+      },
+      "orthography_punctuation": {
+        "kanji_kana_choices": "『星』『名前』『何』极简清晰；全曲仅有3枚『？』，全数赋予这组A-B-A星之追问",
+        "punctuation_marks": [
+          "全角問号「？」"
+        ],
+        "visual_typography_note": "紧贴列车窗外掠过云海都市的画面出现"
+      },
+      "prosody_vocal_audit": {
+        "pitch_contour_and_dynamics": "亲自精听original_16bit.wav(01:06.6-01:11.1)：极具TAKU INOUE招牌切分张力——『そのほしの なまえは』后乐器与人声骤然蓄势切分停顿约0.5秒，再高昂利落地掷出『な・に』！",
+        "breath_and_caesura": "01:09.5-01:10.0的休止悬空赋予『何？』极强的戏剧质问感",
+        "accent_and_articulation": "『なに』并非柔弱上扬的试探问句，而是明亮果断、略带锋芒的宣示式发问"
+      },
+      "untranslatable_emotion": {
+        "core_element": "その星の名前は何？（中称指示词『その』＋零听者设定）",
+        "literal_zh": "那颗星的名字是什么？",
+        "idiomatic_zh": "那颗星的名字究竟是什么？",
+        "translation_loss": "日语『その』属于听话人领域或共识领域指示词（既指“刚才我提到的那颗”，又暗示“你也知道的那颗”），在零主宾语环境中同时悬置着“我问自己”与“我问你”的双重对话场"
+      },
+      "elliptical_interpretations": {
+        "omitted_elements": "提问者与被提问者完全省略",
+        "primary_reading": "星街向自我本质发出的命名谜题，等待L40『だって僕は星だから』揭晓（名字＝星街すいせい／星）",
+        "alternative_readings": [
+          "向听众发出的互动提问：“在你的生命中，那颗你独自描绘的星叫什么名字？”",
+          "外界/未来的自己向迷茫中的星街发出的灵魂拷问"
+        ]
+      }
+    },
+    {
+      "line_id": 12,
+      "section": "Chorus 1",
+      "audio_section_id": "S05",
+      "start_s": 71.8,
+      "end_s": 76.8,
+      "is_non_lexical": false,
+      "jp_text": "ないまぜの感情で 何かを掴もうとして",
+      "mv_screen_text": "ないまぜの感情で | 何かを掴もうとして",
+      "written_kana": "ないまぜのかんじょうでなにかをつかもうとして",
+      "verified_sung_kana": "ないまぜのかんじょうでなにかをつかもうとして",
+      "written_mora_count": 21,
+      "sung_mora_count": 21,
+      "mora_per_sec": 4.2,
+      "particles": [
+        {
+          "surface": "の",
+          "grammatical_role": "連体修飾格助詞",
+          "pragmatic_nuance": "将原生和语物理动作词『ないまぜ（綯い交ぜ）』化为定语修饰汉语抽象词『感情』"
+        },
+        {
+          "surface": "で",
+          "grammatical_role": "格助詞（手段・付帯状況）",
+          "pragmatic_nuance": "【全曲最关键的助词进化基点！】在副歌1里，『ないまぜの感情』被置于工具/附带状况格『で』（带着混杂情绪去抓别的东西），尚未被认出本身就是珍宝；直到L30落サビ，助词质变为排他主格『が』（ないまぜの感情が“大切なもの”なんだ），完成了从“副产品/负担”到“终极本体”的本体论逆转！"
+        },
+        {
+          "surface": "を",
+          "grammatical_role": "格助詞（直接目的語）",
+          "pragmatic_nuance": "宾语是高度模糊的不定代词『何か』，写尽拼命伸手却连要抓什么都不甚明晰的焦渴"
+        },
+        {
+          "surface": "と",
+          "grammatical_role": "格助詞（意志・企図の引用）",
+          "pragmatic_nuance": "『掴もうとして』标示竭力企图却未必抓住的未遂状态"
+        }
+      ],
+      "conjunctions": [],
+      "tense_aspect": {
+        "form": "意志形「掴もう」＋「とする」テ形「として」",
+        "written_vs_sung_elision": "一致（全曲最长单句：21音拍，注：Phase 1 vocal_note误称22拍，实为21拍）",
+        "temporal_function": "企图未遂体『〜ようとして』，作为原因/背景引出L13『幾度も転んだのに』"
+      },
+      "verbs_transitivity": [
+        {
+          "lemma": "掴む",
+          "surface": "掴もうとして",
+          "transitivity": "他動詞（意志企図）",
+          "agency_note": "高肌肉张力的物理动作他动词（紧攥/抓住），却配以模糊宾语『何か』，呈现“拼命抓握空气/星光”的悲壮切迫感"
+        }
+      ],
+      "modality_sentence_final": {
+        "form": "企図未遂テ形「〜ようとして」",
+        "pragmatic_effect": "未完成的冲刺姿态，悬于半空"
+      },
+      "syntax_rhetoric": {
+        "word_order_or_ellipsis": "省略主语与具体目标；全曲核心母题词『ないまぜの感情』首次登场",
+        "rhetorical_devices": [
+          "和汉词汇质感碰撞（和语『ないまぜ』× 汉语『感情』）",
+          "核心助词伏笔（L12 で → L30 が → L36 で的语义再语境化）"
+        ],
+        "register_balance": "雅致原生和语『ないまぜ』与直白口语冲刺感融合"
+      },
+      "orthography_punctuation": {
+        "kanji_kana_choices": "『ないまぜ』本可写汉字『綯い交ぜ』，刻意全用平假名：既避免生僻字『綯』打断流行歌阅读，又以四个圆润连绵的平假名在视觉上呈现多股丝线难解难分的缠绕感",
+        "punctuation_marks": [
+          "半角空格"
+        ],
+        "visual_typography_note": "MV画面同步绽放青色与紫金双色彗星光带相互缠绕拧绞，直接视觉翻译『ないまぜ』的搓绳词源！"
+      },
+      "prosody_vocal_audit": {
+        "pitch_contour_and_dynamics": "亲自精听original_16bit.wav(01:11.8-01:16.8)：21音拍高速奔涌，能量饱满向前猛推",
+        "breath_and_caesura": "『感情で』后有极短微换气/律动借力，随即冲刺『何かを掴もうとして』",
+        "accent_and_articulation": "『つかもうとして』辅音爆发利落，带出紧抓不放的物理迫力"
+      },
+      "untranslatable_emotion": {
+        "core_element": "ないまぜの感情で（綯い交ぜ＝物理搓绳拧绞）",
+        "literal_zh": "用拧绞混搓在一起的感情，试着去抓住什么",
+        "idiomatic_zh": "怀着错综交织的情感，拼命想要抓住些什么",
+        "translation_loss": "中文“错综交织/五味杂陈”偏向静态抽象或负面混乱，完全丢失了和语『綯い交ぜ』源自搓草绳/捻彩绳的物理触觉——不同颜色的股线（喜悦、嫉妒、恐惧、野心、不甘）一旦拧成一股绳，**既无法再拆回纯净单股，也恰恰因拧绞而获得前所未有的韧性**！"
+      },
+      "elliptical_interpretations": {
+        "omitted_elements": "主语省略；『何か』具体指代对象省略",
+        "primary_reading": "带着梦想、不甘、焦虑与渴望交缠的心绪，拼命想抓住属于自己的舞台与证明",
+        "alternative_readings": [
+          "亦可指伸手想要抓住“观众的心 / 看不见的认可 / 稍纵即逝的当下”"
+        ]
+      }
+    },
+    {
+      "line_id": 13,
+      "section": "Chorus 1",
+      "audio_section_id": "S05",
+      "start_s": 77.0,
+      "end_s": 81.2,
+      "is_non_lexical": false,
+      "jp_text": "幾度も転んだのに",
+      "mv_screen_text": "幾度も転んだのに (R)",
+      "written_kana": "いくどもころんだのに",
+      "verified_sung_kana": "いくどもころんだのに",
+      "written_mora_count": 10,
+      "sung_mora_count": 10,
+      "mora_per_sec": 2.38,
+      "particles": [
+        {
+          "surface": "も",
+          "grammatical_role": "取り立て助詞（数量累積強調）",
+          "pragmatic_nuance": "『幾度も』凸显摔倒次数之多、痛感之沉重"
+        },
+        {
+          "surface": "のに",
+          "grammatical_role": "接続助詞（不満・意外・逆接）",
+          "pragmatic_nuance": "【全曲最精密的微观语法—语音蜕变前半段】『のに』自带强烈的主观不满、委屈、不甘与预期落空（“明明已经摔倒那么多次了，按理早就该退场了，可偏偏……”），且尾音落在紧缩前高元音 /i/ 上，声学上自带咬牙切齿的紧绷锐度！"
+        }
+      ],
+      "conjunctions": [],
+      "tense_aspect": {
+        "form": "過去反復経験「転んだ」＋ 逆接「のに」",
+        "written_vs_sung_elision": "一致",
+        "temporal_function": "总结过去反复跌倒的创伤史，以强烈逆接张力砸向L14现在时『まだここで歌ってる』"
+      },
+      "verbs_transitivity": [
+        {
+          "lemma": "転ぶ",
+          "surface": "転んだ",
+          "transitivity": "自動詞",
+          "agency_note": "极具泥土味与肉身痛感的日常自动词（摔跤/跌倒），呼应《綺麗事》『今日も転げ落ちる不完全な朝』，坚决拒绝美化挫折"
+        }
+      ],
+      "modality_sentence_final": {
+        "form": "逆接助詞「のに」",
+        "pragmatic_effect": "不甘、执拗、带刺的韧性（对比L37和解温热的『けど』）"
+      },
+      "syntax_rhetoric": {
+        "word_order_or_ellipsis": "省略主语与跌倒缘由",
+        "rhetorical_devices": [
+          "雅俗张力（文语雅词『幾度』× 泥土口语动词『転ぶ』× 情绪化口语助词『のに』）",
+          "全曲微观语法蜕变对位（L13 のに → L37 けど）"
+        ],
+        "register_balance": "雅词『幾度』抬升叙事重量，口语『転んだのに』拉回赤裸痛感"
+      },
+      "orthography_punctuation": {
+        "kanji_kana_choices": "特意弃用口语『何度も』而用文语汉字『幾度も』，既拉长历史跨度（八年风霜），又增添抒情史诗感",
+        "punctuation_marks": [],
+        "visual_typography_note": "列车掠过弯月与星座星图的深蓝夜空"
+      },
+      "prosody_vocal_audit": {
+        "pitch_contour_and_dynamics": "亲自精听original_16bit.wav(01:17.0-01:21.2)：全副歌最高声压拉升点！『の・にーーー』高音强混锐利紧绷，边缘带一丝不服输的锋利金属光泽",
+        "breath_and_caesura": "『のに』强力截断于01:21.0，紧接1.3秒吉他/鼓点过门留白",
+        "accent_and_articulation": "收尾前高闭元音 /i/（に）在物理发音上喉位偏紧凑，与终副歌L37开放圆唇后元音 /o/（けど）形成教科书级的“语法—发音双轨和解”！"
+      },
+      "untranslatable_emotion": {
+        "core_element": "幾度も転んだのに（『のに』的不甘委屈＋紧缩元音 /i/）",
+        "literal_zh": "明明好几次都摔倒了却……",
+        "idiomatic_zh": "明明已不知摔倒了多少次",
+        "translation_loss": "中文必须靠副词“明明”在句首预先剧透，无法像日语一样把全部委屈、倔强与反预期情绪压缩在句末两拍『のに』上高音引爆"
+      },
+      "elliptical_interpretations": {
+        "omitted_elements": "主语与具体挫折事件（落选、声带手术、舆论压力等）全部省略",
+        "primary_reading": "即使一次次跌倒受挫、理应放弃，却仍倔强地留在这里歌唱",
+        "alternative_readings": [
+          "也可隐含一层轻微自嘲：“明明摔了那么多次都没长记性，怎么还赖在这里唱呢”"
+        ]
+      }
+    },
+    {
+      "line_id": 14,
+      "section": "Chorus 1",
+      "audio_section_id": "S05",
+      "start_s": 82.3,
+      "end_s": 86.0,
+      "is_non_lexical": false,
+      "jp_text": "まだここで歌ってる",
+      "mv_screen_text": "まだここで歌ってる (R)",
+      "written_kana": "まだここでうたってる",
+      "verified_sung_kana": "まだここでうたってる",
+      "written_mora_count": 10,
+      "sung_mora_count": 10,
+      "mora_per_sec": 2.7,
+      "particles": [
+        {
+          "surface": "で",
+          "grammatical_role": "格助詞（動作の現在場所）",
+          "pragmatic_nuance": "近称场所『ここで』将一切星海宇宙拉回此时此地的物理现场（本曲五种『で』之五）"
+        }
+      ],
+      "conjunctions": [],
+      "tense_aspect": {
+        "form": "現在進行・継続の口語縮約「歌ってる（い抜き）」＋ 継続副詞「まだ」",
+        "written_vs_sung_elision": "书面与演唱均主动缩约作『歌ってる』（非书面『歌っている』），赋予此刻正在发声的鲜活呼吸感与现场感",
+        "temporal_function": "全曲最核心的时间锚点：将L06过去孤唱『歌ってた』转化为当下持续的『まだここで歌ってる』；并在L38、L41三次复归，构成全曲最终命题"
+      },
+      "verbs_transitivity": [
+        {
+          "lemma": "歌う",
+          "surface": "歌ってる",
+          "transitivity": "他動詞の絶対的自動詞化（目的語脱落）",
+          "agency_note": "相比L06『歌を歌ってた』，此处删去宾语『歌を』——歌唱不再是需要对象的具体任务，而是像“呼吸/活着”一样的绝对存在方式！"
+        }
+      ],
+      "modality_sentence_final": {
+        "form": "現在進行平叙「〜てる」",
+        "pragmatic_effect": "不咆哮、不立誓，只陈述一个正在发生的铁一般事实"
+      },
+      "syntax_rhetoric": {
+        "word_order_or_ellipsis": "省略主语（僕）与宾语（何を）",
+        "rhetorical_devices": [
+          "全曲主旨叠句（Refrain：L14 / L38 / L41）",
+          "副词『まだ』的微妙双义（“竟然还在”之顽强 × “尚未抵达终点、仍在途中”之未完）"
+        ],
+        "register_balance": "极致素朴的日常口语（仅1个汉字『歌』！）"
+      },
+      "orthography_punctuation": {
+        "kanji_kana_choices": "整句10字仅『歌』一字为汉字，其余全平假名（まだ・ここで・ってる），让视线如聚光灯般锁死『歌』字本身",
+        "punctuation_marks": [],
+        "visual_typography_note": "干脆收束副歌1，转入间奏乐队重奏"
+      },
+      "prosody_vocal_audit": {
+        "pitch_contour_and_dynamics": "亲自精听original_16bit.wav(01:22.3-01:26.0)：坚实沉稳的胸混落地，尾音『るーーー』扎实而带自然颤音",
+        "breath_and_caesura": "从过门留白稳健切入，流畅推入间奏",
+        "accent_and_articulation": "『ここで』清晰稳重，传递脚踩实地的踏实感"
+      },
+      "untranslatable_emotion": {
+        "core_element": "まだ ＋ ここで ＋ 歌ってる",
+        "literal_zh": "还在这里唱着",
+        "idiomatic_zh": "却依然还在这里歌唱着",
+        "translation_loss": "日语『まだ』同时容纳“历经磨难竟然还没倒下（persistence）”与“离终结还早、故事还在继续（not yet over）”两层轻盈而沉重的含义，且口语『てる』自带“此刻麦前正在发声”的体温"
+      },
+      "elliptical_interpretations": {
+        "omitted_elements": "主语与歌唱内容均省略；『ここ』的空间指涉开放",
+        "primary_reading": "星街历经八年起伏后，2026年仍在舞台与话筒前继续歌唱",
+        "alternative_readings": [
+          "『ここ』不仅指大舞台，也指“最初那间卧室/这首歌此时此刻正在播放的耳机里”",
+          "也可读作“哪怕我还没有找到全部答案，至少我还在唱”"
+        ]
+      }
+    },
+    {
+      "line_id": 15,
+      "section": "Verse 2",
+      "audio_section_id": "S07",
+      "start_s": 97.6,
+      "end_s": 101.8,
+      "is_non_lexical": false,
+      "jp_text": "あれからもうずっと迷っている",
+      "mv_screen_text": "あれからもうずっと迷っている (L)",
+      "written_kana": "あれからもうずっとまよっている",
+      "verified_sung_kana": "あれからも(う)ずっとまよっている",
+      "written_mora_count": 15,
+      "sung_mora_count": 14,
+      "mora_per_sec": 3.33,
+      "particles": [
+        {
+          "surface": "から",
+          "grammatical_role": "格助詞（時間起点）",
+          "pragmatic_nuance": "『あれから』故意用远称指示词『あれ』指代某个不言自明的重大节点（2021《Stellar Stellar》爆发？武道馆实现？还是2018起点？）"
+        }
+      ],
+      "conjunctions": [],
+      "tense_aspect": {
+        "form": "現在継続状態「迷っている」（非縮約！）",
+        "written_vs_sung_elision": "【推翻第一阶段重大误判！】Phase 1声称本句演唱缩约为『まよってる』，但亲自精听original_16bit.wav(01:36-01:40)确证：星街**完整清晰地唱出了全部六拍『ま・よっ・て・い・る』**（绝未省『い』！）；反而句首『もう』在快拍上压缩近一拍，产生『あれからも（自那之后也）』与『あれからもう（自那之后早已）』的微妙听觉双关！",
+        "temporal_function": "将迷茫从“早期过去时”（Verse 1）彻底拉入“成名后的持续现在时”——戳破“成功就能消除迷茫”的童话"
+      },
+      "verbs_transitivity": [
+        {
+          "lemma": "迷う",
+          "surface": "迷っている",
+          "transitivity": "自動詞",
+          "agency_note": "内省迷失状态自动词；完整未缩约的『ている』放慢并拉沉了迷茫的重量"
+        }
+      ],
+      "modality_sentence_final": {
+        "form": "書面調現在継続「〜ている」",
+        "pragmatic_effect": "冷静、坦诚、毫无掩饰的自我剖析"
+      },
+      "syntax_rhetoric": {
+        "word_order_or_ellipsis": "省略主语与迷茫对象；远称指示词『あれ』制造高语境留白",
+        "rhetorical_devices": [
+          "时间副词叠压（あれから＋もう＋ずっと）",
+          "非对称省略美学（L15实唱『迷っている』未省い vs L16实唱『探してる』省い！）"
+        ],
+        "register_balance": "书面完整体『迷っている』置于TAKU INOUE半拍律动（Rhodes+干鼓）上，产生冷静都市自白质感"
+      },
+      "orthography_punctuation": {
+        "kanji_kana_choices": "『迷っている』用汉字『迷』配完整『ている』，视觉与听觉同步沉重绵长",
+        "punctuation_marks": [],
+        "visual_typography_note": "画面坠入空荡漆黑的舞台地板，星街独自醒来"
+      },
+      "prosody_vocal_audit": {
+        "pitch_contour_and_dynamics": "亲自精听original_16bit.wav(01:36-01:41.8)：伴奏骤减为极简半拍律动，人声退至贴耳平静的胸声自语",
+        "breath_and_caesura": "『あれからも(う)』轻巧切入，『ずっと ま・よっ・て・い・る』尾音『い・る』缓缓下沉落定",
+        "accent_and_articulation": "实证保留『い』音节，与下一句L16利落缩约的『さがしてる』形成一沉一跃的精妙声乐对照"
+      },
+      "untranslatable_emotion": {
+        "core_element": "あれからもうずっと ＋ 迷っている（未缩约实唱）",
+        "literal_zh": "从那以后已经一直正迷茫着",
+        "idiomatic_zh": "自那以后便一直迷茫至今",
+        "translation_loss": "中文无法复现『あれ（那个彼此心照不宣的节点）』的含蓄指代，更无法保留演唱中『もう／も』的微秒听觉叠影以及L15未省『い』vs L16省『い』的呼吸差异"
+      },
+      "elliptical_interpretations": {
+        "omitted_elements": "『あれ』的具体事件指代省略；主语省略",
+        "primary_reading": "自《Stellar Stellar》成名乃至实现武道馆梦想之后，反而陷入“接下来该去向何方”的长期迷茫",
+        "alternative_readings": [
+          "自L01那个最初的午后起，八年来其实从未真正停止过迷茫——所谓坚定只是带着迷茫前行"
+        ]
+      }
+    },
+    {
+      "line_id": 16,
+      "section": "Verse 2",
+      "audio_section_id": "S07",
+      "start_s": 102.0,
+      "end_s": 106.8,
+      "is_non_lexical": false,
+      "jp_text": "宛てのない夜も星を探している",
+      "mv_screen_text": "宛てのない夜も星を探している (L)",
+      "written_kana": "あてのないよるもほしをさがしている",
+      "verified_sung_kana": "あてのないよるもほしをさがしてる",
+      "written_mora_count": 17,
+      "sung_mora_count": 16,
+      "mora_per_sec": 3.33,
+      "particles": [
+        {
+          "surface": "の",
+          "grammatical_role": "格助詞（主格の連体化）",
+          "pragmatic_nuance": "『宛てのない』＝没有收件人/没有归宿坐标的"
+        },
+        {
+          "surface": "も",
+          "grammatical_role": "取り立て助詞（譲歩・包括）",
+          "pragmatic_nuance": "『夜も』＝即便在漫无目的的黑夜里（也不例外）"
+        },
+        {
+          "surface": "を",
+          "grammatical_role": "格助詞（探索目的語）",
+          "pragmatic_nuance": "即使看不见航向，依然锁定唯一对象『星』"
+        }
+      ],
+      "conjunctions": [],
+      "tense_aspect": {
+        "form": "書面「探している」（17拍）→ 実唱口語縮約「さがしてる」（16拍）",
+        "written_vs_sung_elision": "亲自精听original_16bit.wav(01:41.5-01:46.2)确证：本句**真实发生了い抜き缩约**（唱作『さがしてる』），与L15完整唱出『まよっている』形成惊艳的“迷茫停滞（ている）× 搜寻律动（てる）”声学不对称！",
+        "temporal_function": "与L15并置构成“一边迷茫、一边寻找”的当代存在状态，并伏笔L23主动希求『探してたい』"
+      },
+      "verbs_transitivity": [
+        {
+          "lemma": "探す",
+          "surface": "探している（実唱：さがしてる）",
+          "transitivity": "他動詞",
+          "agency_note": "主动搜寻他动词；在L15自动词『迷っている』之后立即以他动词接住，显露绝不躺平的底色"
+        }
+      ],
+      "modality_sentence_final": {
+        "form": "現在継続平叙（書面ている／実唱てる）",
+        "pragmatic_effect": "既像习惯成自然，又像暗夜中的微弱固执"
+      },
+      "syntax_rhetoric": {
+        "word_order_or_ellipsis": "省略主语与“夜为何无处投递”的上下文",
+        "rhetorical_devices": [
+          "汉字表記双关（宛て×当て：音同字异的书信/目的地叠加）",
+          "书面与演唱的い抜き非对称对位"
+        ],
+        "register_balance": "雅致文学汉字『宛て』与TAKU INOUE半拍口语切分『さがしてる』完美合体"
+      },
+      "orthography_punctuation": {
+        "kanji_kana_choices": "【顶级表記妙笔】通常表“漫无目的”多写『当てのない』或平假名『あてのない』，此处偏用专指“收件人/信件投递去处”的汉字『宛て』！瞬间令黑夜带有“写好却不知寄往何处的书信/无人签收的歌声”的文学哀愁，视觉与听觉双线并行",
+        "punctuation_marks": [],
+        "visual_typography_note": "画面居左，对应暗黑舞台与便签纸柱的孤独空间"
+      },
+      "prosody_vocal_audit": {
+        "pitch_contour_and_dynamics": "亲自精听original_16bit.wav(01:41.5-01:46.5)：轻盈而有节奏弹性的中低音胸混",
+        "breath_and_caesura": "『あてのないよるも』后微顿入拍，随后利落切分送出『ほしをさがしてる』",
+        "accent_and_articulation": "实唱『さがしてる』清脆嵌入反拍律动，与L15拖沉的『まよっている』形成鲜明动态张力"
+      },
+      "untranslatable_emotion": {
+        "core_element": "宛てのない夜（汉字『宛て』与同音『当て』的视觉—听觉双关）",
+        "literal_zh": "没有收件地址的夜晚也在寻找星星",
+        "idiomatic_zh": "即便在漫无目的的夜晚也依然寻找着星光",
+        "translation_loss": "中文翻译只能在“漫无目的的夜（译当て）”与“无处投递的夜（译宛て）”之间二选一，必然割裂日语『宛て（あて）』以一字兼摄“迷失方向”与“寄信无门”的凄美复义"
+      },
+      "elliptical_interpretations": {
+        "omitted_elements": "主语省略；『星』指代开放",
+        "primary_reading": "即便在看不清下一站目标（如武道馆后）的黑夜里，仍在寻找值得奔赴的光芒",
+        "alternative_readings": [
+          "『宛てのない夜』＝不知道自己的歌声能否抵达谁心中的寂静长夜，而『星』＝听见歌声的那个人/新的自己"
+        ]
+      }
+    },
+    {
+      "line_id": 17,
+      "section": "Verse 2",
+      "audio_section_id": "S07",
+      "start_s": 107.0,
+      "end_s": 111.8,
+      "is_non_lexical": false,
+      "jp_text": "何ができるかだって分からなくて",
+      "mv_screen_text": "何ができるかだって | 分からなくて (L)",
+      "written_kana": "なにができるかだってわからなくて",
+      "verified_sung_kana": "なにができるかだってわからなくて",
+      "written_mora_count": 16,
+      "sung_mora_count": 16,
+      "mora_per_sec": 3.33,
+      "particles": [
+        {
+          "surface": "が",
+          "grammatical_role": "格助詞（可能動詞の対象）",
+          "pragmatic_nuance": "疑问词『何』作可能对象，暴露对自身能力边界的深层怀疑"
+        },
+        {
+          "surface": "か",
+          "grammatical_role": "疑問助詞（間接疑問節形成）",
+          "pragmatic_nuance": "将『何ができる』名词化为内省疑问从句"
+        },
+        {
+          "surface": "だって",
+          "grammatical_role": "副助詞・取り立て助詞（極端例示「〜さえも」）",
+          "pragmatic_nuance": "【核心语法对照点！】这是标题词『だって』在正文中的**首次现身**，却刻意伪装成**句内取り立て副助词**（＝さえも：“连自己究竟能做些什么也弄不明白”），与L40句首接续词『だって僕は星だから』形成一词二格、由自我贬抑到自我确证的惊天逆转！"
+        }
+      ],
+      "conjunctions": [],
+      "tense_aspect": {
+        "form": "可能現在「できる」＋ 否定テ形原因「分からなくて」",
+        "written_vs_sung_elision": "一致",
+        "temporal_function": "作为心理成因，直接导出L18『少し張り付いた笑顔だった』的职业面具"
+      },
+      "verbs_transitivity": [
+        {
+          "lemma": "できる",
+          "surface": "できる",
+          "transitivity": "自動詞（可能・能力）",
+          "agency_note": "能力质疑"
+        },
+        {
+          "lemma": "分かる",
+          "surface": "分からなくて",
+          "transitivity": "自動詞（認知）",
+          "agency_note": "否定形式揭示认知无力感；注意此处用汉字『分からなくて』，与两句后L19平假名『わかってる』形成惊人同词异写！"
+        }
+      ],
+      "modality_sentence_final": {
+        "form": "否定原因テ形「〜なくて」",
+        "pragmatic_effect": "无可奈何的脆弱叹息，铺垫假笑背后的真伤"
+      },
+      "syntax_rhetoric": {
+        "word_order_or_ellipsis": "省略主语（僕に／僕が）与受众（誰のために）",
+        "rhetorical_devices": [
+          "『だって』的语法双面埋伏（副助词→接续词）",
+          "同词异写对比（L17 汉字『分からなくて』理性困惑 × L19 平假名『わかってる』情感洞彻）",
+          "跨曲呼应（《Stellar Stellar》『僕だって君と同じ』、《綺麗事》『こんな声だって伝わらなくて』）"
+        ],
+        "register_balance": "贴近内心的日常口语自白"
+      },
+      "orthography_punctuation": {
+        "kanji_kana_choices": "【精妙同词异写】L17写汉字『分からなくて』，侧重“客观理性上分不清、算不明白自己有什么用”；紧接L19改写平假名『わかってる わかってる』，侧重“情感深处痛彻心扉却不愿面对的明了”",
+        "punctuation_marks": [],
+        "visual_typography_note": "MV刻意在『何ができるかだって | 分からなくて』处切分，精准凸显句内『だって』"
+      },
+      "prosody_vocal_audit": {
+        "pitch_contour_and_dynamics": "亲自精听original_16bit.wav(01:46.8-01:51.8)：在『だっ・て』上给出轻巧的反拍切分重音，随即柔和下沉滑入脆弱的『わからなくて』",
+        "breath_and_caesura": "『何ができるか』与『だって』之间咬字紧贴律动，似无奈耸肩自语",
+        "accent_and_articulation": "此处『だって』语势轻柔自嘲，与L40雷霆万钧的『だって』构成同一音串的冰火两极"
+      },
+      "untranslatable_emotion": {
+        "core_element": "何ができるかだって（句内副助词『だって』的柔弱自贬与标题暗伏）",
+        "literal_zh": "连能做什么也都不知道",
+        "idiomatic_zh": "连自己究竟能做些什么也弄不明白",
+        "translation_loss": "中文译作“连……也”后，完全抹平了本句『だって』与歌名及高潮『だって僕は』在词形与音韵上的隐秘血缘关系"
+      },
+      "elliptical_interpretations": {
+        "omitted_elements": "『（僕に／誰のために）何ができるか』主语与受益对象均省略",
+        "primary_reading": "在急速扩张的偶像工业与巨大期待面前，怀疑自己除了唱歌之外还能为粉丝、团队或世界做些什么",
+        "alternative_readings": [
+          "站在独立事务所与主流出道十字路口时，对未知新规则的真实自我怀疑"
+        ]
+      }
+    },
+    {
+      "line_id": 18,
+      "section": "Verse 2",
+      "audio_section_id": "S07",
+      "start_s": 112.0,
+      "end_s": 116.8,
+      "is_non_lexical": false,
+      "jp_text": "少し張り付いた笑顔だった",
+      "mv_screen_text": "少し張り付いた笑顔だった (L)",
+      "written_kana": "すこしはりついたえがおだった",
+      "verified_sung_kana": "すこしはりついたえがおだった",
+      "written_mora_count": 14,
+      "sung_mora_count": 14,
+      "mora_per_sec": 2.92,
+      "particles": [],
+      "conjunctions": [],
+      "tense_aspect": {
+        "form": "結果状態連体形「張り付いた」＋ 過去断定「だった」",
+        "written_vs_sung_elision": "一致",
+        "temporal_function": "由L15-17的现在迷茫突然退回过去断定『だった』——仿佛在照镜子/翻老照片时，终于敢把昔日那张职业假笑归档为“过去式”"
+      },
+      "verbs_transitivity": [
+        {
+          "lemma": "張り付く",
+          "surface": "張り付いた",
+          "transitivity": "自動詞（複合動詞）",
+          "agency_note": "极其锋利的异化自动词！笑容不是由心绽放，而是像湿纸/面具一样“紧贴粘死在脸上（張り付く）”——一针见血剖开偶像/VTuber营业面具的疏离痛感"
+        }
+      ],
+      "modality_sentence_final": {
+        "form": "過去断定「だった」（無終助詞）",
+        "pragmatic_effect": "不加『な』或『んだ』的冷峻收尾，如一记静默自剖，随即引爆Bridge全乐队摇滚轰鸣"
+      },
+      "syntax_rhetoric": {
+        "word_order_or_ellipsis": "省略主语（当時の僕の顔は／あの日の僕は）",
+        "rhetorical_devices": [
+          "控えめ表現二次出现（『少し』×2：L02 少し寒かったな / L18 少し張り付いた笑顔だった——用轻描淡写包裹深重疲惫）",
+          "物化/面具隐喻（張り付く）",
+          "跨曲呼应（《綺麗事》『カラーフィルターの奥で笑ってる』）"
+        ],
+        "register_balance": "冷静克制的私小说白描笔法"
+      },
+      "orthography_punctuation": {
+        "kanji_kana_choices": "『張り付いた』『笑顔』双汉字组合把“紧绷撕裂感”与“甜美符号”并置，产生令人窒息的反讽质感",
+        "punctuation_marks": [],
+        "visual_typography_note": "画面呈现暗舞台上独自站在光影里的特写，随后01:57切入软木板老照片蒙太奇"
+      },
+      "prosody_vocal_audit": {
+        "pitch_contour_and_dynamics": "亲自精听original_16bit.wav(01:52.0-01:56.8)：低回、贴耳、近乎赤裸的克制吐字，在01:56末尾干脆落下，为01:57摇滚吉他重击制造极致静默反差",
+        "breath_and_caesura": "『すこしはりついた』后微顿，缓缓念出『えがおだった』",
+        "accent_and_articulation": "『えがおだった』没有任何甜腻尾音，以平静略带苦涩的直声收束"
+      },
+      "untranslatable_emotion": {
+        "core_element": "少し ＋ 張り付いた笑顔だった",
+        "literal_zh": "曾是稍微贴粘在脸上的笑容",
+        "idiomatic_zh": "那曾是一张略显僵硬贴在脸上的笑容",
+        "translation_loss": "中文“僵硬”只写肌肉紧绷，“假笑”又过于尖刻自责；日语『少し張り付いた』用『少し』体谅当时努力营业的自己，又用『張り付く』精准画出面具紧贴皮肤却与内心分离的凉意"
+      },
+      "elliptical_interpretations": {
+        "omitted_elements": "笑容归属者与场景省略",
+        "primary_reading": "星街在镜头、舞台与外界期待前不得不维持的略显勉强的偶像微笑",
+        "alternative_readings": [
+          "也可映射所有在职场与社交场戴着『少し張り付いた笑顔』强撑的普通听众"
+        ]
+      }
+    },
+    {
+      "line_id": 19,
+      "section": "Bridge",
+      "audio_section_id": "S08",
+      "start_s": 117.0,
+      "end_s": 121.0,
+      "is_non_lexical": false,
+      "jp_text": "本当はわかってる わかってる",
+      "mv_screen_text": "本当は | わかってる (L, over Stellar Stellar studio photo)",
+      "written_kana": "ほんとうはわかってるわかってる",
+      "verified_sung_kana": "ほんとうはわかってるわかってる",
+      "written_mora_count": 15,
+      "sung_mora_count": 15,
+      "mora_per_sec": 3.75,
+      "particles": [
+        {
+          "surface": "は",
+          "grammatical_role": "対比の係助詞",
+          "pragmatic_nuance": "『本当は』隐含强烈表里对比（“表面上装作迷茫或微笑，但心里其实清清楚楚”）"
+        }
+      ],
+      "conjunctions": [],
+      "tense_aspect": {
+        "form": "現在状態・口語縮約「わかってる（い抜き）」× 2",
+        "written_vs_sung_elision": "书面与演唱均省『い』并叠用，传递压抑不住的急迫内心自白",
+        "temporal_function": "打破Verse 2的低回沉郁，直入当下赤裸的内心觉醒"
+      },
+      "verbs_transitivity": [
+        {
+          "lemma": "わかる",
+          "surface": "わかってる（反復）",
+          "transitivity": "自動詞（認知・自覚）",
+          "agency_note": "与L17否定『分からなくて』形成180度反转：外部能做什么或许不懂，但内在最根本的真相我其实比谁都懂！"
+        }
+      ],
+      "modality_sentence_final": {
+        "form": "同語反復（Epizeuxis）",
+        "pragmatic_effect": "连说两遍『わかってる』并非傲慢，而是像按住胸口对自己喊话——强迫自己不再逃避、不再粉饰"
+      },
+      "syntax_rhetoric": {
+        "word_order_or_ellipsis": "倒装前置谓语：先喊出『本当はわかってる わかってる』，再于L20补出明白的内容『綺麗な言葉じゃ足りないこと』！",
+        "rhetorical_devices": [
+          "同语反复（Epizeuxis）",
+          "倒装句（先述『わかってる』后补宾语从句L20『〜こと』）",
+          "同词异写（平假名『わかってる』vs L17 汉字『分からなくて』）"
+        ],
+        "register_balance": "高烈度口语宣泄体"
+      },
+      "orthography_punctuation": {
+        "kanji_kana_choices": "『本当』用汉字锚定“真实”，紧接『わかってる』改用全平假名，流露出卸下理性盔甲后的情绪赤裸；注意与《綺麗事》『「本当」が見えなくなってしまうんだ』形成词脉直连",
+        "punctuation_marks": [
+          "半角空格"
+        ],
+        "visual_typography_note": "MV正叠印在《Stellar Stellar》录音室档案照片P02之上，直刺代表作背后的清醒自觉"
+      },
+      "prosody_vocal_audit": {
+        "pitch_contour_and_dynamics": "亲自精听original_16bit.wav(01:57.0-02:01.0)：全乐队摇滚吉他骤然炸响！『ほん・とー・は』大幅上扬强力拉升，紧接两声急促咬切的『わかってる・わかってる』",
+        "breath_and_caesura": "『ほんとうは』后微抬，两遍『わかってる』紧密咬合毫无喘息",
+        "accent_and_articulation": "促音『っ』极具摇滚冲击力，将隐忍已久的清醒撕裂释放"
+      },
+      "untranslatable_emotion": {
+        "core_element": "本当はわかってる わかってる（平假名同语反复＋倒装悬念）",
+        "literal_zh": "其实是明白着的，明白着的",
+        "idiomatic_zh": "其实我心里明白，我都明白",
+        "translation_loss": "日语以动词进行体『わかってる』反覆叠加，带着“早就懂却一直试图装不懂、此刻终于绷不住承认”的急促焦灼；且L17汉字『分からなくて』与L19平假名『わかってる』的视觉冷暖差在中文里完全消失"
+      },
+      "elliptical_interpretations": {
+        "omitted_elements": "主语与对话对象省略；宾语延迟至L20才揭晓",
+        "primary_reading": "对自己内心的直面承认：“别装了，我早就明白漂亮话救不了我”",
+        "alternative_readings": [
+          "也可读作回应外界批评/担忧时的倔强反驳：“不用你们提醒，我心里其实都明白！”"
+        ]
+      }
+    },
+    {
+      "line_id": 20,
+      "section": "Bridge",
+      "audio_section_id": "S08",
+      "start_s": 121.2,
+      "end_s": 124.8,
+      "is_non_lexical": false,
+      "jp_text": "綺麗な言葉じゃ足りないこと",
+      "mv_screen_text": "綺麗な言葉じゃ足りないこと (R, over mirror photo)",
+      "written_kana": "きれいなことばじゃたりないこと",
+      "verified_sung_kana": "きれいなことばじゃたりないこと",
+      "written_mora_count": 14,
+      "sung_mora_count": 14,
+      "mora_per_sec": 3.89,
+      "particles": [
+        {
+          "surface": "じゃ",
+          "grammatical_role": "複合助詞「では」の口語縮約（条件・基準限定）",
+          "pragmatic_nuance": "比书面『では』更具不屑于虚饰的直白口语痛快感"
+        }
+      ],
+      "conjunctions": [],
+      "tense_aspect": {
+        "form": "否定現在「足りない」＋ 形式名詞「こと」（体言止め兼L19の倒置目的語）",
+        "written_vs_sung_elision": "【校勘重大实证】UtaTen/Oricon将『だから』误粘在本句末尾写作『足りないことだから』，但亲自精听original_16bit.wav(02:01-02:05)确证：『こと』于02:04.2清晰收束，随后出现长达**~0.8秒的完整吸气换气停顿**，再由『だから』领起L21！与MV中Kazuhiro Niwa将『だからいまもここにいる』独立纵书居中完全吻合！",
+        "temporal_function": "普遍真理性的现在否定判断"
+      },
+      "verbs_transitivity": [
+        {
+          "lemma": "足りる",
+          "surface": "足りない",
+          "transitivity": "自動詞",
+          "agency_note": "不足/不够——不仅否定“漂亮话”的虚伪（如《綺麗事》），更精准点明“单靠光鲜词藻**分量不够**”"
+        }
+      ],
+      "modality_sentence_final": {
+        "form": "名詞化終止「〜こと」",
+        "pragmatic_effect": "既闭合L19的倒装宾语（本当はわかってる、綺麗な言葉じゃ足りないこと[を]），又以冷峻的名词止斩钉截铁落槌"
+      },
+      "syntax_rhetoric": {
+        "word_order_or_ellipsis": "倒装补足L19宾语并省略格助词『を』",
+        "rhetorical_devices": [
+          "倒装句法闭合",
+          "全曲诗学宣言（直接阐明为何本曲采用0%外来语与素朴日常词汇！）",
+          "直连2025年《綺麗事》核心母题"
+        ],
+        "register_balance": "口语缩约『じゃ』+ 诗学警句结构"
+      },
+      "orthography_punctuation": {
+        "kanji_kana_choices": "『綺麗』『言葉』『足』汉字凝练，刻意不用『綺麗事』而用更宽阔的『綺麗な言葉』，把批判对象从虚伪人际拓展到一切华而不实的修辞本身",
+        "punctuation_marks": [],
+        "visual_typography_note": "叠印于镜前后台照片P06之上——照见自己，拒绝虚美"
+      },
+      "prosody_vocal_audit": {
+        "pitch_contour_and_dynamics": "亲自精听original_16bit.wav(02:01.0-02:04.5)：强劲直率的高位强混推进，在『こと』处干脆利落收声",
+        "breath_and_caesura": "02:04.2-02:05.0清晰的深吸气休止，铁证『だから』归属L21而非L20句尾",
+        "accent_and_articulation": "『きれいなことばじゃ』连贯迅疾，『たりないこと』咬字斩钉截铁"
+      },
+      "untranslatable_emotion": {
+        "core_element": "綺麗な言葉じゃ足りないこと（『じゃ』的口语痛切＋『こと』的倒装落槌）",
+        "literal_zh": "靠漂亮话是不够的这件事",
+        "idiomatic_zh": "单靠冠冕堂皇的漂亮话是远远不够的",
+        "translation_loss": "中文不易重现日语『本当はわかってる / 綺麗な言葉じゃ足りないこと』先抛情绪、再以名词『こと』无助词砸落的倒装呼吸感，也易淡化『綺麗』与2025年单曲《綺麗事》的字面直链"
+      },
+      "elliptical_interpretations": {
+        "omitted_elements": "『（何を伝えるのに／誰を救うのに）足りない』的具体对象省略",
+        "primary_reading": "单靠偶像工业的标准漂亮话或工整赞美，不足以表达真实的挣扎，也不足以抵达听众内心",
+        "alternative_readings": [
+          "自指本曲歌词创作论：正因为华丽词藻不够用，才删光片假名和童话修辞，写出如此赤裸平实的一首歌"
+        ]
+      }
+    },
+    {
+      "line_id": 21,
+      "section": "Bridge",
+      "audio_section_id": "S08",
+      "start_s": 125.0,
+      "end_s": 129.5,
+      "is_non_lexical": false,
+      "jp_text": "だからいまもここにいる",
+      "mv_screen_text": "だからいまもここにいる (vertical center dividing sky & starchart)",
+      "written_kana": "だからいまもここにいる",
+      "verified_sung_kana": "だからいまもここにいる",
+      "written_mora_count": 11,
+      "sung_mora_count": 11,
+      "mora_per_sec": 2.44,
+      "particles": [
+        {
+          "surface": "も",
+          "grammatical_role": "取り立て助詞（継続・類推強調）",
+          "pragmatic_nuance": "『いまも』＝经历了那么多之后，此刻依然如故"
+        },
+        {
+          "surface": "に",
+          "grammatical_role": "格助詞（存在場所）",
+          "pragmatic_nuance": "精准锚定肉身存在的坐标『ここに』"
+        }
+      ],
+      "conjunctions": [
+        {
+          "surface": "だから",
+          "role": "順接因果接続詞（句首独立起動）"
+        }
+      ],
+      "tense_aspect": {
+        "form": "存在現在「いる」",
+        "written_vs_sung_elision": "一致",
+        "temporal_function": "把“漂亮话不够用”这一认知直接转化为当下活生生的在场证明（『いまもここにいる』）——正因为语言有限，才必须以整个身体与声音留在这里！"
+      },
+      "verbs_transitivity": [
+        {
+          "lemma": "いる",
+          "surface": "いる",
+          "transitivity": "自動詞（有生物存在動詞）",
+          "agency_note": "全曲最朴素也最沉重的存在动词！用有生物『いる』而非无生物『ある』，宣示自己并非冰冷二次元符号，而是呼吸着、活着的生命主体"
+        }
+      ],
+      "modality_sentence_final": {
+        "form": "存在平叙「いる」",
+        "pragmatic_effect": "无可辩驳的在场宣言"
+      },
+      "syntax_rhetoric": {
+        "word_order_or_ellipsis": "省略主语（僕は）——依旧延迟『僕』的出场直到L26！",
+        "rhetorical_devices": [
+          "全平假名视觉净化（11字0汉字！）",
+          "因果连接词远程镜像（L21 句首『だから』× L40 句末『星だから』）"
+        ],
+        "register_balance": "返璞归真到孩童般的极简纯和语"
+      },
+      "orthography_punctuation": {
+        "kanji_kana_choices": "【神级表記选择】本可写作『だから今も此処に居る』或『今もここにいる』，却将『今』也卸去汉字，铸成**全曲唯一一句长达11拍的全平假名句子『だからいまもここにいる』**！在摇滚间奏最激烈的视听分割线上，以毫无硬笔划遮挡的11个平假名呈现极致赤诚与透明肉身感！",
+        "punctuation_marks": [],
+        "visual_typography_note": "MV中以竖排居中横亘在星空与复古星图/黄金星盘怀表的分界波浪上，成为时空枢纽"
+      },
+      "prosody_vocal_audit": {
+        "pitch_contour_and_dynamics": "亲自精听original_16bit.wav(02:05.0-02:09.2)：深吸气后于『だから』强劲起爆，『いまも』推至情绪高点，『ここにいる』沉稳有力地扎根落地",
+        "breath_and_caesura": "起于0.8秒大吸气之后，以胸腔共鸣贯穿全句",
+        "accent_and_articulation": "『だから』咬字极具推力，彻底打破歌词网站误作句尾弱化的误读"
+      },
+      "untranslatable_emotion": {
+        "core_element": "だからいまもここにいる（全平假名『いまもここにいる』＋有生物存在动词『いる』）",
+        "literal_zh": "所以现在也在这里活着/在着",
+        "idiomatic_zh": "正因如此，此刻我才依然站在这里",
+        "translation_loss": "中文无法呈现11字全平假名在汉字丛林中突然剥落一切武装的视觉震撼，也无法直观区分日语有生物『いる』所携带的“活生生在场”温度"
+      },
+      "elliptical_interpretations": {
+        "omitted_elements": "主语省略；『ここ』的空间所指多重",
+        "primary_reading": "正因光靠漂亮话不够，所以我此刻仍活生生站在舞台与音乐里继续用声音证明",
+        "alternative_readings": [
+          "也可读作对屏幕外听众的低语：“正因为光靠文字不够，我此刻才依然待在你能听见的这里”"
+        ]
+      }
+    },
+    {
+      "line_id": 22,
+      "section": "Bridge",
+      "audio_section_id": "S08",
+      "start_s": 129.7,
+      "end_s": 131.2,
+      "is_non_lexical": false,
+      "jp_text": "止まらない",
+      "mv_screen_text": "止まらない (L, flanking gaming-chair photo)",
+      "written_kana": "とまらない",
+      "verified_sung_kana": "とまらない",
+      "written_mora_count": 5,
+      "sung_mora_count": 5,
+      "mora_per_sec": 3.33,
+      "particles": [],
+      "conjunctions": [],
+      "tense_aspect": {
+        "form": "自動詞否定現在「止まらない」",
+        "written_vs_sung_elision": "一致",
+        "temporal_function": "一举击碎L04的过去脆弱『立ち止まりそうだったな』，宣告不可阻挡的当下动能"
+      },
+      "verbs_transitivity": [
+        {
+          "lemma": "止まる",
+          "surface": "止まらない",
+          "transitivity": "自動詞（否定）",
+          "agency_note": "选用自动词否定『止まらない（停不下来）』而非他动词否定『止めない（我不让它停）』——意味奔跑与歌唱已化作源自生命深处、连自己也压不住的自然惯性！"
+        }
+      ],
+      "modality_sentence_final": {
+        "form": "断定否定短句",
+        "pragmatic_effect": "仅5音拍的脉冲式宣言，急剧加速Bridge情绪爬坡"
+      },
+      "syntax_rhetoric": {
+        "word_order_or_ellipsis": "省略主语（僕／足／心臓／音楽／時間）——多重主语开放！",
+        "rhetorical_devices": [
+          "极短对偶脉冲（L22 止まらない 5拍 / L23 探してたい 6拍）",
+          "词义闭环（反击L04『立ち止まりそうだったな』）",
+          "跨曲呼应（《Stellar Stellar》『今宵音楽はずっとずっと止まない』）"
+        ],
+        "register_balance": "凝练直白的摇滚宣誓口语"
+      },
+      "orthography_punctuation": {
+        "kanji_kana_choices": "单汉字『止』立于句首，极具制动与冲破制动的视觉反差",
+        "punctuation_marks": [],
+        "visual_typography_note": "画面左侧紧贴电竞椅日常照片P10，与右侧L23『探してたい』形成左右夹击"
+      },
+      "prosody_vocal_audit": {
+        "pitch_contour_and_dynamics": "亲自精听original_16bit.wav(02:09.2-02:10.3)：短促有力的断奏式强混爆发，节奏感极强",
+        "breath_and_caesura": "几乎不留停顿，紧贴节拍甩给L23『探してたい』",
+        "accent_and_articulation": "『と・ま・ら・な・い』咬字颗粒分明，像迈开大步的鼓点"
+      },
+      "untranslatable_emotion": {
+        "core_element": "止まらない（零主语自动词否定）",
+        "literal_zh": "停不下来",
+        "idiomatic_zh": "不会停下脚步 / 停不下来",
+        "translation_loss": "中文译为“不会停下脚步”把自动词偷偷改写成了意志主语控制，丢失了日语自动词『止まらない』同时指涉“我的脚步、我的心跳、这首歌、这颗彗星的轨道全都不由自主地停不下来”的多重冲动感"
+      },
+      "elliptical_interpretations": {
+        "omitted_elements": "主语完全省略",
+        "primary_reading": "（僕の歩みは／僕は）不再停步",
+        "alternative_readings": [
+          "（胸の衝動／涙／音楽は）根本停不下来",
+          "（時代や時間は）永不停歇，因此我更要追寻下去"
+        ]
+      }
+    },
+    {
+      "line_id": 23,
+      "section": "Bridge",
+      "audio_section_id": "S08",
+      "start_s": 131.3,
+      "end_s": 132.8,
+      "is_non_lexical": false,
+      "jp_text": "探してたい",
+      "mv_screen_text": "探してたい (R, flanking gaming-chair photo)",
+      "written_kana": "さがしてたい",
+      "verified_sung_kana": "さがしてたい",
+      "written_mora_count": 6,
+      "sung_mora_count": 6,
+      "mora_per_sec": 4.0,
+      "particles": [],
+      "conjunctions": [],
+      "tense_aspect": {
+        "form": "継続アスペクト＋願望助動詞の口語縮約「〜ていたい → 〜てたい」",
+        "written_vs_sung_elision": "书面与演唱均缩约作『探してたい』（6拍），令情感冲动如脱口而出般滚烫真挚",
+        "temporal_function": "将L16无奈而被动似的持续状态『星を探している』，升华为主动拥抱、渴望永续的生命姿态『探してたい』！"
+      },
+      "verbs_transitivity": [
+        {
+          "lemma": "探す",
+          "surface": "探してたい",
+          "transitivity": "他動詞（継続願望）",
+          "agency_note": "不是『探したい（想找一下/找到就行）』，而是『探してたい（想要一直处于寻找之中）』——把“未竟的追寻”本身确立为幸福与意义！"
+        }
+      ],
+      "modality_sentence_final": {
+        "form": "継続願望「〜てたい」",
+        "pragmatic_effect": "滚烫、诚恳、略带少年气的持续执着"
+      },
+      "syntax_rhetoric": {
+        "word_order_or_ellipsis": "省略主语与宾语（何を探してたい？）",
+        "rhetorical_devices": [
+          "与L22短句疾走配对",
+          "动词体貌质变（L16 探している → L23 探してたい）"
+        ],
+        "register_balance": "极具体温的口语缩约『てたい』"
+      },
+      "orthography_punctuation": {
+        "kanji_kana_choices": "『探』汉字配轻盈口语尾缀『してたい』，一字破题",
+        "punctuation_marks": [],
+        "visual_typography_note": "居右与L22居左对称，紧接高速照片闪回直冲武道馆"
+      },
+      "prosody_vocal_audit": {
+        "pitch_contour_and_dynamics": "亲自精听original_16bit.wav(02:10.3-02:11.6)：紧随L22切分上扬，迫切炙热的强混音色",
+        "breath_and_caesura": "快速换气后顺势推向L24高潮乐句",
+        "accent_and_articulation": "『さがしてたい』尾音清亮有力，充满向前奔跑的推进力"
+      },
+      "untranslatable_emotion": {
+        "core_element": "探してたい（『ていたい→てたい』持续态愿望缩约）",
+        "literal_zh": "想要一直正在寻找着",
+        "idiomatic_zh": "想要一直追寻下去",
+        "translation_loss": "日语『〜ていたい』将“持续存在状态（ている）”直接装入“渴望（たい）”之中，并借口语省『い』剥去书面生硬感；中文“想要一直追寻下去”难以传达“享受并珍爱‘寻找过程本身’而非急于拿到结果”的微秒体貌感"
+      },
+      "elliptical_interpretations": {
+        "omitted_elements": "主语与搜寻宾语（星／答え／新しい景色／本当の自分）完全省略",
+        "primary_reading": "想要一直追寻那颗星、以及属于自己的答案（连接L26『答えを』）",
+        "alternative_readings": [
+          "即使实现了武道馆等阶段性目标，依然想要永远保持“寻找下一片未知风景”的旅人状态"
+        ]
+      }
+    },
+    {
+      "line_id": 24,
+      "section": "Bridge",
+      "audio_section_id": "S08",
+      "start_s": 133.2,
+      "end_s": 136.0,
+      "is_non_lexical": false,
+      "jp_text": "終わりをいつか迎えるなら",
+      "mv_screen_text": "終わりをいつか迎えるなら (L-center, over backstage & Budokan montage)",
+      "written_kana": "おわりをいつかむかえるなら",
+      "verified_sung_kana": "おわりをいつかむかえるなら",
+      "written_mora_count": 13,
+      "sung_mora_count": 13,
+      "mora_per_sec": 4.64,
+      "particles": [
+        {
+          "surface": "を",
+          "grammatical_role": "格助詞（直接目的語）",
+          "pragmatic_nuance": "把『終わり（终结）』置于他动词宾格——主体不再被终结追赶，而是正面向它走去"
+        }
+      ],
+      "conjunctions": [
+        {
+          "surface": "なら",
+          "role": "仮定条件助動詞（前提受容「もし〜であるならば」）"
+        }
+      ],
+      "tense_aspect": {
+        "form": "未来仮定条件「迎えるなら」＋ 不定未来副詞「いつか」",
+        "written_vs_sung_elision": "一致",
+        "temporal_function": "全曲最震撼的哲学转折！与L01『始まり』构成生命起迄闭环，并彻底颠覆2021《Stellar Stellar》拒绝未来的少年逃避（『明日なんて来ないままでいて』）——2026年的星街直面“一切终有尽头”的有限性！"
+      },
+      "verbs_transitivity": [
+        {
+          "lemma": "迎える",
+          "surface": "迎える",
+          "transitivity": "他動詞",
+          "agency_note": "【极具尊严的他动词选择！】不用被动无奈的自动词『終わりが来るなら（如果终结来临）』，而用主动挺身而出迎候的他动词『終わりを迎えるなら（如果终将亲自迎接终结）』！一字之差，将无常宿命改写为主体从容赴约的英雄气度！（且在《Stellar Stellar》里『迎えに行く王子様』也用了同一个动词『迎える』！）"
+        }
+      ],
+      "modality_sentence_final": {
+        "form": "前提仮定「〜なら」",
+        "pragmatic_effect": "冷静接受有限性前提，借以衬托后文L25-26孤注一掷的价值抉择"
+      },
+      "syntax_rhetoric": {
+        "word_order_or_ellipsis": "省略主语（僕が／僕らが／この物語が）与『終わり』的限定定语",
+        "rhetorical_devices": [
+          "首尾时间轴闭合（L01 始まり × L24 終わり）",
+          "动词自主性提升（迎える vs 来る）",
+          "跨曲价值观翻转（《Stellar Stellar》逃避明日 → 本曲直面终结）"
+        ],
+        "register_balance": "清峻庄重而不失平易的抒情叙事体"
+      },
+      "orthography_punctuation": {
+        "kanji_kana_choices": "『終わり』『迎える』用汉字稳稳托住生死的重量，『いつか』用平假名留出未定之期的柔光",
+        "punctuation_marks": [],
+        "visual_typography_note": "正叠印于后台疲惫照P15与八角形日本武道馆舞台背影P16之上——在生涯巅峰时刻直书“终结”，震撼力达到顶峰"
+      },
+      "prosody_vocal_audit": {
+        "pitch_contour_and_dynamics": "亲自精听original_16bit.wav(02:12.0-02:15.5)：高速高能攀升（4.64拍/秒），在『むかえるな・らーーー』上拉出璀璨高昂的胸混长音",
+        "breath_and_caesura": "从『さがしてたい』紧接冲上，在『なら』高点蓄满气势转入L25",
+        "accent_and_articulation": "『おわりを』吐字毫无忌讳或怯懦，充满坦荡面对有限人生的凛冽光芒"
+      },
+      "untranslatable_emotion": {
+        "core_element": "終わりをいつか迎えるなら（他动词『迎える』× 前提受容『なら』）",
+        "literal_zh": "如果总有一天要亲自迎接终结的话",
+        "idiomatic_zh": "倘若终有一天必将迎来终结",
+        "translation_loss": "中文“迎来”偏自动顺承，易稀释日语『終わりを迎える』以他动词主动出迎的庄重仪态，以及与《Stellar Stellar》『迎えに行く王子様だ』共享同一核心动词『迎える』的隐秘回响"
+      },
+      "elliptical_interpretations": {
+        "omitted_elements": "主语与“什么的终结”完全省略",
+        "primary_reading": "VTuber/偶像职业生涯终有一天会迎来毕业、谢幕或时代更迭",
+        "alternative_readings": [
+          "物理生命的终结（既然人终有一死，活法更不能照抄平庸标准答案）",
+          "某一个人生阶段（如单纯hololive时期或武道馆前旧时代）的落幕",
+          "听众与星街共享的这段青春陪伴/一场演出的终将散场"
+        ]
+      }
+    },
+    {
+      "line_id": 25,
+      "section": "Bridge",
+      "audio_section_id": "S08",
+      "start_s": 136.3,
+      "end_s": 141.5,
+      "is_non_lexical": false,
+      "jp_text": "月並みな正解よりも",
+      "mv_screen_text": "月並みな正解よりも (L)",
+      "written_kana": "つきなみなせいかいよりも",
+      "verified_sung_kana": "つきなみなせいかいよりも",
+      "written_mora_count": 12,
+      "sung_mora_count": 12,
+      "mora_per_sec": 2.31,
+      "particles": [
+        {
+          "surface": "よりも",
+          "grammatical_role": "比較格助詞「より」＋ 強調係助詞「も」",
+          "pragmatic_nuance": "比单纯『より』语气更沉稳坚决，彻底推开世俗既定的“标准正确答案”"
+        }
+      ],
+      "conjunctions": [],
+      "tense_aspect": {
+        "form": "比較名詞句（無時制）",
+        "written_vs_sung_elision": "一致",
+        "temporal_function": "与L26构成价值观比较对举，撑起Bridge的宏大张力"
+      },
+      "verbs_transitivity": [],
+      "modality_sentence_final": {
+        "form": "比較提示「〜よりも」",
+        "pragmatic_effect": "扬弃平庸范本，为L26全曲第一个『僕』的爆破登场清场铺路"
+      },
+      "syntax_rhetoric": {
+        "word_order_or_ellipsis": "比较从句，依存于L26同样省略了谓语的『僕だけの「らしい」答えを』",
+        "rhetorical_devices": [
+          "精妙语义对立（正解＝唯一外部标准答案 × L26 答え＝多元个人回应）",
+          "汉字微天体暗纹（『月並み』暗含『月』字，原义“按月循例、流于平庸”，与本曲『星』意象构成微妙天体字面反衬！）"
+        ],
+        "register_balance": "极具日本近代文学批评色彩的雅俗融合词『月並み』（正冈子规近代俳句革新核心批评术语！）"
+      },
+      "orthography_punctuation": {
+        "kanji_kana_choices": "选用汉字『月並み』而非『ありきたり』或『普通』：不仅字形俊逸，更带有“按月照章办事、缺乏原创生命力的陈词滥调”的精准文体锋芒；且『正解』对比L26『答え』，精准拆解“外在判定的对错”vs“内在生成的回答”",
+        "punctuation_marks": [],
+        "visual_typography_note": "伴随抽象星空光轨与浑天仪作画展开"
+      },
+      "prosody_vocal_audit": {
+        "pitch_contour_and_dynamics": "亲自精听original_16bit.wav(02:16.0-02:20.0)：语速骤降至2.31拍/秒，以宽阔恢弘的旋律大弧线徐徐蓄压",
+        "breath_and_caesura": "『つきなみな』与『せいかい』间有轻微戏剧化拉宽，『よりも』滑向L26毫不泄劲",
+        "accent_and_articulation": "咬字厚重昂扬，充满对世俗套路的傲然超越"
+      },
+      "untranslatable_emotion": {
+        "core_element": "月並みな正解（『月並み』的文学史韵味＋『正解 vs 答え』语义裂变）",
+        "literal_zh": "比起按月循例的正确答案",
+        "idiomatic_zh": "比起千篇一律的标准答案",
+        "translation_loss": "中文“千篇一律”失去『月並み』在日语文学传统（正冈子规批判『月並調』）中专指“僵化套路美学”的精确刃口，也容易模糊日语『正解（考试标准答案）』与下一句『答え（人生答卷）』一字之差的哲学分水岭"
+      },
+      "elliptical_interpretations": {
+        "omitted_elements": "主句谓语省略（想要/选择/寻找）",
+        "primary_reading": "拒绝照搬业界对VTuber、女性偶像或主流歌手的既定模板（Studio STELLAR＋Echoes的非常规混合路线）",
+        "alternative_readings": [
+          "对听众的人生寄语：比起社会量产的标准人生剧本，不如活出自己的答案"
+        ]
+      }
+    },
+    {
+      "line_id": 26,
+      "section": "Bridge",
+      "audio_section_id": "S08",
+      "start_s": 141.8,
+      "end_s": 149.4,
+      "is_non_lexical": false,
+      "jp_text": "僕だけの「らしい」答えを",
+      "mv_screen_text": "僕だけの「らしい」答えを (R)",
+      "written_kana": "ぼくだけのらしいこたえを",
+      "verified_sung_kana": "ぼくだけのらしいこたえを",
+      "written_mora_count": 12,
+      "sung_mora_count": 12,
+      "mora_per_sec": 1.58,
+      "particles": [
+        {
+          "surface": "だけ",
+          "grammatical_role": "副助詞（排他限定）",
+          "pragmatic_nuance": "在全曲延迟长达**141.8秒**后，第一人称『僕』终于破壳而出，立即锁死『だけ（唯独属于我）』的不可替代性！"
+        },
+        {
+          "surface": "の",
+          "grammatical_role": "格助詞（所属）",
+          "pragmatic_nuance": "确立主体的绝对归属"
+        },
+        {
+          "surface": "を",
+          "grammatical_role": "格助詞（懸空目的語・述語省略）",
+          "pragmatic_nuance": "【神级句法悬置！】以赤裸宾格『答えを』结束整个Bridge——故意省略主句谓语（探してたい／選びたい／見つけたい／生きたい／描く），让全曲第一段声乐大高潮悬在渴望与抉择的半空中，随即坠入落サビ的极静钢琴！"
+        }
+      ],
+      "conjunctions": [],
+      "tense_aspect": {
+        "form": "述語省略・懸空目的格（無時制）",
+        "written_vs_sung_elision": "一致；但声乐实听发现极具巧思的“有声引号停顿”！",
+        "temporal_function": "面向未来开放的未定宣言，承接L23『探してたい』又超越单一动词"
+      },
+      "verbs_transitivity": [],
+      "modality_sentence_final": {
+        "form": "懸空目的格「〜を」（言い差し的祈願・決意）",
+        "pragmatic_effect": "与歌名『だって僕は』形成姊妹悬置结构——一个悬主语『僕は』，一个悬宾语『答えを』！"
+      },
+      "syntax_rhetoric": {
+        "word_order_or_ellipsis": "主句谓语完全省略；孤立接尾词『らしい』独立作连体修饰语（破格元语言用法！）",
+        "rhetorical_devices": [
+          "全曲首次出现『僕』（延迟141.8秒！）",
+          "元语言破格用法（抽离接尾词『らしい』并加日式钩括号『「らしい」』）",
+          "悬空宾格『を』与歌名悬置遥相呼应"
+        ],
+        "register_balance": "高度现代日语语用巧思（反标签化金属质感）"
+      },
+      "orthography_punctuation": {
+        "kanji_kana_choices": "【双套引号对比核心点】此处刻意使用**日式单钩括号「らしい」**，而L30刻意改用**西式弯双引号“大切なもの”**！『「らしい」』标示对外界常挂在嘴边的“像星街风格（すいせいらしい）／像偶像（アイドルらしい）”之类标签的抽离、审视与主体夺回——不是别人定义我像什么，而是我自己定义什么才叫『「らしい」』！",
+        "punctuation_marks": [
+          "日式鉤括弧「」「」"
+        ],
+        "visual_typography_note": "画面居右伴随光之列车冲天爆发的作画高潮"
+      },
+      "prosody_vocal_audit": {
+        "pitch_contour_and_dynamics": "亲自精听original_16bit.wav(02:20.0-02:29.5)重大发现：『ぼくだけの』声震四野后，在02:22.2-02:23.2刻意留出**长达~1.0秒的戏剧停顿**，以时间休止符直接唱出**有声引号**！随即『らしいーーー』飞跃高空，『こ・た・え・をーーーーー』展开长达4秒的震撼胸混长音，在02:29.5骤然跌落至绝对静音！",
+        "breath_and_caesura": "『僕だけの』与『「らしい」』之间的1秒停顿完美听觉化了标点『「 」』",
+        "accent_and_articulation": "语速骤降至1.58拍/秒（全曲次慢，仅次于L40），赋予首个『僕』与『答えを』史诗般的分量"
+      },
+      "untranslatable_emotion": {
+        "core_element": "僕だけの「らしい」答えを（孤立接尾词『「らしい」』＋悬空宾格『を』＋1秒有声引号停顿）",
+        "literal_zh": "把只属于我的“像……的”答案……",
+        "idiomatic_zh": "我更想要只属于我的、具有“我风格”的答案",
+        "translation_loss": "日语『らしい』本是黏着接尾词（不能脱离名词单用），此处强行将其独立并用『「 」』框起，同时暗含“像样的”“符合我本色的”“反讽外界贴的‘像某某’标签”三重语义；中文被迫扩写为“具有我风格的”后，原词冷峻利落的元语言破格感几乎损失殆尽"
+      },
+      "elliptical_interpretations": {
+        "omitted_elements": "『「（誰／何）らしい」』的前置名词省略；句末谓语动词省略",
+        "primary_reading": "『僕だけの（僕）「らしい」答えを（見つけたい／選びたい／探してたい）』——寻找只属于星街本色的独特道路",
+        "alternative_readings": [
+          "『「らしい」』也可反讽读作“哪怕旁人看来不过是‘好像有点那么回事（らしい）’的不完美答案，只要是只属于我的就够了”（日语『らしい』的推量/似是而非义！）",
+          "省略谓语亦可承接L24『迎える』或L10『描く』：描绘/迎来只属于我的答案"
+        ]
+      }
+    },
+    {
+      "line_id": 27,
+      "section": "Chorus 2 (Ochikabi)",
+      "audio_section_id": "S09",
+      "start_s": 151.0,
+      "end_s": 153.7,
+      "is_non_lexical": false,
+      "jp_text": "何千と光っていたって",
+      "mv_screen_text": "何千と光っていたって (R vertical 縦書き)",
+      "written_kana": "なんぜんとひかっていたって",
+      "verified_sung_kana": "なんぜんとひかっていたって",
+      "written_mora_count": 13,
+      "sung_mora_count": 13,
+      "mora_per_sec": 4.81,
+      "particles": [
+        {
+          "surface": "と",
+          "grammatical_role": "概数副詞化格助詞",
+          "pragmatic_nuance": "在极静钢琴中重提『何千』，不再是外界喧嚣压迫，而化为静谧浩瀚的宇宙背景"
+        },
+        {
+          "surface": "たって",
+          "grammatical_role": "口語逆接譲歩助詞",
+          "pragmatic_nuance": "第二次潜伏的『〜たって』回声，语气从副歌1的抗辩转为轻声自白"
+        }
+      ],
+      "conjunctions": [],
+      "tense_aspect": {
+        "form": "継続譲歩「光っていたって」",
+        "written_vs_sung_elision": "一致",
+        "temporal_function": "以同一句词重返内心寂静，检验信念剥离声浪外衣后是否依然成立"
+      },
+      "verbs_transitivity": [
+        {
+          "lemma": "光る",
+          "surface": "光っていたって",
+          "transitivity": "自動詞",
+          "agency_note": "画面中万千繁星尽褪，唯剩中央一颗明暗呼吸的孤星"
+        }
+      ],
+      "modality_sentence_final": {
+        "form": "静謐な口語譲歩「〜たって」",
+        "pragmatic_effect": "从嘶吼确认沉淀为私密耳语"
+      },
+      "syntax_rhetoric": {
+        "word_order_or_ellipsis": "同L09，但在落サビ（Ochikabi）语境中完成情绪语义重塑",
+        "rhetorical_devices": [
+          "同词异境复现（音量与编曲剧变重构语义温度）",
+          "纵书排版标识内心独白"
+        ],
+        "register_balance": "极度私密的内心日记体"
+      },
+      "orthography_punctuation": {
+        "kanji_kana_choices": "同L09；但MV由横排切换为右侧细明朝体**纵书（縦書き）**，在视觉语法上划出神圣而静谧的内心圣殿",
+        "punctuation_marks": [],
+        "visual_typography_note": "夹持画面中央缓缓明灭的青金色八芒孤星"
+      },
+      "prosody_vocal_audit": {
+        "pitch_contour_and_dynamics": "亲自精听original_16bit.wav(02:31.0-02:33.7)：从L26雷鸣般的4秒长音瞬间跌入纯钢琴伴奏下的晶莹气声轻唱，几乎能听见话筒前的微妙唇齿呼吸！",
+        "breath_and_caesura": "所有辅音锋芒柔化，连绵如水晶滑落",
+        "accent_and_articulation": "与副歌1形成极致动静镜像，暴露出摇滚盔甲之下最澄澈的少女声底"
+      },
+      "untranslatable_emotion": {
+        "core_element": "同词『何千と光っていたって』的声乐—排版语义重写",
+        "literal_zh": "纵使有几千道光芒闪耀",
+        "idiomatic_zh": "纵使有成千上万道光芒闪耀",
+        "translation_loss": "纯文字翻译无法呈现日语纵书排版与落サビ气声演唱所带来的“从宣战退回心底自问”的语用降维"
+      },
+      "elliptical_interpretations": {
+        "omitted_elements": "同L09",
+        "primary_reading": "在一切喧嚣与荣光退去后，内心依然坦然承认那万千星光的浩瀚",
+        "alternative_readings": [
+          "也可读作独自站在高处（如武道馆之后）俯瞰万千光点时的静寂独白"
+        ]
+      }
+    },
+    {
+      "line_id": 28,
+      "section": "Chorus 2 (Ochikabi)",
+      "audio_section_id": "S09",
+      "start_s": 153.7,
+      "end_s": 156.5,
+      "is_non_lexical": false,
+      "jp_text": "たった一つを描いていた",
+      "mv_screen_text": "たった一つを描いていた (L vertical 縦書き)",
+      "written_kana": "たったひとつをえがいていた",
+      "verified_sung_kana": "たったひとつをえがいていた",
+      "written_mora_count": 13,
+      "sung_mora_count": 13,
+      "mora_per_sec": 4.64,
+      "particles": [
+        {
+          "surface": "を",
+          "grammatical_role": "格助詞（直接目的語）",
+          "pragmatic_nuance": "在绝对静谧中重申那唯一执念"
+        }
+      ],
+      "conjunctions": [],
+      "tense_aspect": {
+        "form": "過去継続「描いていた」",
+        "written_vs_sung_elision": "一致",
+        "temporal_function": "轻声回望一路走来的唯一描画，直接通向L29的悬崖变奏问句"
+      },
+      "verbs_transitivity": [
+        {
+          "lemma": "描く",
+          "surface": "描いていた",
+          "transitivity": "他動詞",
+          "agency_note": "在轻柔气声中呈现出近乎祈祷的纯粹心念"
+        }
+      ],
+      "modality_sentence_final": {
+        "form": "静謐な過去継続",
+        "pragmatic_effect": "褪去一切逞强后的赤子坦诚"
+      },
+      "syntax_rhetoric": {
+        "word_order_or_ellipsis": "同L10",
+        "rhetorical_devices": [
+          "纵书左右对称（R L27 × L L28）",
+          "同词温柔变奏"
+        ],
+        "register_balance": "静谧私语体"
+      },
+      "orthography_punctuation": {
+        "kanji_kana_choices": "汉字『一つ』在左侧纵书如一颗垂直垂落的星芒",
+        "punctuation_marks": [],
+        "visual_typography_note": "随后画面切换为列车停在断裂铁轨尽头"
+      },
+      "prosody_vocal_audit": {
+        "pitch_contour_and_dynamics": "亲自精听original_16bit.wav(02:33.7-02:36.5)：纤细、轻盈、带有温润微颤的弱混音色",
+        "breath_and_caesura": "轻柔收尾，平顺接入L29",
+        "accent_and_articulation": "『たった』促音不再凌厉，化作珍而重之的轻触"
+      },
+      "untranslatable_emotion": {
+        "core_element": "弱声重唱『たった一つを描いていた』",
+        "literal_zh": "仅仅描绘着唯一一个",
+        "idiomatic_zh": "我所描绘的始终唯有那唯一一颗",
+        "translation_loss": "文字层面与L10完全一致，但其情绪重量已被前文L19-L26的自剖彻底改写——此时听来已带有心疼自己一路孤行的怜惜"
+      },
+      "elliptical_interpretations": {
+        "omitted_elements": "同L10",
+        "primary_reading": "历经迷茫与自我解剖后，仍诚实承认心中始终只描绘着那一颗星",
+        "alternative_readings": [
+          "也可读作“哪怕走到了铁轨尽头，我过去所做的一切也只是在描绘那唯一一颗星而已”"
+        ]
+      }
+    },
+    {
+      "line_id": 29,
+      "section": "Chorus 2 (Ochikabi)",
+      "audio_section_id": "S09",
+      "start_s": 156.7,
+      "end_s": 161.2,
+      "is_non_lexical": false,
+      "jp_text": "その星の行方はどこ？",
+      "mv_screen_text": "その星の行方はどこ？ (R, beside broken rail terminus)",
+      "written_kana": "そのほしのゆくえはどこ",
+      "verified_sung_kana": "そのほしのゆくえはどこ",
+      "written_mora_count": 11,
+      "sung_mora_count": 11,
+      "mora_per_sec": 2.44,
+      "particles": [
+        {
+          "surface": "の",
+          "grammatical_role": "連体修飾格助詞",
+          "pragmatic_nuance": "精准替换L11『名前』为『行方（去向/下落）』，音拍数严丝合缝同为11拍！"
+        },
+        {
+          "surface": "は",
+          "grammatical_role": "主題提示・係助詞",
+          "pragmatic_nuance": "把问题核心从“身份认同（我是谁）”转向“目标达成后的存在焦虑（未来去向何方）”"
+        }
+      ],
+      "conjunctions": [],
+      "tense_aspect": {
+        "form": "現在疑問文「〜はどこ？」",
+        "written_vs_sung_elision": "一致",
+        "temporal_function": "全曲A-B-A设问弧线的B核心拐点！当列车驶至悬崖断轨（象征武道馆等既定梦想终站），身份之问暂时退场，方向之问赤裸浮现"
+      },
+      "verbs_transitivity": [],
+      "modality_sentence_final": {
+        "form": "疑問「どこ？」",
+        "pragmatic_effect": "脆弱、茫然、凝望虚空的静默追问"
+      },
+      "syntax_rhetoric": {
+        "word_order_or_ellipsis": "省略提问主体与预设答案",
+        "rhetorical_devices": [
+          "等音拍替换变奏（なまえはなに 6拍 → ゆくえはどこ 6拍！）",
+          "A-B-A设问结构的唯一异质核心"
+        ],
+        "register_balance": "雅致抒情词『行方（ゆくえ）』配日常口语疑问『どこ？』"
+      },
+      "orthography_punctuation": {
+        "kanji_kana_choices": "『行方』兼有“前行方向”与“失踪下落”双重日语语感（行方不明），暗含梦想实现后险些迷失星辰下落的失重焦虑",
+        "punctuation_marks": [
+          "全角問号「？」"
+        ],
+        "visual_typography_note": "画面正对停止在断裂木质铁轨悬崖前的深蓝银河列车，图文互证达致巅峰"
+      },
+      "prosody_vocal_audit": {
+        "pitch_contour_and_dynamics": "亲自精听original_16bit.wav(02:36.7-02:41.2)：『そのほしの ゆくえは』后静谧休止半拍，轻如羽毛般送出略带假声/头声色彩的『どこ』",
+        "breath_and_caesura": "02:41.2-02:41.8静默呼吸间隙，随后弦乐悄然苏醒托起全曲顿悟L30",
+        "accent_and_articulation": "『どこ』尾音悬空消散在夜色中，全无副歌1『何？』的锋利挑衅，唯有站在轨道尽头的脆弱诚实"
+      },
+      "untranslatable_emotion": {
+        "core_element": "その星の行方はどこ？（『行方』兼具“前程去向”与“下落不明”双义）",
+        "literal_zh": "那颗星的下落/去向在哪里？",
+        "idiomatic_zh": "那颗星的去向又在何方？",
+        "translation_loss": "中文译“去向”失去“下落不明（走丢了）”的慌乱，译“下落”又失去“未来航向”的动态感；日语『行方（ゆくえ）』以古雅和语一词兼吞过去追丢的惶惑与未来无路的茫然"
+      },
+      "elliptical_interpretations": {
+        "omitted_elements": "主语与对话对象省略",
+        "primary_reading": "实现武道馆等夙愿之后，列车停在断轨前：接下来星街すいせい这颗星要飞向哪里？",
+        "alternative_readings": [
+          "那颗昔日照亮自己的初心之星，如今究竟去哪儿了？（险些在忙碌与迷茫中弄丢）",
+          "对听众提问：我们共同追逐的那颗星，接下来将驶向何方？"
+        ]
+      }
+    },
+    {
+      "line_id": 30,
+      "section": "Chorus 2 (Ochikabi)",
+      "audio_section_id": "S09",
+      "start_s": 161.8,
+      "end_s": 167.0,
+      "is_non_lexical": false,
+      "jp_text": "ないまぜの感情が“大切なもの”なんだ",
+      "mv_screen_text": "ないまぜの感情が (L) | “大切なもの”なんだ (R)",
+      "written_kana": "ないまぜのかんじょうがたいせつなものなんだ",
+      "verified_sung_kana": "ないまぜのかんじょうがたいせつなものなんだ",
+      "written_mora_count": 20,
+      "sung_mora_count": 20,
+      "mora_per_sec": 3.85,
+      "particles": [
+        {
+          "surface": "の",
+          "grammatical_role": "連体修飾格助詞",
+          "pragmatic_nuance": "复现核心词『ないまぜの感情』"
+        },
+        {
+          "surface": "が",
+          "grammatical_role": "格助詞（排他焦点・総記の「が」）",
+          "pragmatic_nuance": "【全曲最撼动灵魂的一字助词革命！】对比L12『ないまぜの感情で（工具/附带状态）』，此处猛然替换为**排他性总记主格『が』**——“不是别的纯洁完美之物，**恰恰就是**这份喜忧焦虑拧绞在一起的混乱感情，才是那份‘珍贵之物’啊！”"
+        }
+      ],
+      "conjunctions": [],
+      "tense_aspect": {
+        "form": "現在本質断定「〜なんだ（のだ）」",
+        "written_vs_sung_elision": "一致",
+        "temporal_function": "【跨五年S/A级确证互文核心！】2021《Stellar Stellar》借《小王子》怯生生试探『本当に大切なものは目に見えないみたいなんだ（好像是肉眼看不见的呢）』；2026本句以**西式双引号**直引『“大切なもの”』，并**一举删去迟疑推量助动词『みたい』**，以掷地有声的本质顿悟『なんだ』完成五年跨时空的哲学作答！"
+      },
+      "verbs_transitivity": [],
+      "modality_sentence_final": {
+        "form": "説明・発見の「なんだ（のだ）」",
+        "pragmatic_effect": "恍然大悟后的温热确信——原来寻遍宇宙的宝藏，早就拧在自己胸口里"
+      },
+      "syntax_rhetoric": {
+        "word_order_or_ellipsis": "完整主谓判断句（AがBなんだ），在大量省略主语的歌词中如神谕般明晰落地",
+        "rhetorical_devices": [
+          "助词本体论反转（L12 で → L30 が）",
+          "跨文本明引（双引号“大切なもの”直指《Stellar Stellar》与《小王子》）",
+          "情态去弱化（みたいなんだ → なんだ）"
+        ],
+        "register_balance": "原生和语『ないまぜ』× 经典童话名句『“大切なもの”』× 滚烫口语顿悟『なんだ』"
+      },
+      "orthography_punctuation": {
+        "kanji_kana_choices": "【双套引号精密分工铁证】全曲仅两处引号：L26 用日式单钩括号『「らしい」』标示个人风格与反标签化；L30 专换**西式弯双引号『“大切なもの”』**标示跨文本（兼跨语种至圣埃克苏佩里 *L'essentiel*）的文献级直接引文！",
+        "punctuation_marks": [
+          "西式弯双引号「“」「”」"
+        ],
+        "visual_typography_note": "画面中星街背立于断轨站台，文字左右分置，将『ないまぜの感情が』与『“大切なもの”なんだ』在视觉上等量配平"
+      },
+      "prosody_vocal_audit": {
+        "pitch_contour_and_dynamics": "亲自精听original_16bit.wav(02:41.8-02:47.0)：弦乐渐强如暖潮漫涌，星街在主格助词『が』上轻轻点亮光晕，『たいせつなものなんだ』由清澈轻柔渐渐饱满温暖，字字含泪而笃定！",
+        "breath_and_caesura": "『ないまぜのかんじょうが』后极微气口，饱满托出『たいせつなものなんだ』",
+        "accent_and_articulation": "『なんだ』收束温柔而坚定，全无虚浮试探，正是删去『みたい』后的内心定锚"
+      },
+      "untranslatable_emotion": {
+        "core_element": "〜が“大切なもの”なんだ（排他『が』＋删去『みたい』的『なんだ』＋双引号）",
+        "literal_zh": "正是拧绞混搓的感情，才是“珍贵之物”啊",
+        "idiomatic_zh": "原来这错综交织的情感，本身就是那份“珍贵之物”啊",
+        "translation_loss": "中文“才是/本身就是”需增词才能勉强传出日语单个助词『が（总记排他）』的能量，且很难同时令读者瞬间听见2021年『みたいなんだ』被削去『みたい』后所迸发的五年成长回响"
+      },
+      "elliptical_interpretations": {
+        "omitted_elements": "『（目に見えない／ずっと探していた）“大切なもの”』的互文前情隐含在双引号中",
+        "primary_reading": "官方采访确证之核心题眼：正面作答《Stellar Stellar》与《小王子》中“肉眼看不见的珍贵之物”——它并非纯白无瑕的童话，而是泥沙俱下、喜悲不甘拧在一起的真实情感",
+        "alternative_readings": [
+          "也可读作对粉丝之间复杂羁绊（期待、担忧、陪伴、争吵与共鸣交织）的珍重肯定"
+        ]
+      }
+    },
+    {
+      "line_id": 31,
+      "section": "Chorus 2 (Ochikabi)",
+      "audio_section_id": "S09",
+      "start_s": 167.2,
+      "end_s": 168.5,
+      "is_non_lexical": false,
+      "jp_text": "ねえ",
+      "mv_screen_text": "ねえ (R vertical)",
+      "written_kana": "ねえ",
+      "verified_sung_kana": "ねえ",
+      "written_mora_count": 2,
+      "sung_mora_count": 2,
+      "mora_per_sec": 1.54,
+      "particles": [
+        {
+          "surface": "ねえ",
+          "grammatical_role": "感動詞・呼びかけ語（Vocative）",
+          "pragmatic_nuance": "【零第二人称代词奇迹！】全曲40句从未出现一次『君』『あなた』『お前』，唯独在顿悟之后吐出这一声赤裸亲密的呼格『ねえ』——不限定性别、身份、时空，直接贴近任何聆听者的耳畔！"
+        }
+      ],
+      "conjunctions": [],
+      "tense_aspect": {
+        "form": "無時制呼びかけ感動詞",
+        "written_vs_sung_elision": "一致",
+        "temporal_function": "从漫长内省独白（L01-L30）彻底破壁、转向外部对话者的唯一开关"
+      },
+      "verbs_transitivity": [],
+      "modality_sentence_final": {
+        "form": "親密な呼びかけ「ねえ」",
+        "pragmatic_effect": "既像轻扯衣袖的低唤，又像打破第四面墙前的一记静默叩门"
+      },
+      "syntax_rhetoric": {
+        "word_order_or_ellipsis": "彻底省略呼唤对象（谁？过去的自己？未来的自己？屏幕前的你？）",
+        "rhetorical_devices": [
+          "全曲最短词句（仅2音拍）",
+          "零第二人称代词下的纯粹呼格破壁"
+        ],
+        "register_balance": "最私密、零距离的日常亲密口语"
+      },
+      "orthography_punctuation": {
+        "kanji_kana_choices": "纯平假名2字，柔弱却足以撬动整首曲子的情感洪峰",
+        "punctuation_marks": [],
+        "visual_typography_note": "画面中星街张开戴手套的右手，掌心绽放出温暖白金色八芒星，纵书『ねえ』浮于右侧"
+      },
+      "prosody_vocal_audit": {
+        "pitch_contour_and_dynamics": "亲自精听original_16bit.wav(02:47.2-02:48.2)：极其贴耳、轻柔、几乎如耳畔低语的气声『ねえ』，随后紧接令人屏息的2秒军鼓滚奏与弦乐急剧爬坡！",
+        "breath_and_caesura": "02:48.2-02:50.2长达两秒的声浪蓄压沉默，把全部戏剧张力吊至顶点",
+        "accent_and_articulation": "温柔轻吐，与两秒后撕裂胸腔的L32『聞いてよ』构成全曲最动魄惊心的声压反差"
+      },
+      "untranslatable_emotion": {
+        "core_element": "ねえ（零对象亲密呼格）",
+        "literal_zh": "喂 / 呐 / 诶",
+        "idiomatic_zh": "呐",
+        "translation_loss": "中文“喂”过于粗粝，“呐”偏二次元译制腔，“听我说”又提前剧透了L32；日语『ねえ』天然带有无防备的信赖感与拉近距离的体温，难以找到完全等值且不矫情的中文单字"
+      },
+      "elliptical_interpretations": {
+        "omitted_elements": "被呼唤对象100%省略",
+        "primary_reading": "向屏幕前/舞台下的听众打破第四面墙发出最赤诚的呼唤",
+        "alternative_readings": [
+          "2026年的星街回头向2018年在房间里发抖的旧日自己轻声喊话",
+          "面向尚未抵达的“未来的自己”留下跨越时间的语音讯号"
+        ]
+      }
+    },
+    {
+      "line_id": 32,
+      "section": "Chorus 2 (Ochikabi)",
+      "audio_section_id": "S09",
+      "start_s": 170.5,
+      "end_s": 172.6,
+      "is_non_lexical": false,
+      "jp_text": "聞いてよ",
+      "mv_screen_text": "ねえ 聞いてよ (R vertical)",
+      "written_kana": "きいてよ",
+      "verified_sung_kana": "きいてよ",
+      "written_mora_count": 4,
+      "sung_mora_count": 4,
+      "mora_per_sec": 1.9,
+      "particles": [
+        {
+          "surface": "よ",
+          "grammatical_role": "終助詞（切実な働きかけ・懇願兼宣言）",
+          "pragmatic_nuance": "『聞いて』若不加『よ』偏命令，加『ください』又过于客套疏离；唯有『聞いてよ』完美熔铸“不容回避的倔强要求”与“渴望被真正听见的孩子气恳求”！"
+        }
+      ],
+      "conjunctions": [],
+      "tense_aspect": {
+        "form": "動詞テ形依頼・命令「聞いて」＋ 終助詞「よ」",
+        "written_vs_sung_elision": "一致",
+        "temporal_function": "【八年声脉终极反转！】2021《GHOST》怯生生发问『僕のこの声が聞こえてる？（你能听见我这声音吗？—自动词聞こえる）』；2026年彻底抛弃被动试探，改以他动词祈使喊出『聞いてよ（听我说啊 / 请听我唱啊！）』！"
+      },
+      "verbs_transitivity": [
+        {
+          "lemma": "聞く",
+          "surface": "聞いてよ",
+          "transitivity": "他動詞（依頼・祈使）",
+          "agency_note": "主动要求听者倾听的他动词——将发声权与被听见的渴望堂堂正正摊开在阳光之前"
+        }
+      ],
+      "modality_sentence_final": {
+        "form": "親密かつ切迫した依頼「〜てよ」",
+        "pragmatic_effect": "孤注一掷的情感决堤，一举轰开终副歌黎明大门"
+      },
+      "syntax_rhetoric": {
+        "word_order_or_ellipsis": "省略倾听宾语（何を聞いてよ？——我的歌？我的真心话？我接下来的答案？）与对象",
+        "rhetorical_devices": [
+          "跨曲动词自他转型（《GHOST》自动词『聞こえてる？』→ 本曲他动词『聞いてよ』）",
+          "4音拍嘶喊起爆"
+        ],
+        "register_balance": "彻底卸去偶像客套的赤裸真情口语"
+      },
+      "orthography_punctuation": {
+        "kanji_kana_choices": "汉字『聞』而非『聴』：『聞』更贴近自然听觉与日常倾诉（“听我说呀”），不带『聴』的端坐欣赏疏离感",
+        "punctuation_marks": [],
+        "visual_typography_note": "右侧纵书与『ねえ』并列，画面中万道星光丝带自掌心冲天而起，黑夜裂向黎明草原"
+      },
+      "prosody_vocal_audit": {
+        "pitch_contour_and_dynamics": "亲自精听original_16bit.wav(02:50.3-02:52.8)：军鼓滚奏炸裂瞬间，星街爆发出全曲最具血肉撕裂感的胸混嘶喊『き・い・て・よーーーーー』，高音峰值隐约带有极其珍贵的自然情感微哑/颗粒感！",
+        "breath_and_caesura": "一气冲撞直入02:53.6终副歌全乐队曙光洪流",
+        "accent_and_articulation": "『よーーー』彻底推开喉腔，把积蓄三分钟的全部脆弱转化为无畏呐喊"
+      },
+      "untranslatable_emotion": {
+        "core_element": "聞いてよ（『聞』字日常倾诉感＋『〜てよ』倔强恳求双义）",
+        "literal_zh": "听啊",
+        "idiomatic_zh": "听我说啊 / 听我唱啊",
+        "translation_loss": "中文被迫在“听我说（偏语言）”与“听我唱（偏音乐）”之间择一，而日语无宾语『聞いてよ』同时拥抱“听我的歌”“听我这句憋了五年的真心话”“听我此刻的心跳”三重祈愿"
+      },
+      "elliptical_interpretations": {
+        "omitted_elements": "宾语（何を）与听者（誰に）双省略",
+        "primary_reading": "向全世界听众呐喊：听我的歌、听我接下来的终极告白吧！",
+        "alternative_readings": [
+          "向2018年躲在角落哭泣的旧日自己喊话：“听我说啊！你当年那些混杂的情绪全都是珍宝，你没有白费！”",
+          "向曾质疑虚拟歌手或星街音乐价值的整个主流乐坛发出堂堂正正的邀听宣言"
+        ]
+      }
+    },
+    {
+      "line_id": 33,
+      "section": "Final Chorus",
+      "audio_section_id": "S10",
+      "start_s": 173.6,
+      "end_s": 176.3,
+      "is_non_lexical": false,
+      "jp_text": "何千と光っていたって",
+      "mv_screen_text": "何千と光っていたって (L)",
+      "written_kana": "なんぜんとひかっていたって",
+      "verified_sung_kana": "なんぜんとひかっていたって",
+      "written_mora_count": 13,
+      "sung_mora_count": 13,
+      "mora_per_sec": 4.81,
+      "particles": [
+        {
+          "surface": "と",
+          "grammatical_role": "概数副詞化格助詞",
+          "pragmatic_nuance": "画面切入沐浴晨光的繁花草原，『何千』此刻不再是冷峻压迫的夜空群星，而与满原晨花与星光同辉"
+        },
+        {
+          "surface": "たって",
+          "grammatical_role": "口語逆接譲歩助詞",
+          "pragmatic_nuance": "第三次『〜たって』回声，即将迎来L40『だって』的彻底绽放"
+        }
+      ],
+      "conjunctions": [],
+      "tense_aspect": {
+        "form": "継続譲歩「光っていたって」",
+        "written_vs_sung_elision": "一致",
+        "temporal_function": "终副歌零升调（维持A♭大调）却以全编曲铜管弦乐与画面破晓重构了同一句词的情感色谱"
+      },
+      "verbs_transitivity": [
+        {
+          "lemma": "光る",
+          "surface": "光っていたって",
+          "transitivity": "自動詞",
+          "agency_note": "与天地万物竞相辉映的开放视域"
+        }
+      ],
+      "modality_sentence_final": {
+        "form": "高揚した口語譲歩",
+        "pragmatic_effect": "豁达明亮、充满释放感的昂扬姿态"
+      },
+      "syntax_rhetoric": {
+        "word_order_or_ellipsis": "同L09，但经历L30顿悟与L32破壁后听感焕然一新",
+        "rhetorical_devices": [
+          "终副歌不升调而靠语境/编曲/视觉翻转完成升华",
+          "第三次『たって』音韵蓄势"
+        ],
+        "register_balance": "宏阔明朗的摇滚抒情体"
+      },
+      "orthography_punctuation": {
+        "kanji_kana_choices": "回归横排字幕，标示走出私密黑夜重回辽阔天地",
+        "punctuation_marks": [],
+        "visual_typography_note": "画面中脚步踏过之处百花与星辉涟漪般盛放，迎着金色晨曦奔跑"
+      },
+      "prosody_vocal_audit": {
+        "pitch_contour_and_dynamics": "亲自精听original_16bit.wav(02:53.6-02:56.3)：较副歌1更宽阔明亮、充满笑意与开放泛音的高能胸混",
+        "breath_and_caesura": "紧承L32嘶喊零缝隙起爆",
+        "accent_and_articulation": "咬字明快畅达，毫不紧绷"
+      },
+      "untranslatable_emotion": {
+        "core_element": "第三次复现的『何千と光っていたって』",
+        "literal_zh": "纵使有几千道光芒闪耀",
+        "idiomatic_zh": "纵使有成千上万道光芒闪耀",
+        "translation_loss": "三度同一句词分别历经“暗夜抗争（L09）→ 孤星独白（L27）→ 晨曦奔跑（L33）”三重语用色谱蜕变，唯有结合人声腔体与画面光影方见其妙"
+      },
+      "elliptical_interpretations": {
+        "omitted_elements": "同L09",
+        "primary_reading": "在万千同行与繁星闪耀的广阔世界里，坦然奔跑着去拥抱属于自己的光芒",
+        "alternative_readings": [
+          "连同千万观众的光芒一起，化作清晨大地上共同闪烁的星海"
+        ]
+      }
+    },
+    {
+      "line_id": 34,
+      "section": "Final Chorus",
+      "audio_section_id": "S10",
+      "start_s": 176.3,
+      "end_s": 179.0,
+      "is_non_lexical": false,
+      "jp_text": "たった一つを描いていた",
+      "mv_screen_text": "たった一つを描いていた (L)",
+      "written_kana": "たったひとつをえがいていた",
+      "verified_sung_kana": "たったひとつをえがいていた",
+      "written_mora_count": 13,
+      "sung_mora_count": 13,
+      "mora_per_sec": 4.81,
+      "particles": [
+        {
+          "surface": "を",
+          "grammatical_role": "格助詞（直接目的語）",
+          "pragmatic_nuance": "三次守望的唯一信念，此刻已不再孤苦"
+        }
+      ],
+      "conjunctions": [],
+      "tense_aspect": {
+        "form": "過去継続「描いていた」",
+        "written_vs_sung_elision": "一致",
+        "temporal_function": "回望漫长执念，即将迎来最终命名揭晓"
+      },
+      "verbs_transitivity": [
+        {
+          "lemma": "描く",
+          "surface": "描いていた",
+          "transitivity": "他動詞",
+          "agency_note": "执着描绘终成现实风景"
+        }
+      ],
+      "modality_sentence_final": {
+        "form": "晴れやかな過去継続",
+        "pragmatic_effect": "骄傲而欣慰的回眸"
+      },
+      "syntax_rhetoric": {
+        "word_order_or_ellipsis": "同L10",
+        "rhetorical_devices": [
+          "全曲三重奏复归"
+        ],
+        "register_balance": "清朗宏阔"
+      },
+      "orthography_punctuation": {
+        "kanji_kana_choices": "汉字『一つ』依然锋锐璀璨",
+        "punctuation_marks": [],
+        "visual_typography_note": "持续纵览晨光草原疾跑长镜头"
+      },
+      "prosody_vocal_audit": {
+        "pitch_contour_and_dynamics": "亲自精听original_16bit.wav(02:56.3-02:59.0)：灿烂饱满的高位强混，伴随宏阔管弦对位旋律",
+        "breath_and_caesura": "流畅冲刺衔接L35",
+        "accent_and_articulation": "『たった』弹性十足，明亮开放"
+      },
+      "untranslatable_emotion": {
+        "core_element": "晨曦语境下的『たった一つを描いていた』",
+        "literal_zh": "仅仅描绘着唯一一个",
+        "idiomatic_zh": "我所描绘的始终唯有那唯一一颗",
+        "translation_loss": "三度重复的微妙声线明度递进无法单靠字面译文呈现"
+      },
+      "elliptical_interpretations": {
+        "omitted_elements": "同L10",
+        "primary_reading": "回望八年初心无悔：自始至终我都只描绘着那唯一一颗星",
+        "alternative_readings": [
+          "也可读作对台下每一个“独一无二的你”的回应"
+        ]
+      }
+    },
+    {
+      "line_id": 35,
+      "section": "Final Chorus",
+      "audio_section_id": "S10",
+      "start_s": 179.1,
+      "end_s": 183.6,
+      "is_non_lexical": false,
+      "jp_text": "その星の名前は何？",
+      "mv_screen_text": "その星の名前は何？ (L)",
+      "written_kana": "そのほしのなまえはなに",
+      "verified_sung_kana": "そのほしのなまえはなに",
+      "written_mora_count": 11,
+      "sung_mora_count": 11,
+      "mora_per_sec": 2.44,
+      "particles": [
+        {
+          "surface": "の",
+          "grammatical_role": "連体修飾格助詞",
+          "pragmatic_nuance": "闭合A-B-A设问弧线，重新召回命名之问"
+        },
+        {
+          "surface": "は",
+          "grammatical_role": "主題提示・係助詞",
+          "pragmatic_nuance": "此次发问已胸有成竹，只待16秒后L40揭晓终极答案"
+        }
+      ],
+      "conjunctions": [],
+      "tense_aspect": {
+        "form": "現在疑問文「〜は何？」",
+        "written_vs_sung_elision": "一致",
+        "temporal_function": "从L29『行方はどこ？』重新回归『名前は何？』——因为只要确知自己是谁，纵使前方没有现成铁轨，也能自己走出航线！"
+      },
+      "verbs_transitivity": [],
+      "modality_sentence_final": {
+        "form": "自信に満ちた設問「何？」",
+        "pragmatic_effect": "不再是迷惘追问，而是大幕揭晓前的明朗反问"
+      },
+      "syntax_rhetoric": {
+        "word_order_or_ellipsis": "同L11，形成严谨的A-B-A三段式问句拱门",
+        "rhetorical_devices": [
+          "A-B-A设问闭环（名前→行方→名前）",
+          "临门一脚的修辞蓄势"
+        ],
+        "register_balance": "爽朗明晰的口语设问"
+      },
+      "orthography_punctuation": {
+        "kanji_kana_choices": "全曲第三枚也是最后一枚『？』",
+        "punctuation_marks": [
+          "全角問号「？」"
+        ],
+        "visual_typography_note": "镜头随奔跑速度加速推进，日光渐盛"
+      },
+      "prosody_vocal_audit": {
+        "pitch_contour_and_dynamics": "亲自精听original_16bit.wav(02:59.1-03:03.6)：标志性切分停顿后，『な・に』干脆耀眼地炸开，声音里满溢破晓时的爽朗与骄傲",
+        "breath_and_caesura": "切分悬停极具节奏爆破力",
+        "accent_and_articulation": "较L11少了几分逼仄焦虑，多了豁然开朗的宣示感"
+      },
+      "untranslatable_emotion": {
+        "core_element": "回归后的『その星の名前は何？』",
+        "literal_zh": "那颗星的名字是什么？",
+        "idiomatic_zh": "那颗星的名字究竟是什么？",
+        "translation_loss": "A-B-A问句群中“由『名前』经『行方』再返『名前』”的认知飞跃，在单句翻译中不易一眼看出其螺旋上升的辩证关系"
+      },
+      "elliptical_interpretations": {
+        "omitted_elements": "同L11",
+        "primary_reading": "揭晓前夕的终极铺垫：那颗星就是『僕（星街すいせい）』",
+        "alternative_readings": [
+          "将命名权同时交还给屏幕前的每一位听众"
+        ]
+      }
+    },
+    {
+      "line_id": 36,
+      "section": "Final Chorus",
+      "audio_section_id": "S10",
+      "start_s": 184.2,
+      "end_s": 189.2,
+      "is_non_lexical": false,
+      "jp_text": "ないまぜの感情で 何かを掴もうとして",
+      "mv_screen_text": "ないまぜの感情で | 何かを掴もうとして",
+      "written_kana": "ないまぜのかんじょうでなにかをつかもうとして",
+      "verified_sung_kana": "ないまぜのかんじょうでなにかをつかもうとして",
+      "written_mora_count": 21,
+      "sung_mora_count": 21,
+      "mora_per_sec": 4.2,
+      "particles": [
+        {
+          "surface": "の",
+          "grammatical_role": "連体修飾格助詞",
+          "pragmatic_nuance": "重提『ないまぜの感情』"
+        },
+        {
+          "surface": "で",
+          "grammatical_role": "格助詞（手段・付帯状況）",
+          "pragmatic_nuance": "【辩证回归的语义重塑！】经过L30『ないまぜの感情が“大切なもの”なんだ』加冕之后，此处回到与L12一字不差的『ないまぜの感情で』，语义已发生脱胎换骨的升华——不再是“甩不掉的混乱包袱”，而是“怀揣着最珍贵的全部真情作为燃料，去抓向未来”！"
+        },
+        {
+          "surface": "を",
+          "grammatical_role": "格助詞（直接目的語）",
+          "pragmatic_nuance": "依然是开放的『何か』——因为未来无需被标准答案提前封死"
+        },
+        {
+          "surface": "と",
+          "grammatical_role": "企図引用格助詞",
+          "pragmatic_nuance": "持续伸手奔赴未知的生命姿态"
+        }
+      ],
+      "conjunctions": [],
+      "tense_aspect": {
+        "form": "意志企図テ形「掴もうとして」",
+        "written_vs_sung_elision": "一致（21音拍）",
+        "temporal_function": "辩证螺旋上升（正题L12 → 反题/顿悟L30 → 合题L36）"
+      },
+      "verbs_transitivity": [
+        {
+          "lemma": "掴む",
+          "surface": "掴もうとして",
+          "transitivity": "他動詞",
+          "agency_note": "从焦灼挣扎转化为满怀希冀的飞身奔抓"
+        }
+      ],
+      "modality_sentence_final": {
+        "form": "企図テ形",
+        "pragmatic_effect": "昂扬冲刺，直扑L37全曲最温柔的语法和解点"
+      },
+      "syntax_rhetoric": {
+        "word_order_or_ellipsis": "同L12",
+        "rhetorical_devices": [
+          "语义再语境化（Semantic Recontextualization：一字未改却彻底变色）"
+        ],
+        "register_balance": "原生和语与奔放摇滚律动的完美交融"
+      },
+      "orthography_punctuation": {
+        "kanji_kana_choices": "平假名『ないまぜ』此刻彻底化作褒义勋章",
+        "punctuation_marks": [
+          "半角空格"
+        ],
+        "visual_typography_note": "晨曦草原上笑容灿烂的奔跑侧颜"
+      },
+      "prosody_vocal_audit": {
+        "pitch_contour_and_dynamics": "亲自精听original_16bit.wav(03:04.2-03:09.2)：极具飞翔感与欣喜的疾走高能胸混",
+        "breath_and_caesura": "一气呵成冲入L37",
+        "accent_and_articulation": "每个音节都闪耀着释然与自豪的光泽"
+      },
+      "untranslatable_emotion": {
+        "core_element": "加冕后的『ないまぜの感情で』",
+        "literal_zh": "用拧绞混搓在一起的感情，试着去抓住什么",
+        "idiomatic_zh": "怀着错综交织的情感，拼命想要抓住些什么",
+        "translation_loss": "L12（で）→ L30（が）→ L36（で）的正反合助词循环是全曲最精巧的日语结构艺术，字面译成中文易被误视为简单副歌重复"
+      },
+      "elliptical_interpretations": {
+        "omitted_elements": "同L12",
+        "primary_reading": "怀揣着已确认为“珍宝”的喜怒哀乐与全部记忆，继续伸手抓向未知新世界",
+        "alternative_readings": [
+          "承认自己永远不会变成毫无瑕疵的圣人，正是带着这份人间混杂情绪去歌唱才真实动人"
+        ]
+      }
+    },
+    {
+      "line_id": 37,
+      "section": "Final Chorus",
+      "audio_section_id": "S10",
+      "start_s": 189.4,
+      "end_s": 193.2,
+      "is_non_lexical": false,
+      "jp_text": "幾度も転んだけど",
+      "mv_screen_text": "幾度も転んだけど (L)",
+      "written_kana": "いくどもころんだけど",
+      "verified_sung_kana": "いくどもころんだけど",
+      "written_mora_count": 10,
+      "sung_mora_count": 10,
+      "mora_per_sec": 2.63,
+      "particles": [
+        {
+          "surface": "も",
+          "grammatical_role": "数量累積強調の取り立て助詞",
+          "pragmatic_nuance": "毫不抹去过去的跌倒次数——成长不是遗忘伤痕，而是换一种眼光看待伤痕"
+        },
+        {
+          "surface": "けど",
+          "grammatical_role": "接続助詞（口語逆接・柔和な前置き・受容）",
+          "pragmatic_nuance": "【全曲最伟大的两拍语法—语音双重和解！】将L13充满不甘委屈的『のに』，不动声色地替换为平实豁达的口语『けど』！从“明明摔倒了那么多次（怨怼不平）”松弛为“虽说确实摔倒过好多次啦（淡然一笑、接纳过去）”；同时语音上从紧缩闭元音 /i/（のに）彻底打开为温暖圆唇后元音 /o/（けど）！"
+        }
+      ],
+      "conjunctions": [],
+      "tense_aspect": {
+        "form": "過去反復経験「転んだ」＋ 緩和逆接「けど」",
+        "written_vs_sung_elision": "一致",
+        "temporal_function": "与全部跌倒的过去握手言和，自然而然接向L38『まだここで歌ってる』"
+      },
+      "verbs_transitivity": [
+        {
+          "lemma": "転ぶ",
+          "surface": "転んだ",
+          "transitivity": "自動詞",
+          "agency_note": "同样的摔倒，因句末助词由『のに』变为『けど』，从屈辱伤疤化作含笑谈起的勋章"
+        }
+      ],
+      "modality_sentence_final": {
+        "form": "柔和な口語接続助詞「けど」",
+        "pragmatic_effect": "宽容、松弛、释怀，与昔日伤痛彻底和解"
+      },
+      "syntax_rhetoric": {
+        "word_order_or_ellipsis": "精准一词微调（のに → けど），其余8音拍纹丝不动",
+        "rhetorical_devices": [
+          "微观语法蜕变（のに → けど）",
+          "声学元音松弛共振（/o-i/ → /e-o/）"
+        ],
+        "register_balance": "雅词『幾度』与最温和日常口语『けど』握手言和"
+      },
+      "orthography_punctuation": {
+        "kanji_kana_choices": "『幾度も転んだ』保持原貌，唯尾二平假名『のに→けど』如春雪消融",
+        "punctuation_marks": [],
+        "visual_typography_note": "正对应MV 03:13 晨曦侧颜奔跑中骤然绽放的明朗笑颜！"
+      },
+      "prosody_vocal_audit": {
+        "pitch_contour_and_dynamics": "亲自精听original_16bit.wav(03:09.4-03:13.0)：高音强混在『け・どーーー』处瞬间如晴空放开，圆润饱满的 /o/ 元音带着耀眼暖意与开阔颤音，与L13紧绷锐利的『のに』形成惊心动魄的听觉救赎！",
+        "breath_and_caesura": "03:13.0后留出约1.8秒乐队欢腾过门，直入L38",
+        "accent_and_articulation": "口腔明显打开，毫无紧咬感，听得出“微笑着唱出这句高音”的生理状态"
+      },
+      "untranslatable_emotion": {
+        "core_element": "のに → けど（两拍助词的心理松弛＋元音 /i/→/o/ 开放感）",
+        "literal_zh": "虽然摔倒了好多次但……",
+        "idiomatic_zh": "虽说曾无数次摔倒",
+        "translation_loss": "这是日语歌词中最极致的不可译瞬间：中文即使译成“明明……（L13）”对比“虽说……（L37）”，也必须把副词提前放在句首破坏末位爆点，更绝无可能复制日语『のに(/i/)→けど(/o/)』在完全相同的高音旋律上仅凭两个音节便完成“憋屈→释怀”的声学—语法双重魔法！"
+      },
+      "elliptical_interpretations": {
+        "omitted_elements": "主语与挫折具体内容省略",
+        "primary_reading": "2026年的星街回头拥抱八年来每一次跌倒——不再愤懑不甘，而是笑着接纳一切曲折",
+        "alternative_readings": [
+          "也可作为对所有曾反复受挫的听众最温柔的共情：“跌倒再多次也没关系，你看，我们还在这里”"
+        ]
+      }
+    },
+    {
+      "line_id": 38,
+      "section": "Final Chorus",
+      "audio_section_id": "S10",
+      "start_s": 194.8,
+      "end_s": 198.4,
+      "is_non_lexical": false,
+      "jp_text": "まだここで歌ってる",
+      "mv_screen_text": "まだここで歌ってる (L)",
+      "written_kana": "まだここでうたってる",
+      "verified_sung_kana": "まだここでうたってる",
+      "written_mora_count": 10,
+      "sung_mora_count": 10,
+      "mora_per_sec": 2.78,
+      "particles": [
+        {
+          "surface": "で",
+          "grammatical_role": "格助詞（現在場所）",
+          "pragmatic_nuance": "与晨曦草原合二为一的辽阔『ここ』"
+        }
+      ],
+      "conjunctions": [],
+      "tense_aspect": {
+        "form": "現在進行口語「歌ってる」＋ 継続副詞「まだ」",
+        "written_vs_sung_elision": "一致",
+        "temporal_function": "构成【双向因果回环（L38 ← L40 → L41）】的前半锚点！此处先抛出现实结果『まだここで歌ってる』，随后由L40『だって僕は星だから』予以倒置因果补证！"
+      },
+      "verbs_transitivity": [
+        {
+          "lemma": "歌う",
+          "surface": "歌ってる",
+          "transitivity": "絶対的自動詞化（目的語脱落）",
+          "agency_note": "歌唱即呼吸、即生命本身"
+        }
+      ],
+      "modality_sentence_final": {
+        "form": "現在進行平叙",
+        "pragmatic_effect": "欢欣昂扬地冲破终副歌终点线，毫不歇气地冲入L39非词呐喊"
+      },
+      "syntax_rhetoric": {
+        "word_order_or_ellipsis": "作为L40倒置因果『だって〜だから』所解释的前置命题（A ← だってBだから）",
+        "rhetorical_devices": [
+          "双向因果回环前臂（L38 まだここで歌ってる ← L40 だって僕は星だから → L41 まだここで歌ってる）"
+        ],
+        "register_balance": "纯素滚烫的口语宣言"
+      },
+      "orthography_punctuation": {
+        "kanji_kana_choices": "同L14，单汉字『歌』熠熠生辉",
+        "punctuation_marks": [],
+        "visual_typography_note": "奔跑至极点，骤切03:18.12右眼大特写——瞳孔里跃动着金色破晓四芒星与朝阳地平线！"
+      },
+      "prosody_vocal_audit": {
+        "pitch_contour_and_dynamics": "亲自精听original_16bit.wav(03:14.8-03:18.4)：全曲能量持续爬升，不作任何停歇收束，尾音直接化作情绪溃堤冲进L39『ああー』",
+        "breath_and_caesura": "零间隙连贯推涌",
+        "accent_and_articulation": "明亮昂扬，充满即将揭开200秒谜底的炽热蓄力"
+      },
+      "untranslatable_emotion": {
+        "core_element": "与L40咬合的前置句『まだここで歌ってる』",
+        "literal_zh": "还在这里唱着",
+        "idiomatic_zh": "我依然还在这里歌唱着",
+        "translation_loss": "需置入L38-L40-L41的日语倒置因果句法环中方能体会其严丝合缝的逻辑回力"
+      },
+      "elliptical_interpretations": {
+        "omitted_elements": "主语与宾语省略",
+        "primary_reading": "虽跌倒无数次，我此刻依然在这里歌唱着——为什么？紧接下一秒给出终极回答！",
+        "alternative_readings": [
+          "跨越屏幕与听众共振的当下在场宣告"
+        ]
+      }
+    },
+    {
+      "line_id": 39,
+      "section": "Outro / Coda",
+      "audio_section_id": "S11",
+      "start_s": 198.5,
+      "end_s": 199.8,
+      "is_non_lexical": true,
+      "jp_text": "（ああー）",
+      "mv_screen_text": "(none — non-lexical vocalization)",
+      "written_kana": "",
+      "verified_sung_kana": "ああー",
+      "written_mora_count": 0,
+      "sung_mora_count": 3,
+      "mora_per_sec": 2.31,
+      "particles": [],
+      "conjunctions": [],
+      "tense_aspect": {
+        "form": "非語彙感嘆発声（Non-lexical Vocalization）",
+        "written_vs_sung_elision": "书面歌词与MV屏幕均不收录，纯属声乐肉身真源事件",
+        "temporal_function": "语言逻辑断裂、纯情绪溢出的1.3秒临门瞬间——精准呼应L20『綺麗な言葉じゃ足りないこと』！"
+      },
+      "verbs_transitivity": [],
+      "modality_sentence_final": {
+        "form": "純粋情動発声",
+        "pragmatic_effect": "在200秒漫长悬置终于要补全歌名的前一秒，语言先于文字决堤，以纯粹元音 /a/ 宣告情绪已满溢至文字无法盛装的境界"
+      },
+      "syntax_rhetoric": {
+        "word_order_or_ellipsis": "超越语法的纯情感溢流",
+        "rhetorical_devices": [
+          "前语言/超语言抒情爆发（呼应L20『綺麗な言葉じゃ足りない』）",
+          "与L42『（はぁーーー）』构成包裹终极宣言的声学双翼"
+        ],
+        "register_balance": "前语言肉身直觉发声"
+      },
+      "orthography_punctuation": {
+        "kanji_kana_choices": "无书面字符；正因其“不被写进歌词本”，才保留了录音声场中滚烫的生命真迹",
+        "punctuation_marks": [],
+        "visual_typography_note": "画面正定格于03:18.1-03:20.0右眼瞳孔映射朝阳与彩虹金星的特写，与人声爆发天衣无缝"
+      },
+      "prosody_vocal_audit": {
+        "pitch_contour_and_dynamics": "亲自精听original_16bit.wav(03:18.5-03:19.8)：炽热高昂、极富穿透力的高位开放元音 /a/ 爆发，如大坝开闸将全曲情绪推上最高峰",
+        "breath_and_caesura": "爆发后0.4秒极速猛吸一口气，于03:20.2砸下L40『だって僕は星だから』！",
+        "accent_and_articulation": "全开元音共鸣，毫无矜持，与2021《Stellar Stellar》冷静孤高的开篇清唱判若两人"
+      },
+      "untranslatable_emotion": {
+        "core_element": "（ああー）前语言情绪溃堤",
+        "literal_zh": "（啊——）",
+        "idiomatic_zh": "（啊——）",
+        "translation_loss": "非语汇发声本身超越翻译；但文字歌词本的省略往往令纯文本读者错失L40之前这声至关重要的“情绪助跑”"
+      },
+      "elliptical_interpretations": {
+        "omitted_elements": "无语汇内容，纯情感载体",
+        "primary_reading": "200秒压抑与追寻在迎来朝阳瞬间满溢而出的狂喜与释怀",
+        "alternative_readings": [
+          "对L20『綺麗な言葉じゃ足りない』的身体实践：当一切词句都不够用时，只剩最原始的人声呼喊"
+        ]
+      }
+    },
+    {
+      "line_id": 40,
+      "section": "Outro / Coda",
+      "audio_section_id": "S11",
+      "start_s": 200.2,
+      "end_s": 207.4,
+      "is_non_lexical": false,
+      "jp_text": "だって僕は星だから",
+      "mv_screen_text": "だって僕は (L, t=202s) | 星だから (R over rising sun, t=204.5s)",
+      "written_kana": "だってぼくはほしだから",
+      "verified_sung_kana": "だってぼくはほしだから",
+      "written_mora_count": 11,
+      "sung_mora_count": 11,
+      "mora_per_sec": 1.53,
+      "particles": [
+        {
+          "surface": "は",
+          "grammatical_role": "主題提示・係助詞",
+          "pragmatic_nuance": "全曲仅有的第二次『僕』现身！以『僕は』稳稳接住延迟200.2秒的悬置标题『だって僕は』"
+        }
+      ],
+      "conjunctions": [
+        {
+          "surface": "だって",
+          "role": "接続詞（抗弁＋自己確認＋倒置因果＋微かな甘え／言い訳の人間味残響）"
+        },
+        {
+          "surface": "だから",
+          "role": "断定助動詞「だ」＋原因・理由接続助詞「から」（「だって〜だから」呼応構文）"
+        }
+      ],
+      "tense_aspect": {
+        "form": "現在本質断定「星だから」",
+        "written_vs_sung_elision": "一致；语速降至全曲最低（1.53拍/秒），赋予史诗级纪念碑分量",
+        "temporal_function": "【跨五年核心质变！】2021《Stellar Stellar》在00:00黑夜清唱中以本句作**先置前提宣言**（并收尾于发现之过去式『そうだ僕は星だった』）；2026《だって僕は》在延迟**200.2秒**、踏破迷茫与断轨后的朝阳草原上才首次唱出本句，并将其精准嵌入两个『まだここで歌ってる』（L38与L41）正中央，铸成**双向因果回环（A ← だってBだから → A）**！"
+      },
+      "verbs_transitivity": [],
+      "modality_sentence_final": {
+        "form": "「だって〜だから」呼応因果断定",
+        "pragmatic_effect": "既保留了『だって』一丝不脱孩子气的执拗体温（抗拒冷冰冰的书面『なぜなら』），又在朝阳全乐队轰鸣中升华为无可撼动的存在论确证"
+      },
+      "syntax_rhetoric": {
+        "word_order_or_ellipsis": "补全标题未完句『だって僕は［星だから］』；向前倒置解释L38，向后顺接驱动L41",
+        "rhetorical_devices": [
+          "延迟200.2秒的标题语法补全",
+          "跨五年原句零字改动的语境核爆级反转",
+          "双向因果回环（L38 ← L40 → L41）",
+          "音韵长链收束（L09/27/33 たって → L17 副助词だって → L40 接续词だって）"
+        ],
+        "register_balance": "最口语化的因果呼应框『だって〜だから』承载最宏大的宇宙自我命名『星』"
+      },
+      "orthography_punctuation": {
+        "kanji_kana_choices": "『僕』『星』双汉字遥遥相对，其余全为平假名因果架构；MV画面于202s先出左侧『だって僕は』（重现未完标题），204.5s待金色朝阳升起才于右侧亮出『星だから』，在视觉时间轴上再演一次“悬置→补全”！",
+        "punctuation_marks": [],
+        "visual_typography_note": "星街正面立于朝阳盛放的晨曦草原，神情平静自信含笑——彻底告别2021年憎恨清晨的夜行少年"
+      },
+      "prosody_vocal_audit": {
+        "pitch_contour_and_dynamics": "亲自精听original_16bit.wav(03:20.2-03:27.4)【震撼声乐—语法发现】：『だっ』以爆裂浊辅音强拍起爆，『て ぼくは ほしだか』如大江奔涌推开，而**全曲最长、最高、最辉煌的持续长音（03:23.8-03:27.4，长达约3.5秒的C5强混延音与宽阔颤音）竟不是落在『僕』或『星』上，而是倾注在原因助词『ら』（だから）本身！**",
+        "breath_and_caesura": "3.5秒史诗延音之后留出3.6秒管弦华彩呼吸（03:27.4-03:31.0），让“因为我是星辰”的回声响彻天际再引出L41",
+        "accent_and_articulation": "把全曲最大声压与最长延音赋予因果助词『から』，证明这首歌最想唱透的不是虚荣的头衔『星』，而是“支撑我继续唱下去的那个**理由**本身”！"
+      },
+      "untranslatable_emotion": {
+        "core_element": "だって僕は星だから（五重语用光谱合一＋最长延音落于因果助词『ら』）",
+        "literal_zh": "可是/因为我是星星的缘故嘛",
+        "idiomatic_zh": "因为我就是星辰啊",
+        "translation_loss": "中文“因为……啊”是干净平直的理性因果，几乎必然洗掉日语『だって』底色里那抹介于“孩子气辩解”“向世界撒娇”“倔强顶撞”与“含泪自我确认”之间的复杂人性微温——正是这抹不完美的人味，让“我是星辰”听起来不像自大狂言，而像历经沧桑的肺腑告白！"
+      },
+      "elliptical_interpretations": {
+        "omitted_elements": "『だって』所回应的隐含质问省略（“你为什么摔倒那么多次还不走？”/“你为什么还在唱？”）",
+        "primary_reading": "正面补全标题与五年《Stellar Stellar》互文闭环：我之所以历经迷茫、跌倒与动摇仍在这里唱，就是因为我本就是星辰（星街すいせい）啊",
+        "alternative_readings": [
+          "把“星”去专名化、普世化：不仅星街自己是星，每一个带着混杂情绪在普通午后笨拙发光的人，都有权在人生黎明时理直气壮地喊出一句『だって僕は星だから』"
+        ]
+      }
+    },
+    {
+      "line_id": 41,
+      "section": "Outro / Coda",
+      "audio_section_id": "S11",
+      "start_s": 211.0,
+      "end_s": 215.8,
+      "is_non_lexical": false,
+      "jp_text": "まだここで歌ってる",
+      "mv_screen_text": "まだここで歌ってる (L, t=213s)",
+      "written_kana": "まだここでうたってる",
+      "verified_sung_kana": "まだここでうたってる",
+      "written_mora_count": 10,
+      "sung_mora_count": 10,
+      "mora_per_sec": 2.08,
+      "particles": [
+        {
+          "surface": "で",
+          "grammatical_role": "格助詞（現在場所）",
+          "pragmatic_nuance": "将刚刚冲上宇宙云霄的『星』重新安放回脚踏实地的『ここで』"
+        }
+      ],
+      "conjunctions": [],
+      "tense_aspect": {
+        "form": "現在進行口語「歌ってる」＋ 継続副詞「まだ」",
+        "written_vs_sung_elision": "一致；语速放慢至2.08拍/秒，庄重温暖",
+        "temporal_function": "【全曲最终语汇结句的本体论决定！】刻意**不以**『だって僕は星だから』收尾，而一定要在后面再补上一句现在进行体『まだここで歌ってる』——一举逆转2021《Stellar Stellar》发现过去式收尾『そうだ僕は星だった』，宣示：“成为星辰”不是功德圆满的终点雕像，“此刻仍在人间继续歌唱”才是终极答案！"
+      },
+      "verbs_transitivity": [
+        {
+          "lemma": "歌う",
+          "surface": "歌ってる",
+          "transitivity": "絶対的自動詞化（継続進行）",
+          "agency_note": "用持续进行中的动词而非静止名词『星』作为全曲最后一句词，赋予作品永不封棺的生命延展力"
+        }
+      ],
+      "modality_sentence_final": {
+        "form": "現在進行平叙「〜てる」",
+        "pragmatic_effect": "既闭合L40的顺接因果（因为我是星辰，所以我依然在这里歌唱），又向无尽未来敞开未完的进行态"
+      },
+      "syntax_rhetoric": {
+        "word_order_or_ellipsis": "完成双向因果回环后臂（L38 → L40 → L41）",
+        "rhetorical_devices": [
+          "终极动词锚定（拒绝停在静态身份，回归动态行动）",
+          "与未解决尾奏和弦D♭maj7（Outro B）形成“语法进行态×和声未解决”的跨模态同构！"
+        ],
+        "register_balance": "返璞归真、洗尽铅华的纯素日常口语"
+      },
+      "orthography_punctuation": {
+        "kanji_kana_choices": "全曲40句歌词最后一个汉字便是『歌』——以『始まり』开篇，以『歌』字收尾！",
+        "punctuation_marks": [],
+        "visual_typography_note": "画面转向昼日晴空中清晰可见的环状行星——白昼与星辰不再水火不容（彻底治愈《Stellar Stellar》的『太陽なんていらない』！）"
+      },
+      "prosody_vocal_audit": {
+        "pitch_contour_and_dynamics": "亲自精听original_16bit.wav(03:31.0-03:35.8)：宽广、明亮、如释重负的灿烂高混，『うたってるーーー』于尾音『る』高扬舒展",
+        "breath_and_caesura": "经过3.6秒管弦铺垫后从容入拍，自然无缝流泻至L42解放长吟『はぁーーー』",
+        "accent_and_articulation": "饱满灿烂，毫无紧绷与炫技痕迹，宛如站定天地间的从容微笑"
+      },
+      "untranslatable_emotion": {
+        "core_element": "收束于现在进行体『まだここで歌ってる』（对比《Stellar Stellar》『星だった』）",
+        "literal_zh": "还在这里唱着",
+        "idiomatic_zh": "依然还在这里歌唱着",
+        "translation_loss": "中文“依然还在这里歌唱着”虽准确，却难一眼凸显其与《Stellar Stellar》末句『そうだ僕は星だった（发现之过去た）』构成的“静态本质发现 → 动态永续践行”的日语时体大对仗"
+      },
+      "elliptical_interpretations": {
+        "omitted_elements": "主语与宾语省略",
+        "primary_reading": "星街向整个世界留下的最终签名：无论走过多少巅峰与低谷，我依然还在这里歌唱",
+        "alternative_readings": [
+          "穿越时间的承诺：无论你在2026年还是十年后点开这首歌，那声音『まだここで歌ってる』"
+        ]
+      }
+    },
+    {
+      "line_id": 42,
+      "section": "Outro / Coda",
+      "audio_section_id": "S11",
+      "start_s": 216.2,
+      "end_s": 219.5,
+      "is_non_lexical": true,
+      "jp_text": "（はぁーーー）",
+      "mv_screen_text": "(none — non-lexical vocalization)",
+      "written_kana": "",
+      "verified_sung_kana": "はぁーーー",
+      "written_mora_count": 0,
+      "sung_mora_count": 4,
+      "mora_per_sec": 1.21,
+      "particles": [],
+      "conjunctions": [],
+      "tense_aspect": {
+        "form": "非語彙解放発声（Vocalise Exhale）",
+        "written_vs_sung_elision": "书面歌词本省略，纯声乐终章气韵事件",
+        "temporal_function": "将一切语言、因果与叙事彻底交还给风、日光与呼吸，顺滑衔接全乐队重奏与未解决D♭maj7钢琴星光尾奏"
+      },
+      "verbs_transitivity": [],
+      "modality_sentence_final": {
+        "form": "呼気的解放ヴォカリーズ",
+        "pragmatic_effect": "深长而敞亮的吐气成歌——不是疲惫叹息，而是跑出黑夜后仰望白昼星空的彻底畅快"
+      },
+      "syntax_rhetoric": {
+        "word_order_or_ellipsis": "超语言情感余韵",
+        "rhetorical_devices": [
+          "与L39『（ああー）』首尾呼应，包裹住L40-L41终极双句",
+          "声乐吐息化为风声与光柱的余白美学"
+        ],
+        "register_balance": "纯粹人声呼吸与乐音交融"
+      },
+      "orthography_punctuation": {
+        "kanji_kana_choices": "无书面字符，归于纯声响余白",
+        "punctuation_marks": [],
+        "visual_typography_note": "伴随白昼环状行星缓缓升入澄明高天，随后升起通天光柱与星空星形麦克风致谢字幕"
+      },
+      "prosody_vocal_audit": {
+        "pitch_contour_and_dynamics": "亲自精听original_16bit.wav(03:36.2-03:39.5)：清亮的送气起音 /h/（はぁーーー）瞬间化作辽阔高飞的清澈延音，在3.3秒间缓缓融进管弦洪流",
+        "breath_and_caesura": "从L41『うたってる』极短换气后舒展释放，为全曲人声画上最澄澈辽远的开放句点",
+        "accent_and_articulation": "清透舒展，声压由煌亮自然过渡至轻盈飞翔"
+      },
+      "untranslatable_emotion": {
+        "core_element": "（はぁーーー）由呼气化作飞翔的长吟",
+        "literal_zh": "（哈啊——）",
+        "idiomatic_zh": "（哈啊——）",
+        "translation_loss": "以送气音 /h/ 起头的释放感既连接了人类呼吸的肉身脆弱，又连接了直上云霄的星辰自由，唯有亲耳聆听无损音频方能感知其与未解决钢琴尾奏的无缝接力"
+      },
+      "elliptical_interpretations": {
+        "omitted_elements": "无语汇内容",
+        "primary_reading": "卸下八年重负与五年悬念后，面向广阔新阶段的畅快深呼吸",
+        "alternative_readings": [
+          "化作纯声波回响在星海与白昼之中，与片尾7.14秒静音软木板共同构成未完待续的留白"
+        ]
+      }
+    }
+  ]
+}

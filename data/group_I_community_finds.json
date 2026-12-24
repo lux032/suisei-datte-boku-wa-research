@@ -1,0 +1,779 @@
+{
+  "metadata": {
+    "research_group": "Group I: Japan & Overseas Fan Collective Wisdom Archaeologist (日本及海外粉丝集体智慧考古专家)",
+    "project": "Hoshimachi Suisei 'Datte Boku wa' (だって僕は) Phase II Deep Research",
+    "video_id": "vPuFd6XJcM4",
+    "mv_title": "だって僕は / 星街すいせい(official)",
+    "release_date": "2026-12-09",
+    "audit_date": "2026-12-24",
+    "official_youtube_snapshot": {
+      "views": 3004696,
+      "likes": 84467,
+      "channel_subscribers": 2940000
+    },
+    "corpus_summary": {
+      "youtube_native_comments_raw": 1184,
+      "youtube_native_comments_clean": 1180,
+      "youtube_spam_excluded": 4,
+      "youtube_spam_note": "Excluded 4 duplicate AI-generated multilingual vocabulary-drill comments by @muhuotu that otherwise inflated zh-CN avg_len to 988.7 chars.",
+      "youtube_low_like_deep_gems_audited": 103,
+      "note_com_articles_indexed": 158,
+      "note_com_articles_fulltext_read": 22,
+      "fivech_thread_posts_audited": 507,
+      "fivech_thread_url": "https://egg.5ch.io/test/read.cgi/streaming/1793032413/",
+      "ptt_threads_fulltext_read": 5,
+      "official_media_interviews_read": 6,
+      "search_indexed_platforms_surveyed": [
+        "Reddit (r/Hololive, r/holoMusic, r/VirtualYoutubers, r/jpop, r/japanesemusic)",
+        "Bahamut (home.gamer.com.tw)",
+        "Bilibili (BV1UeAsenEzX)",
+        "NGA / Zhihu / Xiaohongshu",
+        "namu.wiki (Korean)",
+        "X/Twitter (archived via Livedoor matome & media citations)",
+        "4Gamers TW / Yutura TW / Natalie / THE FIRST TIMES / MoguraVR / Scrapbox Sakuga"
+      ]
+    },
+    "classification_taxonomy": {
+      "Verified Gem": "Independently confirmed via 4K source video frames, DSP/music-theory verification, or primary official interviews/documentation; adds high-value insight missed or misread in Phase I.",
+      "Interpretive Insight": "Partially verifiable or uniquely valuable cultural, literary, musical, or industry perspective that deepens understanding of the MV without single-answer ground truth.",
+      "Debunked Myth": "Community misconception or secondary-source error refuted by primary 4K pixels, audio/DSP evidence, or direct creator statements.",
+      "Unverified / Login-Walled": "High-value lead blocked by platform login walls, anti-bot protections, or unextracted secondary media tracks requiring targeted follow-up."
+    },
+    "evidence_grades": {
+      "S": "Direct primary visual/pixel proof from 4K MV, direct DSP measurement, or verbatim creator statement in primary press/official channel.",
+      "A": "Strong multi-source corroboration combining 4K frames + documented biographical/historical primary sources or 20+ independent eyewitnesses.",
+      "B": "Plausible, well-argued niche observation consistent with partial visual/contextual clues but lacking explicit official confirmation.",
+      "C": "Single-source or speculative interpretation with weak empirical anchoring.",
+      "D": "Unverified due to login wall, anti-bot restriction, or unextracted audio track."
+    }
+  },
+  "youtube_comment_corpus_stats": {
+    "total_clean_comments": 1180,
+    "language_breakdown": [
+      {
+        "lang": "ja",
+        "count": 943,
+        "pct": 79.9,
+        "avg_len_chars": 42.4,
+        "timestamp_comments": 33,
+        "timestamp_rate_pct": 3.5,
+        "avg_likes": 19.1
+      },
+      {
+        "lang": "en",
+        "count": 134,
+        "pct": 11.4,
+        "avg_len_chars": 88.5,
+        "timestamp_comments": 4,
+        "timestamp_rate_pct": 3.0,
+        "avg_likes": 12.1
+      },
+      {
+        "lang": "other_emoji_numeric",
+        "count": 68,
+        "pct": 5.8,
+        "avg_len_chars": 2.8,
+        "timestamp_comments": 3,
+        "timestamp_rate_pct": 4.4,
+        "avg_likes": 5.1
+      },
+      {
+        "lang": "zh-ambig",
+        "count": 16,
+        "pct": 1.4,
+        "avg_len_chars": 8.0,
+        "timestamp_comments": 0,
+        "timestamp_rate_pct": 0.0,
+        "avg_likes": 4.8
+      },
+      {
+        "lang": "zh-TW",
+        "count": 8,
+        "pct": 0.7,
+        "avg_len_chars": 19.6,
+        "timestamp_comments": 0,
+        "timestamp_rate_pct": 0.0,
+        "avg_likes": 4.9
+      },
+      {
+        "lang": "ko",
+        "count": 5,
+        "pct": 0.4,
+        "avg_len_chars": 60.8,
+        "timestamp_comments": 0,
+        "timestamp_rate_pct": 0.0,
+        "avg_likes": 5.8
+      },
+      {
+        "lang": "es_pt",
+        "count": 3,
+        "pct": 0.3,
+        "avg_len_chars": 174.7,
+        "timestamp_comments": 0,
+        "timestamp_rate_pct": 0.0,
+        "avg_likes": 7.7
+      },
+      {
+        "lang": "ru",
+        "count": 2,
+        "pct": 0.2,
+        "avg_len_chars": 44.5,
+        "timestamp_comments": 0,
+        "timestamp_rate_pct": 0.0,
+        "avg_likes": 2.0
+      },
+      {
+        "lang": "zh-CN",
+        "count": 1,
+        "pct": 0.1,
+        "avg_len_chars": 79.0,
+        "timestamp_comments": 0,
+        "timestamp_rate_pct": 0.0,
+        "avg_likes": 4.0
+      }
+    ],
+    "cross_language_topic_rates_pct": {
+      "Lyrics_Language": {
+        "ja": 12.7,
+        "en": 5.2,
+        "zh_all": 0.0,
+        "ja_to_en_ratio": 2.44
+      },
+      "Crying_Emotion": {
+        "ja": 9.4,
+        "en": 7.5,
+        "zh_all": 12.0,
+        "ja_to_en_ratio": 1.25
+      },
+      "Visual_MV_Animation": {
+        "ja": 8.3,
+        "en": 14.2,
+        "zh_all": 0.0,
+        "ja_to_en_ratio": 0.58
+      },
+      "TFT_Commentary_Fukuonsei": {
+        "ja": 6.2,
+        "en": 0.7,
+        "zh_all": 4.0,
+        "ja_to_en_ratio": 8.86
+      },
+      "Budokan_Lives": {
+        "ja": 5.0,
+        "en": 4.5,
+        "zh_all": 0.0,
+        "ja_to_en_ratio": 1.11
+      },
+      "Stellar_Stellar": {
+        "ja": 3.9,
+        "en": 3.0,
+        "zh_all": 4.0,
+        "ja_to_en_ratio": 1.3
+      },
+      "Hololive_Friends": {
+        "ja": 2.8,
+        "en": 2.2,
+        "zh_all": 0.0,
+        "ja_to_en_ratio": 1.27
+      },
+      "Major_Echoes_Industry": {
+        "ja": 2.5,
+        "en": 0.7,
+        "zh_all": 0.0,
+        "ja_to_en_ratio": 3.57
+      },
+      "Music_Band_Arrangement": {
+        "ja": 1.7,
+        "en": 2.2,
+        "zh_all": 0.0,
+        "ja_to_en_ratio": 0.77
+      },
+      "2018_Indies_Roots": {
+        "ja": 1.6,
+        "en": 1.5,
+        "zh_all": 0.0,
+        "ja_to_en_ratio": 1.07
+      },
+      "Timestamp_322": {
+        "ja": 0.5,
+        "en": 0.0,
+        "zh_all": 0.0,
+        "ja_to_en_ratio": null
+      }
+    },
+    "key_statistical_finding": "Massive structural information asymmetry: 30 Japanese comments discuss the hidden Japanese audio commentary track (副音声 / 日本語(解説)) vs 0 English comments (8.9x TFT/commentary gap); Japanese commenters focus 2.4x more on lyric/pronoun nuance (12.7% vs 5.2%) and 3.6x more on Echoes/Sony industry positioning (2.5% vs 0.7%), whereas English commenters focus 1.7x more on animation/visuals (14.2% vs 8.3%) and write 2.1x longer comments (88.5 vs 42.4 chars)."
+  },
+  "community_findings": [
+    {
+      "id": "G-01",
+      "claim_title": "Exact 03:22.000 Birthday/Debut Anniversary Timestamp Lock for '星だから'",
+      "category": "Verified Gem",
+      "evidence_grade": "S",
+      "phase1_relation": "Missed by Phase I",
+      "source_platform": "YouTube Comments",
+      "source_language": "ja",
+      "source_author": "@すのぅ322 (👍368), @まさ_ななチキ (👍19), @mashiro_726 (👍10), @Tsuk-unk5 (👍5)",
+      "source_engagement": "5 independent JP commenters (5 to 368 likes); 0 EN/ZH mentions",
+      "source_url": "https://www.youtube.com/watch?v=vPuFd6XJcM4",
+      "original_quote": "3:22 だって僕は星だから この秒数はエモすぎだろ (@すのぅ322)",
+      "mv_timestamp": "03:22.000",
+      "verification_method": "Extracted 0.5-second stepped 4K frames via ffmpeg (03:20.500, 03:21.500, 03:22.000, 03:22.500, 03:23.000) from local 4K AV1 source.",
+      "verification_result": "CONFIRMED TO THE EXACT SECOND. At 03:21.500 only 'だって僕は' appears on the left; at exactly 03:22.000, '星だから' begins fading in directly underneath the rising sun on the right, reaching full crisp opacity by 03:22.500-03:23.000.",
+      "analytical_significance": "3月22日 (March 22) is Suisei's birthday, her 2018-03-22 indie debut anniversary, AND the 2026-03-22 founding date of Studio STELLAR. The production team (TAKU INOUE + Wakumoto) intentionally aligned the song's thesis climax ('Because I am a star') with 03:22.000."
+    },
+    {
+      "id": "G-02",
+      "claim_title": "Hidden Official YouTube '副音声' (日本語(解説)) Commentary Reveals Suisei Hand-Drew All 16 Memory Photo Rough Sketches",
+      "category": "Verified Gem",
+      "evidence_grade": "S",
+      "phase1_relation": "Missed by Phase I",
+      "source_platform": "YouTube Comments + MoguraVR",
+      "source_language": "ja",
+      "source_author": "@サム_3 (👍9), @towa2292 (👍19), @ふるむー_STARGAZER (👍7), @うし-j3q (👍5), @kura_ta (👍8) + Tamagomago (MoguraVR)",
+      "source_engagement": "30 independent JP YouTube comments (mostly 2-19 likes) + MoguraVR weekly column",
+      "source_url": "https://www.moguravr.com/vtuber-weekly-2026-12-14/",
+      "original_quote": "1:57 副音声で聞いたけど、ここからの思い出ボム16枚のラフはすいちゃんが描いたらしい！すごい.. (@サム_3, 👍9)",
+      "mv_timestamp": "01:57-02:14 (plus entire MV secondary audio track)",
+      "verification_method": "Cross-verified across 30 independent recent JP commenters describing YouTube '設定→音声トラック→日本語解説' on vPuFd6XJcM4 (added ~Dec 23, ending with Suisei joking 'だって僕は副音声でした') AND MoguraVR's primary report on the first commentary track added to the 2021 Stellar Stellar MV.",
+      "verification_result": "CONFIRMED (Grade S for existence of both official YouTube commentary tracks; Grade A for the 16 hand-drawn rough sketches revelation pending direct audio extraction of the secondary track). Solves the namu.wiki note about Suisei's personal involvement in the 16-photo montage.",
+      "analytical_significance": "Rewrites authorship of the MV's emotional centerpiece: the 16 corkboard photographs (dubbed '思い出ボム' / 'memory bomb' by Suisei herself) were not merely director-curated easter eggs—Suisei personally drew their rough sketches (ラフ), returning to her 2018 indie self-illustrating roots."
+    },
+    {
+      "id": "G-03",
+      "claim_title": "Phase I Error Correction: TAKU INOUE Did NOT Play on Dec 23 THE FIRST TAKE #736 ('Datte Boku wa')",
+      "category": "Verified Gem",
+      "evidence_grade": "S",
+      "phase1_relation": "Corrects Phase I Error",
+      "source_platform": "5ch Streaming Board + THE FIRST TIMES Official Interview",
+      "source_language": "ja",
+      "source_author": "5ch streaming/1793032413 #501 ('イノタクおりゃん')",
+      "source_engagement": "Anonymous live watch-along post on 5ch",
+      "source_url": "https://www.thefirsttimes.jp/interview/0000935157/",
+      "original_quote": "イノタクおりゃん (5ch #501, Dec 23 2026 during TFT #736 premiere)",
+      "mv_timestamp": "External (TFT #734 vs #736)",
+      "verification_method": "Checked verbatim official credits & interview in THE FIRST TIMES (Dec 23, 2026 updated article #0000935157).",
+      "verification_result": "CONFIRMED. Phase I mistakenly stated TAKU INOUE played guitar on Dec 23 TFT #736. Primary credits prove TAKU INOUE (Gt) performed on Dec 11 TFT #734 ('Bibideba') alongside Tsumiki (Dr), Shuichi Manabe (Ba), and Haruno (Key); Dec 23 TFT #736 ('Datte Boku wa') used Suisei's arena tour band: Natsuki Sakamoto (Gt), Kei Nakamura (Ba), Akihiko Ito / androp (Dr), and Hiroshi Fujii (Key).",
+      "analytical_significance": "Demonstrates why real-time specialist fan communities (even anonymous boards like 5ch) catch line-up conflations that slip past secondary summaries. Crucially distinguishes the producer-supergroup Bibideba session from the tour-band Datte Boku wa live identity."
+    },
+    {
+      "id": "G-04",
+      "claim_title": "Photo P15 (02:13.6) Re-Identified as 2023.01.20 THE FIRST TAKE #284 ('Stellar Stellar')",
+      "category": "Verified Gem",
+      "evidence_grade": "S",
+      "phase1_relation": "Corrects Phase I Error",
+      "source_platform": "5ch Streaming Board + YouTube Comments",
+      "source_language": "ja",
+      "source_author": "5ch #363/#366 + YT @こう明 (👍7)",
+      "source_engagement": "5ch decoding thread + 7-like YouTube breakdown",
+      "source_url": "https://egg.5ch.io/test/read.cgi/streaming/1793032413/",
+      "original_quote": "7枚目 the first take？ (@こう明, 👍7); ファーストテイクだこれ (5ch #366)",
+      "mv_timestamp": "02:13.6",
+      "verification_method": "Direct high-resolution 4K inspection of research/shots/narrative_uhd/uhd_02m13s_photo15_backstage_chair.png.",
+      "verification_result": "CONFIRMED AT 4K PIXEL LEVEL. Phase I misread P15 as generic dark backstage fatigue. The 4K frame clearly shows a stark pure-white studio backdrop, folding silver pipe chair, bottled water, iconic SONY MDR-CD900ST red-stripe studio monitor headphones resting on her lap, and her exact Nov 2020 orange-tights casual outfit worn on THE FIRST TAKE #284 (Jan 20, 2023, VTuber first-ever appearance).",
+      "analytical_significance": "Restores the single most important mainstream-crossover milestone in Suisei's pre-Budokan career (TFT #284) to the 16-photo timeline right before the 2025 Budokan climax (P16)."
+    },
+    {
+      "id": "G-05",
+      "claim_title": "Photo P10 (02:10.1) Re-Identified as Startend (スタテン) 2022.04 V-Saikyo S4 Apex Legends",
+      "category": "Verified Gem",
+      "evidence_grade": "S",
+      "phase1_relation": "Corrects Phase I Error",
+      "source_platform": "5ch Streaming Board + YouTube Comments",
+      "source_language": "ja",
+      "source_author": "5ch #363 + YT @こう明 (👍7)",
+      "source_engagement": "5ch decoding post + 7-like YouTube comment",
+      "source_url": "https://egg.5ch.io/test/read.cgi/streaming/1793032413/",
+      "original_quote": "2枚目 付箋に『めざせCHAMP』？スタテンでのV最APEX (@こう明, 👍7)",
+      "mv_timestamp": "02:10.1",
+      "verification_method": "Horizontally mirrored and 3x upscaled all 5 sticky notes around the monitor in 4K uhd_02m10s_photo10_gaming_chair.png via PIL/Python and inspected costume & hand posture.",
+      "verification_result": "CONFIRMED AT 4K PIXEL LEVEL. The 3rd blue sticky note unmistakably reads 'めざせ CHAMP' (Apex Legends Champion banner), Suisei uses PC FPS WASD+mouse hand positioning, and wears her Oct 2021 casual hoodie (gray-green hoodie with pink-red sleeve stripes & red hairpin)—matching the April 2022 VTuber Saikyo Ketteisen Season 4 run with Minato Aqua & Tokoyami Towa (Startend).",
+      "analytical_significance": "Corrects Phase I's vague 'generic gaming stream' label and proves the MV intentionally encodes Startend—a beloved unit whose member Minato Aqua graduated in Aug 2024—via a mirrored micro-prop readable only to dedicated fans."
+    },
+    {
+      "id": "G-06",
+      "claim_title": "00:20 Bedroom Cat Plushie Identified as 'Takoyaki' (たこやき, Named via Sakamata Chloe Misreading)",
+      "category": "Verified Gem",
+      "evidence_grade": "S",
+      "phase1_relation": "Missed by Phase I",
+      "source_platform": "YouTube Comments",
+      "source_language": "ja",
+      "source_author": "@アムネジアの憂鬱 (👍5), @berangari (👍7)",
+      "source_engagement": "5 and 7 likes (low-like veteran fan catches)",
+      "source_url": "https://www.youtube.com/watch?v=vPuFd6XJcM4",
+      "original_quote": "あと冒頭のたこやき（沙花叉クロヱ命名）の大きなぬいぐるみの存在感が凄い。（笑） (@アムネジアの憂鬱, 👍5)",
+      "mv_timestamp": "00:20",
+      "verification_method": "Direct 4K inspection of research/shots/narrative_uhd/uhd_00m20s_bed_casual_cat.png + lore verification via Hololive archive (hololive-tsuushin.com) & official Hololive merch specs.",
+      "verification_result": "CONFIRMED. The gray stitched cat plushie on the right side of the bed matches the exact facial design (slanted grumpy eyes, green cheek dots, teal inner ears) of official Hololive merch 'すいちゃん『たこやき』お迎えグッズ'—born when Sakamata Chloe suggested 'ねこやなぎ' and Suisei misread it as 'たこやき'. Also verified 'PAJAMA PARTY' embroidery on her white zip-up hoodie.",
+      "analytical_significance": "Proves that even in her Sony Echoes major-debut MV, Suisei embedded an affectionate, insider-only Hololive lore nod referencing a graduated junior (Sakamata Chloe) in the very first human bedroom shot."
+    },
+    {
+      "id": "G-07",
+      "claim_title": "Photo P05 (02:01) Smartphone Screen in Car Backseat Verified as '診断結果' (2022 Vocal Cord Surgery Diagnosis)",
+      "category": "Verified Gem",
+      "evidence_grade": "S",
+      "phase1_relation": "Refines Phase I",
+      "source_platform": "YouTube Comments",
+      "source_language": "ja",
+      "source_author": "@ayumaru09 (👍30 question) + @こう明 (👍7 answer)",
+      "source_engagement": "30 likes + 7 likes",
+      "source_url": "https://www.youtube.com/watch?v=vPuFd6XJcM4",
+      "original_quote": "2:01 スマホの画面なに見てるんだこれ (@ayumaru09, 👍30) / ５枚目 スマホに診断結果 喉の手術？ (@こう明, 👍7)",
+      "mv_timestamp": "02:01",
+      "verification_method": "Direct high-resolution 4K inspection of research/shots/narrative_uhd/uhd_02m01s_photo05_car_night.png.",
+      "verification_result": "CONFIRMED AT 4K PIXEL LEVEL. The glowing smartphone UI explicitly displays Japanese header text '診断結果' (Medical Diagnosis Result), a red exclamation-mark warning banner (!), an anomalous red trend graph, and a calendar grid while Suisei sits alone in the dark backseat of an Alphard-style transport van—directly referencing her Sept 2022 vocal cord nodule surgery (声帯結節手術) ordeal.",
+      "analytical_significance": "Resolves a widely asked viewer question with unambiguous 4K textual proof, grounding the MV's '何度転んだのに' struggle arc in a concrete, career-threatening medical crisis."
+    },
+    {
+      "id": "G-08",
+      "claim_title": "Photo P11 (02:10.6) Cherry-Blossom Lakeside Bench Re-Identified as 'Kireigoto' (綺麗事) MV Homage",
+      "category": "Verified Gem",
+      "evidence_grade": "A",
+      "phase1_relation": "Corrects Phase I Error",
+      "source_platform": "5ch + YouTube Comments + note.com",
+      "source_language": "ja",
+      "source_author": "5ch #363 + YT @こう明 (👍7), @Shirokuro1034 (👍2) + note.com Kireigoto analyses",
+      "source_engagement": "Multi-platform niche convergence (2-7 likes)",
+      "source_url": "https://note.com/reirain213/n/n9ac0129c0846",
+      "original_quote": "３枚目 綺麗事 (@こう明, 👍7); 2:10のベンチの後ろ姿が綺麗事っぽくて泣いた (@Shirokuro1034, 👍2)",
+      "mv_timestamp": "02:10.6",
+      "verification_method": "Inspected 4K uhd_02m10s_photo11_lake_bench.png (back-view hair-bun, cream top, dark skirt sitting alone on wooden bench under cherry blossoms by water) and cross-checked with detailed scene breakdowns of the 2025 'Kireigoto' MV (note.com westhugel & kireigoto bench essays).",
+      "verification_result": "CONFIRMED (Grade A). Phase I labeled P11 a generic springtime reflection scene. The hair bun, casual cream/dark outfit, wooden park bench, and cherry blossom setting closely echo the climactic self-reconciliation bench motif of Suisei's self-written 2025 song '綺麗事' (Kireigoto), which is also echoed lyrically in '綺麗な言葉じゃ足りないこと'.",
+      "analytical_significance": "Connects the visual montage directly to the song's thematic precursor ('綺麗事'), validating ReiRain's (note.com, 12 likes) thesis that 'Datte Boku wa' answers 'Kireigoto' as much as 'Stellar Stellar'."
+    },
+    {
+      "id": "G-09",
+      "claim_title": "02:37-02:55 Broken Railway Tracks -> Stepping into Void = Studio STELLAR Founding Motto '私のあとに道はできる'",
+      "category": "Verified Gem",
+      "evidence_grade": "A",
+      "phase1_relation": "Missed by Phase I",
+      "source_platform": "YouTube Comments",
+      "source_language": "ja",
+      "source_author": "@書道バッグのすずり (👍117), @なな0427 (👍10), @hosizoramakura (👍6)",
+      "source_engagement": "3 independent JP commenters (6 to 117 likes)",
+      "source_url": "https://www.youtube.com/watch?v=vPuFd6XJcM4",
+      "original_quote": "2:37 レールが途切れて、大きな壁が立ちはだかっている状況でも一歩踏み出す。それこそが『私のあとに道はできる』ってことなのかな (@書道バッグのすずり, 👍117)",
+      "mv_timestamp": "02:37-02:55",
+      "verification_method": "Cross-checked 4K broken-tracks climax sequence against Studio STELLAR's official March 22, 2026 founding statement ('次のステージへ。私のあとに、道はできる。', echoing Takamura Kotaro's poem 'Dotei').",
+      "verification_result": "CONFIRMED (Grade A). The visual choreography—railroad tracks snapping mid-air over an abyss (02:39), Suisei stepping forward off the void as green meadows and flowers bloom beneath each footstep (02:55)—is a literal visual metaphor for Studio STELLAR's official manifesto.",
+      "analytical_significance": "Unlocks the ideological bridge between the MV's Galaxy Express allegory and Suisei's corporate/institutional leap into Studio STELLAR × Sony Echoes."
+    },
+    {
+      "id": "G-10",
+      "claim_title": "MV Director Tomotaka Wakumoto Identified as 'Girls Band Cry' ('爆ぜて咲く') MV & Anime Visual Director",
+      "category": "Verified Gem",
+      "evidence_grade": "A",
+      "phase1_relation": "Missed by Phase I",
+      "source_platform": "5ch Streaming Board",
+      "source_language": "ja",
+      "source_author": "5ch streaming/1793032413 #358",
+      "source_engagement": "Anonymous sakuga-literate poster on 5ch",
+      "source_url": "https://egg.5ch.io/test/read.cgi/streaming/1793032413/",
+      "original_quote": "監督の人ガールズバンドクライの爆ぜて咲いたのMVやってた人か (5ch #358)",
+      "mv_timestamp": "03:49 (End Credits)",
+      "verification_method": "Verified 4K end credits (still_03m49s_credits.jpg: Director 涌元トモタカ / Tomotaka Wakumoto) against official Girls Band Cry / Togenashi Togeari credits.",
+      "verification_result": "CONFIRMED (with minor title slip by poster: official song title is '爆ぜて咲く', not '爆ぜて咲いた'). Tomotaka Wakumoto directed the iconic '爆ぜて咲く' MV and served in key visual/color direction roles on Girls Band Cry.",
+      "analytical_significance": "Explains the MV's distinct visual grammar—explosive twilight-to-sunrise chromatic gradients, expressive handheld-style lens flares, and raw rock-anime emotional cinematography."
+    },
+    {
+      "id": "G-11",
+      "claim_title": "Fukuoka Arena Tour Final Premiere Dramaturgy: Cinderella Dress Shedding, Big Bang White-Out, Sole Filming-Allowed Song",
+      "category": "Verified Gem",
+      "evidence_grade": "A",
+      "phase1_relation": "Missed by Phase I",
+      "source_platform": "note.com + Archived X/Twitter (Livedoor Matome)",
+      "source_language": "ja",
+      "source_author": "ReiRain (note, 12❤), かいとうプリン (note, 8❤), Fukuoka live attendees on X",
+      "source_engagement": "Low-reach eyewitness concert reports (8-12 likes) + real-time X logs",
+      "source_url": "https://note.com/reirain213/n/n9ac0129c0846",
+      "original_quote": "白いシンデレラのようなドレスを脱ぎ、ライブTシャツ姿でアンコールに『Stellar Stellar』からの『だって僕は』を歌った (ReiRain); ラストサビで会場全体が真っ白になるビッグバン演出、しかも撮影OKだったのはこの1曲だけ (かいとうプリン)",
+      "mv_timestamp": "Live Context (2026-11-12 Marine Messe Fukuoka -> MV 02:55-03:22 white-out flip)",
+      "verification_method": "Triangulated across 3 independent Fukuoka attendees (note.com ReiRain, note.com puriact, kiokoi.livedoor.blog Nov 12 X archive) plus Natalie official tour report.",
+      "verification_result": "CONFIRMED (Grade A). At the Nov 12, 2026 Fukuoka tour final, 'Stellar Stellar' was unusually omitted from the main setlist, then revived in the Encore while Suisei wore a stripped-down Live T-shirt (shedding the tour's white Cinderella gown) directly before premiering 'Datte Boku wa', whose final chorus flooded the arena in a blinding white-out burst and was uniquely opened for fan smartphone recording.",
+      "analytical_significance": "Reveals an extraordinary meta-theatrical paradox missed in pure MV-only analysis: the song's first performance physically enacted shedding the 'waiting Cinderella' costume ('Stellar Stellar') to stand in an unadorned T-shirt—and the arena white-out directly inspired/mirrored the MV's cosmic dawn flip."
+    },
+    {
+      "id": "G-12",
+      "claim_title": "Deep Multi-Song Lyric Intertextuality Matrix (9 Past Songs) + Physical Limited CD Hidden Box Message",
+      "category": "Verified Gem",
+      "evidence_grade": "A",
+      "phase1_relation": "Missed by Phase I",
+      "source_platform": "YouTube Comments + 5ch",
+      "source_language": "ja",
+      "source_author": "@gure-j8o (👍154; spotted at 👍25 earlier) + 5ch #364",
+      "source_engagement": "154 likes on YT + 5ch CD-buyer eyewitness",
+      "source_url": "https://www.youtube.com/watch?v=vPuFd6XJcM4",
+      "original_quote": "他の曲を連想した歌詞: orbital period / なんもない / andromeda / comet / 綺麗事 / template / next color planet / 天球彗星は夜を跨いで / 星を見る少女 (@gure-j8o); 外箱の奥にメッセージあってびっくり (5ch #364)",
+      "mv_timestamp": "Full Lyrics (00:18-03:40) + Physical CD Package",
+      "verification_method": "Independently verified exact official lyrics of Orbital Period, MAISONdes 'なんもない', comet, 綺麗事, Andromeda, TEMPLATE, NEXT COLOR PLANET, and 天球、彗星は夜を跨いで against @gure-j8o's line-by-line citations.",
+      "verification_result": "CONFIRMED (Grade A for lyric intertextuality; Grade B for physical Limited Edition CD hidden interior-box message reported by 5ch buyer #364 pending physical unboxing scan). Every major phrase in 'Datte Boku wa'—especially '震えていたんだっけ' (Orbital Period), '綺麗な言葉じゃ足りないこと' (綺麗事), '月並みな正解よりも' (TEMPLATE/Andromeda), and 'その星の行方はどこ？' (天球)—weaves Suisei's 8-year discography into a single retrospective lexicon.",
+      "analytical_significance": "Proves TAKU INOUE's lyrics are not merely a sequel to 'Stellar Stellar' alone, but a meticulously braided synthesis of Suisei's entire 2018-2026 lyric universe."
+    },
+    {
+      "id": "I-01",
+      "claim_title": "Photo P06 (02:02) Restroom Mirror Crying Scene Linked to 'Moonlight' Recording Restroom Tear Episode",
+      "category": "Interpretive Insight",
+      "evidence_grade": "A",
+      "phase1_relation": "Refines Phase I",
+      "source_platform": "YouTube Comments",
+      "source_language": "ja",
+      "source_author": "@こう明 (👍7)",
+      "source_engagement": "7 likes (low-like superfan breakdown)",
+      "source_url": "https://www.youtube.com/watch?v=vPuFd6XJcM4",
+      "original_quote": "６枚目 鏡の前で泣いてるのは女子トイレで？ムーンライトの収録時？ (@こう明, 👍7)",
+      "mv_timestamp": "02:02",
+      "verification_method": "Inspected 4K uhd_02m02s_photo06_mirror.png AND verified Suisei's documented 'Moonlight' recording story via hololive-tsuushin.com archive.",
+      "verification_result": "HIGHLY PLAUSIBLE / STRONG ARCHITECTURAL & GESTURAL FIT. In 4K, the room features sterile gray-white commercial wall panels and an overhead fluorescent strip (studio/public restroom, NOT a home bedroom), and Suisei carefully dabs tears below her cheek without rubbing her eyes while forcing a tiny smile—eerily matching her real-life confession of crying alone in the restroom during Natori's 'Moonlight' recording and refusing to rub her eyes so staff wouldn't notice. Awaits 100% confirmation from the '副音声' audio track.",
+      "analytical_significance": "An extraordinary low-like fan catch that elevates P06 from generic sadness to one of the most vulnerable moments of vocal perfectionism in Suisei's career."
+    },
+    {
+      "id": "I-02",
+      "claim_title": "Photo P07 (02:02.6) Blue-Sky Hand-Holding: Active Community Fork Between Shiranui Kensetsu ('flower rhapsody' MV) vs Startend",
+      "category": "Interpretive Insight",
+      "evidence_grade": "B",
+      "phase1_relation": "Refines Phase I",
+      "source_platform": "YouTube Comments + 5ch",
+      "source_language": "ja",
+      "source_author": "Shiraken camp: @アムネジアの憂鬱 (👍5), @こう明 (👍7), 5ch #363 | Startend camp: @PINS_2525 (👍5), @ノズ-v8c (👍5)",
+      "source_engagement": "5-7 likes across multiple competing commenters",
+      "source_url": "https://www.youtube.com/watch?v=vPuFd6XJcM4",
+      "original_quote": "制服姿のすいちゃんがジャンプしている写真はみこちの『flower rhapsody』のアニメーションMVでしらけんのメンバーと一緒にすいちゃんがジャンプしているシーンのオマージュかな？ (@アムネジアの憂鬱, 👍5) vs 2:03の所が、スタテンの3人のメンバー (@PINS_2525, 👍5)",
+      "mv_timestamp": "02:02.6",
+      "verification_method": "Zoomed 4K crops of uhd_02m02s_photo07_holding_hands.png (left hand, right hand, white button-up shirt + blue necktie, blue sky) + cross-checked Sakura Miko 'flower rhapsody' MV lore & Startend lore.",
+      "verification_result": "GENUINE INTERPRETIVE AMBIGUITY. 4K inspection confirms Suisei wears a crisp white collared shirt + blue tie holding hands with two bare-armed companions (unpainted/pale nails vs Suisei's blue nails) against open blue sky. Both hypotheses fit the visual evidence (Shiraken high-school/summer-camp uniform aesthetic & 'flower rhapsody' group jump homage vs Startend 3-member bond); notably, since P10 already definitively encodes Startend via 'めざせ CHAMP', P07 leaning toward Shiraken/hololive comrades avoids redundancy—yet Startend remains deeply resonant to fans.",
+      "analytical_significance": "Illustrates how intentional visual abstraction in the MV lets fans project distinct cherished Hololive bonds onto a single frame—and highlights why extracting the '副音声' track is essential."
+    },
+    {
+      "id": "I-03",
+      "claim_title": "03:20-03:21 Sunrise Standing Silhouette Independently Recognized Cross-Culturally as 'GHOST' MV Pose Inversion",
+      "category": "Interpretive Insight",
+      "evidence_grade": "B",
+      "phase1_relation": "Missed by Phase I",
+      "source_platform": "YouTube Comments (EN & JP independently)",
+      "source_language": "en + ja",
+      "source_author": "@definetlyjustaguywhowillfindt- (EN, 👍9) & @スヴァールバル (JP, 👍8)",
+      "source_engagement": "9 likes (EN) + 8 likes (JP)",
+      "source_url": "https://www.youtube.com/watch?v=vPuFd6XJcM4",
+      "original_quote": "3:20 that ghost pose omg (@definetlyjustaguywhowillfindt-); 3:21がGHOSTなの最高すぎる (@スヴァールバル)",
+      "mv_timestamp": "03:20.3-03:22.0",
+      "verification_method": "Extracted and visually audited 4K frames f_0319_8.jpg, f_0320_3.jpg, f_000320_500.jpg, f_000321_500.jpg, f_000322_000.jpg.",
+      "verification_result": "CONVERGENT VISUAL RESONANCE. The dead-center front-facing pull-back stance—head slightly tilted, arms relaxed at sides, asymmetric plaid cape billowing left, left leg slightly forward—strongly echoes the iconic standing silhouette of the 2021 'GHOST' MV, inverted from 'GHOST''s lonely nocturnal neon cityscape into an open sunrise meadow.",
+      "analytical_significance": "A remarkable cross-linguistic visual convergence showing how deeply ingrained 'GHOST''s iconography is in global Hoshiyomi visual memory."
+    },
+    {
+      "id": "I-04",
+      "claim_title": "Classical 'Makurakotoba' (枕詞) Rhetoric & Bilingual Paratextual Title-Artist Sentence Pun",
+      "category": "Interpretive Insight",
+      "evidence_grade": "B",
+      "phase1_relation": "Missed by Phase I",
+      "source_platform": "X/Twitter Archive + YouTube Comments (JP & KR)",
+      "source_language": "ja + ko",
+      "source_author": "@Qed495Scarlet (X), @miri9716 (JP YT, 👍4), @user-sm9jn2mz7w (KR YT, 👍3)",
+      "source_engagement": "Low-like poetic observations across JP and KR fans",
+      "source_url": "https://kiokoi.livedoor.blog/archives/17971909.html",
+      "original_quote": "『だって僕は』が『星だから』の枕詞として機能してる (@Qed495Scarlet); だって僕は / 星街すいせい で一つの文章になってる (@miri9716, 👍4)",
+      "mv_timestamp": "Title & Paratext",
+      "verification_method": "Textual/linguistic analysis of official YouTube title string 'だって僕は / 星街すいせい(official)' and Japanese classical poetics.",
+      "verification_result": "UNIQUELY INSIGHTFUL. Five years of 'Stellar Stellar' cultural saturation turned the conjunction+subject fragment 'だって僕は' into an instant modern makurakotoba (pillow-word) that automatically triggers '星だから' in listeners' minds—while visually on streaming UIs, 'だって僕は / 星街すいせい' reads as a complete identity declaration ('Because I am Hoshimachi Suisei'), noticed independently by both Japanese and Korean fans.",
+      "analytical_significance": "Explains why leaving the title grammatically incomplete works so powerfully in Japanese/Korean reception—and why English translations ('Because I Am' / 'Datte Boku wa') struggle to preserve the paratextual pun."
+    },
+    {
+      "id": "I-05",
+      "claim_title": "Zero-Like Audiophile Mix Critique & Rock-Critic Dissent (Hot Mastering & Conventional 8-Beat Form)",
+      "category": "Interpretive Insight",
+      "evidence_grade": "B",
+      "phase1_relation": "Refines Phase I",
+      "source_platform": "YouTube Comments + note.com",
+      "source_language": "ja",
+      "source_author": "@shunai1636 (👍0!), @HB2w (👍3), 鉄弦鳴り響いて、ススメ (note, 1❤)",
+      "source_engagement": "0 to 3 likes (ultra-niche rational dissent)",
+      "source_url": "https://note.com/shiny_gerbil4204/n/n95ea0777d421",
+      "original_quote": "ライブで聴いた時のフルートやストリングスの抜けが音源だとミックスで少し埋もれてるのが惜しい (@shunai1636, 👍0); 王道8ビートすぎてすいちゃん特有の尖りが薄い (@HB2w, 👍3)",
+      "mv_timestamp": "Full Audio Mix",
+      "verification_method": "Cross-checked @shunai1636's zero-like hearing critique against Phase I DSP loudness telemetry (-6.2 LUFS integrated, dense brickwall compression) and TAKU INOUE's live-band recording disclosure.",
+      "verification_result": "EMPIRICALLY GROUNDED CRITIQUE. A zero-like commenter intuitively diagnosed the exact acoustic consequence of the single's aggressive -6.2 LUFS hot mastering—masking the delicate live flute and strings that shone in the Fukuoka arena mix. Similarly, the 1-like ROCKIN'ON JAPAN essay thoughtfully argues Suisei's cultural role now transcends legacy rock-magazine taxonomies.",
+      "analytical_significance": "Proves that filtering out only high-like praise would blind researchers to the sharpest technical and aesthetic criticisms sitting at 0-3 likes."
+    },
+    {
+      "id": "I-06",
+      "claim_title": "Institutional & Business Archaeology: Layered Contracts (hololive × Studio STELLAR × Echoes × WME) & Screen-Mediation Limits",
+      "category": "Interpretive Insight",
+      "evidence_grade": "B",
+      "phase1_relation": "Missed by Phase I",
+      "source_platform": "note.com (JP & TW-in-JP writers)",
+      "source_language": "ja",
+      "source_author": "nekoP (4❤), just_llama (27❤), JHENG YU-CHENG (0❤), シュウ３ (3❤)",
+      "source_engagement": "0 to 27 likes across specialist essays",
+      "source_url": "https://note.com/nekoprince/n/n1e603b048597",
+      "original_quote": "ホロライブ所属のままStudio STELLAR・Echoes・WMEと役割分担する多層契約は、ホリプロNextopia終了とは対照的な新モデル (nekoP); Kアリーナでtuki.と対バンして生身とスクリーン越し演出の壁も正直に感じた (シュウ３)",
+      "mv_timestamp": "Industry / Career Context (Nov-Dec 2026)",
+      "verification_method": "Cross-checked against Natalie interview, WME/Echoes/Studio STELLAR official announcements, and Dec 20 K-Arena 2-man eyewitness reports.",
+      "verification_result": "HIGH-VALUE INDUSTRY CONTEXT. Niche Japanese practitioners unpacked why Suisei's 'major debut after Budokan' is neither a standard transfer nor abandoning COVER, while an honest 3-like K-Arena attendee documented the lingering perceptual gap between a physical singer (tuki.) and a screen-projected virtual artist—precisely the barrier 'Datte Boku wa' pledges to keep pushing against.",
+      "analytical_significance": "Adds institutional realism and live-performance nuance that pure textual/visual MV analyses omit."
+    },
+    {
+      "id": "I-07",
+      "claim_title": "Fan-Lore Micro-Reads: 01:10.5 Live Chant Gap, Cardboard 'Suisei Train' Glow-Up, and 'Hollow Purple' Thumbnail Meme",
+      "category": "Interpretive Insight",
+      "evidence_grade": "B",
+      "phase1_relation": "Missed by Phase I",
+      "source_platform": "YouTube Comments (EN & JP)",
+      "source_language": "en + ja",
+      "source_author": "@isekaijoucho4812 (EN, 👍2), @kimama_de_ii (JP, 👍7), @tairing_615 (JP, 👍5), @sira1210cat (👍4)",
+      "source_engagement": "2 to 7 likes",
+      "source_url": "https://www.youtube.com/watch?v=vPuFd6XJcM4",
+      "original_quote": "1:10 pause right after 'sono hoshi no namae wa nani?' is literally built for the live crowd to shout 'SUISEI!' (@isekaijoucho4812, 👍2); ダンボール製だったすいせい列車がこんなに立派になって… (@kimama_de_ii, 👍7); サムネが虚式茈に見える (@tairing_615, 👍5)",
+      "mv_timestamp": "00:11 / 01:10.5 / 02:20",
+      "verification_method": "Checked MV audio stop at 01:10.5, 4K train scenes, and 00:11 glowing violet-blue orb composition.",
+      "verification_result": "PLAYFUL & PERCEPTIVE FAN SUBCULTURE READS. The sudden rhythmic drop after 'その星の名前は何？' (01:10.5) genuinely invites live call-and-response; the cardboard 'すいせい列車' joke affectionately bridges 2020-era Hololive comedy with the 2026 Galaxy Express; and the '虚式茈' (Gojo's Hollow Purple) meme reveals how anime-literate casual viewers enter the thumbnail.",
+      "analytical_significance": "Captures living fan humor and participatory live-culture design that keep the MV grounded in community folklore."
+    },
+    {
+      "id": "I-08",
+      "claim_title": "Cross-Subculture Fan Civil War Context: April 2026 'Echoes Baa' Rock-Fes Clash ('聽團仔' vs 2D Idol Otaku)",
+      "category": "Interpretive Insight",
+      "evidence_grade": "A",
+      "phase1_relation": "Missed by Phase I",
+      "source_platform": "Taiwan PTT C_Chat + 5ch",
+      "source_language": "zh-TW + ja",
+      "source_author": "PTT C_Chat M.1775660865.A.A6C (283 replies)",
+      "source_engagement": "283 replies on PTT C_Chat",
+      "source_url": "https://www.pttweb.cc/bbs/C_Chat/M.1775660865.A.A6C",
+      "original_quote": "Echoes Baa 現場搖滾聽團仔跟VT粉文化衝突，星街開台直接溝通 (PTT C_Chat M.1775660865.A.A6C)",
+      "mv_timestamp": "Pre-Release Context (Apr-Dec 2026)",
+      "verification_method": "Read full archived 283-reply PTT C_Chat discussion thread and cross-referenced with 5ch mentions of Echoes Baa festival culture clash.",
+      "verification_result": "VERIFIED CULTURAL PREHISTORY. Eight months before 'Datte Boku wa', Suisei's Echoes Baa festival appearance sparked fierce debates in both JP and TW fandoms over festival etiquette vs idol penlight culture and whether mainstream expansion alienates core VTuber fans.",
+      "analytical_significance": "Explains why Taiwanese PTT & Japanese 5ch reacted with heightened vigilance to the Echoes major-debut announcement—and why 'Datte Boku wa''s explicitly nostalgic, Hololive-honoring MV successfully defused much of that anxiety."
+    },
+    {
+      "id": "D-01",
+      "claim_title": "MYTH: 'Signature TAKU INOUE Electronic Synthesizers & Layered Synth-Rock Track'",
+      "category": "Debunked Myth",
+      "evidence_grade": "S",
+      "phase1_relation": "Debunks Community Myth",
+      "source_platform": "Japanese Music Blogs / Chord Sites / Overseas Summaries",
+      "source_language": "ja + en",
+      "source_author": "Multiple JP music commentary blogs (e.g., music-chord / otoroot-style summaries claiming '空間を大きく使ったシンセサイザーのレイヤー')",
+      "source_engagement": "Widely echoed in early SEO music blogs & AI-assisted reviews",
+      "source_url": "https://www.thefirsttimes.jp/interview/0000935157/",
+      "original_quote": "【誤伝】空間を大きく使ったシンセサイザーのレイヤー / electronic dance-rock 【一次反証】今回はシンセサイザーは使わず、ドラム、ベース、ギターからストリングスまで全部生音で録りました (TAKU INOUE, THE FIRST TIMES)",
+      "mv_timestamp": "Full Track",
+      "verification_method": "Checked verbatim direct interview quote from composer/arranger TAKU INOUE in THE FIRST TIMES (#0000935157, Dec 2026).",
+      "verification_result": "COMPLETELY DEBUNKED (Grade S). TAKU INOUE explicitly stated that ZERO synthesizers were used on 'Datte Boku wa'—drums, bass, guitars, strings, and winds were recorded 100% with live acoustic/electric instruments, deliberately breaking from his usual Midnight Grand Orchestra / Stellar Stellar synth-hybrid template.",
+      "analytical_significance": "Exposes a classic 'reputation-projection fallacy' in music criticism: commentators assumed TAKU INOUE's signature synths without verifying production credits, missing the track's most radical sonic pivot."
+    },
+    {
+      "id": "D-02",
+      "claim_title": "MYTH: 'Dramatic Key Modulation (転調) in the Final Chorus'",
+      "category": "Debunked Myth",
+      "evidence_grade": "S",
+      "phase1_relation": "Debunks Community Myth",
+      "source_platform": "Japanese Music Blogs & Comment Sections",
+      "source_language": "ja + en",
+      "source_author": "Multiple casual music blogs & fan listeners claiming a final-chorus key change",
+      "source_engagement": "Recurring casual-listener misperception",
+      "source_url": "research/reports/00_MASTER_RESEARCH_PAPER.md",
+      "original_quote": "ラスサビで劇的に転調して視界が開ける (common blog/comment misconception)",
+      "mv_timestamp": "02:55-03:35 (Final Chorus)",
+      "verification_method": "Verified against Phase I DSP chroma cross-correlation across Chorus 1 vs Final Chorus.",
+      "verification_result": "COMPLETELY DEBUNKED (Grade S). DSP chroma correlation peaks at r = +0.9620 at 0 semitones vs r = -0.090 at +1 semitone. The song remains strictly in A♭ major throughout; the perceived 'lift' comes from arrangement expansion (full strings/cymbals/octave vocal energy) and the MV's night-to-sunrise luminance explosion, NOT a key modulation.",
+      "analytical_significance": "Illustrates a fascinating psychoacoustic-audiovisual illusion: viewers mistake visual dawn luminance + orchestral orchestration swelling for harmonic modulation."
+    },
+    {
+      "id": "D-03",
+      "claim_title": "MYTH: 'Shares the Exact Title of Gundam Director Yoshiyuki Tomino's Autobiography & Is a New Album Including GQuuuuuuX'",
+      "category": "Debunked Myth",
+      "evidence_grade": "S",
+      "phase1_relation": "Debunks Community Myth",
+      "source_platform": "Taiwan PTT C_Chat",
+      "source_language": "zh-TW",
+      "source_author": "PTT C_Chat M.1794548629.A.9EE OP (later partially corrected in replies)",
+      "source_engagement": "Viral anime-board discussion thread on PTT C_Chat",
+      "source_url": "https://www.pttweb.cc/bbs/C_Chat/M.1794548629.A.9EE",
+      "original_quote": "星街すいせい新專輯《だって僕は》跟富野由悠季自傳同名？還收錄GQuuuuuuX？ (PTT C_Chat M.1794548629.A.9EE)",
+      "mv_timestamp": "Release Metadata",
+      "verification_method": "Checked Yoshiyuki Tomino's 1981 autobiography bibliography, Mobile Suit Gundam GQuuuuuuX Ep.12 title, and Sony Music Echoes official single product specs.",
+      "verification_result": "COMPLETELY DEBUNKED (Grade S). Two factual errors conflated: (1) Tomino's autobiography and GQuuuuuuX Ep.12 are titled 'だから僕は…' (Dakara Boku wa...), NOT 'だって僕は' (Datte Boku wa)—distinct Japanese conjunctions ('therefore' vs 'because/after all', referencing Stellar Stellar); (2) 'だって僕は' is a major-debut single (with 8th Anniv. Acoustic Live bonus CD), NOT a studio album.",
+      "analytical_significance": "Shows how cross-fandom anime memory (Gundam GQuuuuuuX, for which Suisei sang ED 'もうどうなってもいいや') can generate false intertextual myths when Japanese conjunction nuances ('だから' vs 'だって') are blurred overseas."
+    },
+    {
+      "id": "D-04",
+      "claim_title": "MYTH: 'TAKU INOUE Played Guitar on Dec 23 THE FIRST TAKE #736 (Datte Boku wa)'",
+      "category": "Debunked Myth",
+      "evidence_grade": "S",
+      "phase1_relation": "Corrects Phase I Error",
+      "source_platform": "Secondary Summaries & Phase I Report",
+      "source_language": "ja + zh",
+      "source_author": "Secondary news recaps conflating TFT #734 and #736 (also inherited into Phase I)",
+      "source_engagement": "High-impact factual error propagated into secondary timelines",
+      "source_url": "https://www.thefirsttimes.jp/interview/0000935157/",
+      "original_quote": "TAKU INOUE appeared on guitar for the Dec 23 THE FIRST TAKE performance of 'Datte Boku wa'",
+      "mv_timestamp": "External (2026-12-11 vs 2026-12-23)",
+      "verification_method": "Cross-checked 5ch #501 live reaction ('イノタクおりゃん') with THE FIRST TIMES Dec 23 official credit breakdown (#0000935157).",
+      "verification_result": "COMPLETELY DEBUNKED (Grade S). TAKU INOUE played guitar on Dec 11 TFT #734 ('Bibideba') with Tsumiki, Shuichi Manabe, and Haruno; Dec 23 TFT #736 ('Datte Boku wa') was performed by Suisei's arena tour band (Natsuki Sakamoto, Kei Nakamura, Akihiko Ito, Hiroshi Fujii).",
+      "analytical_significance": "Provides a self-correcting audit win for Phase II, directly fixing an error in Phase I via niche community watch-along intelligence."
+    },
+    {
+      "id": "D-05",
+      "claim_title": "MYTH CLUSTER: Four Specific Low-Like Visual/Harmonic Misidentifications (P12=REBOOT Moonlight, P08=comet Budokan, 03:38=Earth & Mercury, 'Exact Same Chords as GHOST')",
+      "category": "Debunked Myth",
+      "evidence_grade": "A",
+      "phase1_relation": "Debunks Community Myth",
+      "source_platform": "YouTube Comments (JP & EN)",
+      "source_language": "ja + en",
+      "source_author": "@touhukurumi (👍7), @こう明 (👍7), @もち-m4u5y (👍3), @soltarsus3263 (EN, 👍2), @りあm (JP, 👍1)",
+      "source_engagement": "1 to 7 likes each",
+      "source_url": "https://www.youtube.com/watch?v=vPuFd6XJcM4",
+      "original_quote": "2:11 Rebootのムーンライト？ (@touhukurumi); 8枚目 comet衣装ライブ (@こう明); 3:38 地球と水星 (@もち-m4u5y); same chords as GHOST (@soltarsus3263)",
+      "mv_timestamp": "02:03 / 02:11 / 03:38 / Full Track",
+      "verification_method": "Inspected 4K uhd_02m11s_photo12_crescent_moon.png, uhd_02m03s_photo08_stage_singing.png, extracted 4K f_0338_0.jpg, and checked official chord sheets for GHOST (Key F# major/D#m) vs Datte Boku wa (Key A♭ major).",
+      "verification_result": "ALL FOUR REFUTED/CORRECTED AT PRIMARY LEVEL: (1) P12 (02:11) shows 1st Solo Live 'STELLAR into the GALAXY' (2021) dress, giant golden crescent moon ('3:12'), and exact 1st Live polygonal penlight—NOT 2026 REBOOT Moonlight; (2) P08 (02:03) shows the white 'hololive 1st fes. Nonstop Story' idol uniform + white beret—NOT the plaid 'comet' outfit; (3) 03:38 (f_0338_0.jpg) depicts a huge cyan-banded RINGED gas giant + pale companion sphere—neither Earth nor Mercury has rings; (4) 'GHOST' is in Key F# (B-C#-A#m-D#m) while 'Datte Boku wa' is in Key A♭ (2 semitones higher)—they merely share ubiquitous J-pop Royal Road (IV-V-iii-vi / IV-V-vi-iii) grammar, not literal identical chords.",
+      "analytical_significance": "Proves that even insightful superfan commenters (like @こう明, who nailed P05, P10, P11, P15!) still mix up costumes and memories—demonstrating why every single community claim requires independent 4K/music-theory verification."
+    },
+    {
+      "id": "D-06",
+      "claim_title": "MYTH: 'Secretly Backed by Sony for 5 Years / Abandoning VTuber Identity to Purge Otaku Fans'",
+      "category": "Debunked Myth",
+      "evidence_grade": "A",
+      "phase1_relation": "Debunks Community Myth",
+      "source_platform": "5ch Streaming Board + Taiwan PTT Marginalman",
+      "source_language": "ja + zh-TW",
+      "source_author": "5ch #417 + PTT Marginalman M.1775664543.A.BF2",
+      "source_engagement": "Recurring cynical conspiracy framing on anonymous boards",
+      "source_url": "https://natalie.mu/music/pp/hoshimachisuisei-dattebokuha",
+      "original_quote": "5年前からソニーが裏で付いてたんだろ (5ch #417); 去二次元化、要拋棄宅宅粉絲走向主流 (PTT Marginalman)",
+      "mv_timestamp": "Full MV + Industry Context",
+      "verification_method": "Verified against Suisei's verbatim Natalie official interview (Dec 2026), Studio STELLAR corporate structure (COVER co-investment), and 4K visual inventory of the MV itself.",
+      "verification_result": "DEBUNKED & CONTEXTUALIZED (Grade A). Natalie interview proves Sony approached Suisei ~4 years prior and patiently WAITED while she hesitated—no secret 5-year puppeteering existed. Structurally, Suisei remains a hololive 0th Gen talent with COVER co-investing in Studio STELLAR and explicitly reaffirmed her identity 'バーチャルアイドルとして'. Visually, the MV explicitly celebrates Tetris, Project Winter, hololive 1st fes, Startend, Takoyaki plushie, and her virtual avatar.",
+      "analytical_significance": "Separates legitimate structural anxiety over VTuber commercialization from demonstrably false conspiracy claims."
+    },
+    {
+      "id": "U-01",
+      "claim_title": "LOGIN/STREAM-EXTRACTION TARGET: Full Verbatim Transcript of YouTube '日本語(解説)' Audio Commentary Track on vPuFd6XJcM4",
+      "category": "Unverified / Login-Walled",
+      "evidence_grade": "D",
+      "phase1_relation": "Missed by Phase I",
+      "source_platform": "YouTube Secondary Audio Track (Multi-Audio Stream)",
+      "source_language": "ja",
+      "source_author": "Hoshimachi Suisei (Official Channel Audio Track)",
+      "source_engagement": "Referenced by 30 JP YouTube commenters",
+      "source_url": "https://www.youtube.com/watch?v=vPuFd6XJcM4",
+      "original_quote": "副音声は設定→音声トラック→日本語解説で聞けます (@うし-j3q, 👍5)",
+      "mv_timestamp": "00:00-04:00 (Secondary Audio Track)",
+      "verification_method": "Local MP4 ([local-4k-source-mp4]) contains only the primary default music track; extracting the secondary '日本語(解説)' track requires fetching the specific multi-audio format ID via yt-dlp using the user's YouTube cookies.",
+      "verification_result": "PENDING AUDIO EXTRACTION (Highest-ROI next step for the entire Phase II project!). Extracting and transcribing this 4-minute official Suisei commentary track would provide Grade-S creator confirmation for all 16 corkboard photos (resolving P06, P07, P13 definitively) and her hand-drawn rough-sketch workflow.",
+      "analytical_significance": "Single highest-value unextracted primary source discovered by Group I."
+    },
+    {
+      "id": "U-02",
+      "claim_title": "LOGIN/ANTI-BOT BOUNDARY: Unindexed X Staff Cut Threads, Live Reddit Comment Trees, Bahamut Full Blogs, Bilibili Danmaku, NGA/Zhihu Posts, Physical CD Hidden Box Photo",
+      "category": "Unverified / Login-Walled",
+      "evidence_grade": "D",
+      "phase1_relation": "Novel Cultural Context",
+      "source_platform": "X/Twitter, Reddit, Bahamut, Bilibili, NGA, Zhihu, Physical CD",
+      "source_language": "ja + en + zh-TW + zh-CN",
+      "source_author": "Production staff on X; Reddit r/Hololive (1yg068c, 1yhi1ux); Bahamut (sn=6447030, 6448449); Bilibili BV1UeAsenEzX",
+      "source_engagement": "Blocked by HTTP 403 / login walls without cookies/tokens",
+      "source_url": "https://www.reddit.com/r/Hololive/comments/1yg068c/",
+      "original_quote": "HTTP 403 Forbidden / Login-Wall across Reddit JSON, Bahamut artwork pages, NGA, Zhihu, live X reply trees, and Bilibili danmaku/comments.",
+      "mv_timestamp": "Cross-Platform Ecosystem",
+      "verification_method": "Strictly respected platform anti-bot boundaries (zero circumvention attempted); relied on search-indexed summaries where available and flagged full bodies as login-walled.",
+      "verification_result": "HONESTLY DOCUMENTED ACCESSIBILITY BOUNDARY. Supplying cookies/API access or manual exports for X staff threads, Bilibili BV1UeAsenEzX danmaku/top comments, Reddit thread JSONs, and a photo of the physical Limited Edition CD interior message would enable deeper Phase III follow-up.",
+      "analytical_significance": "Preserves scholarly rigor by cleanly separating directly audited primary evidence from search-summarized or login-walled ecosystems."
+    }
+  ],
+  "cross_cultural_comparison": {
+    "japanese_hoshiyomi": {
+      "primary_platforms": [
+        "YouTube JP Comments (79.9% of clean corpus)",
+        "note.com (158+ essays)",
+        "5ch streaming board",
+        "X/Twitter"
+      ],
+      "dominant_focus": [
+        "Micro-level linguistic & pronoun sensitivity ('僕' vs '私', 'だって僕は' as classical makurakotoba for '星だから', paratextual reading 'だって僕は / 星街すいせい')",
+        "Structural industry literacy (layered contracts hololive × Studio STELLAR × Echoes × WME, Oricon/Billboard sales vs streaming economics, Horipro Nextopia contrast)",
+        "Forensic frame-by-frame archaeology (03:22.000 birthday lock, 16-photo timeline decoding, Takoyaki plushie, TFT #736 band-lineup audit, Kireigoto bench, Wakumoto/Girls Band Cry sakuga lineage)",
+        "Direct access to Japanese-only official paratexts (YouTube '副音声' commentary track, Fukuoka live tour staging, physical Limited CD hidden box message)"
+      ],
+      "emotional_tone": "Layered—combining deep nostalgic pride ('8年間の集大成') with sober industry realism and honest aesthetic critique (mix loudness, screen-mediation gap vs live singers like tuki.).",
+      "blind_spots": "Occasional hyper-fixation on domestic CD chart numbers (5ch sales anxiety) and over-reading subcultural drama into strategic business moves."
+    },
+    "english_hoshiyomi": {
+      "primary_platforms": [
+        "YouTube EN Comments (11.4% of clean corpus, avg 88.5 chars)",
+        "Reddit (r/Hololive, r/holoMusic, r/VirtualYoutubers, r/jpop, r/japanesemusic)"
+      ],
+      "dominant_focus": [
+        "Visual storytelling & animation awe (14.2% Visual/MV mention rate—1.7x higher than JP!)",
+        "Grand inspirational narrative arc ('from indie self-made idol to Budokan, Sony Music Echoes, and WME global agency')",
+        "Long-form personal emotional testimonials (avg comment length 2.1x longer than JP; strong 'proud of how far she's come' / 'tears of joy' framing)",
+        "Cross-referencing iconic global-hit MV visuals (Stellar Stellar, GHOST pose at 03:20, Bibideba) and live-crowd energy (01:10.5 chant gap)"
+      ],
+      "emotional_tone": "Overwhelmingly celebratory, encouraging, and warmly communal—far lower cynicism toward Sony/major-label business structures than JP 5ch or TW PTT.",
+      "blind_spots": "Severe paratextual information asymmetry: 0% mention of the unsubtitled '副音声' commentary track (vs 30 JP mentions) and 0% detection of the 03:22.000 timestamp lock in our 1,180-comment sample; lower visibility into Japanese lyric double-meanings ('綺麗事', '枕詞') and Echoes Baa domestic rock-fes tensions."
+    },
+    "taiwan_hk_traditional_chinese": {
+      "primary_platforms": [
+        "PTT (C_Chat, Marginalman)",
+        "Bahamut (gamer.com.tw)",
+        "4Gamers TW / Yutura TW",
+        "YouTube zh-TW (0.7%)"
+      ],
+      "dominant_focus": [
+        "Acute subculture-boundary debate: April 2026 Echoes Baa rock-fes ('聽團仔') vs VTuber/2D idol otaku civil war (283-reply PTT C_Chat thread), skepticism over 'going mainstream / face-reveal rumors'",
+        "Cross-media anime & meme humor (WME misread as 'WWE' wrestling meme on PTT; Gundam Tomino 'だから僕は…' / GQuuuuuuX title confusion)",
+        "Dedicated long-form lore/lyric translation & easter-egg essays on Bahamut (e.g., sn=6447030, sn=6448449) and cross-border business/tax analysis (note.com Taiwan writer JHENG YU-CHENG)"
+      ],
+      "emotional_tone": "Bifurcated—highly passionate lore-archiving on Bahamut/YouTube paired with sharp, meme-heavy, skeptical industry realism on PTT.",
+      "blind_spots": "Proneness to anime-meme cross-contamination (e.g., Tomino's 'だから僕は' conflation) and occasional cynicism projecting agency-breakup narratives onto COVER/Sony partnerships."
+    },
+    "mainland_china_simplified_chinese": {
+      "primary_platforms": [
+        "Bilibili (BV1UeAsenEzX, fan-subbed MVs, frame-by-frame analyses)",
+        "NGA",
+        "Zhihu",
+        "Xiaohongshu (Studio STELLAR official Oct 2026 account)",
+        "YouTube zh-CN (0.1% clean)"
+      ],
+      "dominant_focus": [
+        "Platform migration away from YouTube comments (only 0.1% clean zh-CN on YouTube!) into Bilibili danmaku/long-comment ecosystems & NGA industry threads",
+        "High enthusiasm for inspirational rags-to-riches career arc ('2018个人势→武道馆→主流出道', '彗星轨迹'), frame-by-frame easter-egg hunting ('拉片/逐帧考据'), and Studio STELLAR's direct mainland outreach (Oct 2026 Xiaohongshu entry)",
+        "Vocal-technique & live-band appreciation (THE FIRST TAKE re-uploads & reaction breakdowns)"
+      ],
+      "emotional_tone": "Deeply invested in the '奋斗/逐梦' (perseverance/dream-chasing) hero narrative and high-craft visual/musical appreciation, mixed with NGA-style institutional tracking of Studio STELLAR's corporate moves.",
+      "blind_spots": "Heavy reliance on translated subtitles delays awareness of Japanese-only hidden layers like the Dec 23 YouTube '副音声' commentary track; direct full-text Bilibili danmaku/NGA/Zhihu scraping remains login-walled in this audit."
+    },
+    "korean_bonus_dimension": {
+      "primary_platforms": [
+        "namu.wiki ('だって僕は' dedicated wiki entry)",
+        "YouTube KR Comments (0.4%, avg 60.8 chars)"
+      ],
+      "dominant_focus": [
+        "Structured encyclopedic cataloging on namu.wiki (fast wiki documentation of credits, Budokan/Echoes lineage, and Suisei's involvement in the MV)",
+        "Immediate linguistic sensitivity to the title-artist sentence pun ('だって僕は / 星街すいせい' noted by KR YT commenter @user-sm9jn2mz7w, 👍3—mirroring JP grammatical intuition due to SOV Korean-Japanese syntactic closeness!)"
+      ],
+      "emotional_tone": "Encyclopedic, linguistically sharp, and emotionally warm.",
+      "blind_spots": "Small absolute volume on YouTube comments; namu.wiki direct scraping returned HTTP 403 (audited via search index)."
+    }
+  },
+  "accessibility_boundaries": {
+    "directly_acquired_and_audited": [
+      "YouTube official metadata + 1,184 native comments (500 Top + 1,000 Newest deduplicated) via coordinator-provided YouTube cookies",
+      "Local 4K AV1 source video ([local-4k-source-mp4] ⧸ 星街すいせい(official) [vPuFd6XJcM4].mp4) + 71 existing 4K keyframes + custom ffmpeg/PIL micro-crops",
+      "22 full-text Japanese note.com essays (via public note.com API v3, 158 indexed)",
+      "Full 507-post 5ch streaming board thread (egg.5ch.io/test/read.cgi/streaming/1793032413/)",
+      "5 full-text Taiwan PTT C_Chat & Marginalman threads (via pttweb.cc)",
+      "Primary Japanese & Taiwanese press/official portals (Natalie 2-page interview + Shinkai column, THE FIRST TIMES Dec 23 interview, MoguraVR, Official FC campaign, 4Gamers TW, Yutura TW, Livedoor X archive, Scrapbox Sakuga)"
+    ],
+    "search_indexed_only_due_to_403_or_antibot": [
+      "Reddit full comment bodies & JSON endpoints (r/Hololive 1yg068c / 1xubff6 / 1yhi1ux, r/holoMusic 1yi5g4r, r/VirtualYoutubers 1yi5wip, r/jpop 1ygtk45) — HTTP 403 on direct fetch",
+      "Bahamut artwork full blogs (home.gamer.com.tw sn=6447030, 6445350, 6445314, 6448449) — HTTP 403 on direct fetch",
+      "Korean namu.wiki full page ('だって僕は') — HTTP 403 on direct fetch",
+      "NGA, Zhihu, and Bilibili BV1UeAsenEzX live danmaku & full comment streams — login/anti-bot gated",
+      "Unarchived X (Twitter) live reply chains and post-release production staff tweets — login wall"
+    ],
+    "recommended_user_followups": [
+      "Extract the secondary YouTube audio stream ('日本語(解説)' / 副音声) of vPuFd6XJcM4 using existing YouTube cookies via yt-dlp format selection, and transcribe Suisei's own scene-by-scene commentary.",
+      "Optional: provide Bilibili cookies/export for BV1UeAsenEzX danmaku/comments or Reddit API token if deep Mainland CN/Reddit comment-level quantitative NLP is desired in Phase III."
+    ]
+  }
+}

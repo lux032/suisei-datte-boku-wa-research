@@ -1,0 +1,385 @@
+{
+  "metadata": {
+    "group": "Group J — Independent Adversarial Skeptic Auditor",
+    "phase": "Phase II - Part 1 (Phase I Complete Audit)",
+    "target_work": "Hoshimachi Suisei - Datte Boku wa (Official MV, YouTube ID: vPuFd6XJcM4)",
+    "audit_date": "2026-12-24",
+    "sources_audited": [
+      "research/phase1_snapshot/reports/00_MASTER_RESEARCH_PAPER.md",
+      "research/phase1_snapshot/reports/01_musicology_acoustics.md",
+      "research/phase1_snapshot/reports/02_cinematography_animation.md",
+      "research/phase1_snapshot/reports/03_narrative_semiotics.md",
+      "research/phase1_snapshot/reports/04_lyrics_intertextuality.md",
+      "research/phase1_snapshot/reports/05_crossmodal_sync_and_peer_review.md",
+      "research/phase1_snapshot/reports/06_career_biography_analysis.md",
+      "research/phase1_snapshot/reports/READER_EDITION_星街彗星だって僕は深度精读.md",
+      "research/phase1_snapshot/web_site/index.html",
+      "research/phase1_snapshot/web_site/viz_data.json",
+      "research/web_assets/index.html",
+      "research/phase1_snapshot/data/*.json",
+      "research/phase2/data/youtube_official_meta.json",
+      "[local-4k-source-mp4] ⧸ 星街すいせい(official) [vPuFd6XJcM4].mp4",
+      "research/audio/original_24bit.wav",
+      "research/audio/original_16bit.wav"
+    ],
+    "verdict_taxonomy": [
+      "维持成立 Upheld",
+      "降级限缩 Downgraded",
+      "证据不足 Insufficient",
+      "证伪推翻 Refuted"
+    ],
+    "grade_taxonomy": {
+      "S": "多源一手物理/像素/官方元数据无懈可击确证",
+      "A": "强一手证据支撑（可附技术限定说明或局部遮挡取证补强）",
+      "B": "合理强平行推论/可信次级库参照，须明示推断边界",
+      "C": "存在显著混淆变量/过度解读/仅具主题呼应，须降级限缩表述",
+      "D": "事实错误、统计伪影、幻觉误读或缺乏实证支撑，必须推翻或删除"
+    }
+  },
+  "summary_counts": {
+    "total_audited_claims": 36,
+    "refuted": 9,
+    "downgraded": 12,
+    "insufficient": 2,
+    "upheld": 13,
+    "website_and_data_defects_found": 10
+  },
+  "pillar_1_4k_text_forensics": [
+    {
+      "id": "V-01",
+      "timestamp": "00:05",
+      "item": "书桌草图 COMET 与 dreamy ...ily taie.",
+      "phase1_claim": "4K清晰可读 COMET（T被蓝钻压住）、dreamy ...ily taie.，映射2018《comet》与2026童话巡演『Once Upon a Stellar』[Confirmed]",
+      "raw_verification": "原生4K裁剪(00m05s_top_right_ink_comet.png)确认 COME 清晰可辨，但字母 T 约85%被切面蓝钻遮挡仅可凭语境补全(COME[T])；dreamy 与 ily taie. 字面客观存在，但系泛化童话拼贴笔触，无任何『Once Upon a Stellar』字样。",
+      "verdict": "降级限缩 Downgraded",
+      "new_grade": "A- (字面可读) / C (巡演映射)",
+      "remediation": "写作 COME[T] 注明 T 受蓝钻遮挡；将 dreamy ...ily taie. 与 2026 巡演的关联由 Confirmed 降级为 Hypothesis (C/D)。"
+    },
+    {
+      "id": "V-02",
+      "timestamp": "00:05",
+      "item": "书桌罗盘下 ...ght ... was ... star 与墨水瓶 Ink",
+      "phase1_claim": "4K可读 ...ght ... was a star；墨水瓶印 Ink（双关 INNK 列为假说）",
+      "raw_verification": "crop_00m05s_bottom_right.png 实见 ...ght（g左弧与ht清晰）、was（其后字母a仅露顶部边缘被画幅裁切）、star 清晰；00m05s_top_right_ink_comet.png 实见墨水瓶标签为小写花体 ink 嵌于星环椭圆框内。",
+      "verdict": "维持成立 Upheld",
+      "new_grade": "A (文字) / D (INNK双关)",
+      "remediation": "统一标为小写花体 ink 与 ...ght ... was [a] star；严格维持 INNK 双关为低等级假说。"
+    },
+    {
+      "id": "V-03",
+      "timestamp": "00:20",
+      "item": "卧室白绒连帽衫 PAJAMA PARTY 与 2026.07 周边确证",
+      "phase1_claim": "左胸绣 PAJAMA PARTY + 金星拉链，精准对应 2026.07 FC 见面会『星詠み ぱじゃまぱーてぃー Vol.1』及其睡衣周边 [Confirmed]",
+      "raw_verification": "00m20s_pajama_chest.png 确证 4K 像素中淡蓝刺绣 PAJAMA PARTY 与金星拉链头 100% 清晰可读。但独立日文联网查证揭示：2026.07『星詠み ぱじゃまぱーてぃー Vol.1』官方周边「パジャマセット」为【前开襟衬衫+长裤上下套装】（「パーカーではなく、前開きのシャツ（上下セット）タイプ」，绀/水蓝/白基调，上衣72×62cm/裤长98cm，因L标实际XL误植闻名），并非白色毛绒拉链连帽衫！且无官方实图证明完全一致。",
+      "verdict": "降级限缩 Downgraded",
+      "new_grade": "S (刺绣读字) / B-C (活动名主题呼应，非周边1:1复刻)",
+      "remediation": "严禁将此白绒连帽衫标为 2026.07 周边睡衣 1:1 Confirmed 实证！须降级为“以『PAJAMA PARTY』字样呼应 2026.07 粉丝见面会主题（Strong Parallel / Thematic Homage）”，2026 现时视角应主要以 00:25 手机播放『だって僕は』Demo 锚定。"
+    },
+    {
+      "id": "V-04",
+      "timestamp": "00:28",
+      "item": "钢笔划改英文手稿 Holding open / There were Too many / ...wn.",
+      "phase1_claim": "4K 清晰直读 Holding open ... / There were Too many ... / ...wn.",
+      "raw_verification": "uhd_00m28s_pen_handwriting.png 实测：Holding open（H左竖略裁）与 ...wn. 清晰；但第二行 There w 后方 ere 被金色钢笔尖完全遮挡（仅露 e 右缘），Too 清晰而 many 处于浅景深强虚焦区，仅弱可辨而非4K锐利直读。",
+      "verdict": "降级限缩 Downgraded",
+      "new_grade": "B",
+      "remediation": "精确转写为 Holding open ... / There w[ere] Too [many] ... / ...wn.，显式标出笔尖遮挡与景深虚焦边界。"
+    },
+    {
+      "id": "V-05",
+      "timestamp": "01:59",
+      "item": "P02 录音棚《Stellar Stellar》打印歌词纸",
+      "phase1_claim": "4K 清晰印 Stellar Stellar (1/2) 及 2021 原版完整日语歌词（ふっと香り立つ朝の匂いが、太陽なんていらないから 明けないでいて 等）",
+      "raw_verification": "crop_photo02_stellar_sheet.png 逐行复核证实标题 Stellar Stellar、页码 1/2 及超过 15 行原版日语歌词均客观清晰可辨（仅下方段落最左端 2–3 字受拇指与麦线遮挡），无 AI 记忆补脑幻觉。",
+      "verdict": "维持成立 Upheld",
+      "new_grade": "S",
+      "remediation": "维持 S 级确证，可补充注明左缘局部被拇指/麦线遮挡。"
+    },
+    {
+      "id": "V-06",
+      "timestamp": "02:00",
+      "item": "P04 AviUtl 界面、三便利贴与桌边「comet」手稿",
+      "phase1_claim": "AviUtl(Root/Layer 1-5/自動スクロール/文字毎に個別オブジェクト/Noto Sans CJK JP Black)、三便利贴(私のこと見ていてね☆/「comet」/彗星のスターライト)、桌稿「comet」（Phase I 称正文草书为示意笔触）",
+      "raw_verification": "crop_photo04_comet_stickies.png 与 02m00s_p04_aviutl_tight.png 证实三便利贴与 AviUtl 文本对象设置框（含 RGB(0,146,255)、はじめまして 文本框与 Noto Sans CJK [JP] Black）均真实可辨。额外勘误：crop_photo04_comet_paper.png 桌边「comet」纸页正文并非无意义示意笔触，而是可直接辨读的通用英文手写信素材（'I really hope you ... Sorry for my terrible handwriting I only ... computer for over a year ... a beautifull day!'）。",
+      "verdict": "维持成立 Upheld",
+      "new_grade": "S (AviUtl与便利贴) / 纠正桌稿正文描述",
+      "remediation": "维持 P04 史料 S 级确证；修正 03 报告 §8.1 对「comet」桌纸正文的描述，注明为英文手写占位纹理而非日语歌词。"
+    },
+    {
+      "id": "V-07",
+      "timestamp": "02:01",
+      "item": "P05 手机医疗屏 診断結果 与红标日历",
+      "phase1_claim": "4K 清晰可读医疗十字、診断結果、红感叹号警告框、红折线与标红休养日历，确证 2022.09.15 声带结节诊断 [Confirmed]",
+      "raw_verification": "crop_photo05_phone_diagnosis.png 证实左上医疗十字、黒体『診断結果』四字、红底白感叹号横幅、上扬红折线与底部 7×5 月历（左上1格深红+其余淡粉）均真实存在。但横幅与折线旁文字为纯模糊灰条，屏幕中不含『声帯結節』『2022』或任何具体病名/休养天数。",
+      "verdict": "降级限缩 Downgraded",
+      "new_grade": "A (读字与医疗UI) / A- (结合生平唯一公开手术休止期的语境确证)",
+      "remediation": "明确区隔“像素实见（診断結果+通用医疗UI+月历红标）”与“传记语境推断（2022.09 声带结节休养）”，避免暗示屏幕直接写出声带结节病名。"
+    },
+    {
+      "id": "V-08",
+      "timestamp": "02:10",
+      "item": "P10 电竞椅 HOSHIMACHI SUISEI 与背透镜像便利贴 めざせ CHAMP",
+      "phase1_claim": "椅背 HOSHIMACHI SUISEI，显示器背透便利贴经镜像反转实读 めざせ CHAMP",
+      "raw_verification": "02m10s_p10_chair.png 与水平镜像图 02m10s_p10_sticky_mirrored.png 100% 证实两处文字客观清晰可读；其余相邻便利贴模糊不可辨，Phase I 未妄加猜测，值得肯定。",
+      "verdict": "维持成立 Upheld",
+      "new_grade": "S",
+      "remediation": "维持成立。"
+    },
+    {
+      "id": "V-09",
+      "timestamp": "02:12–02:13",
+      "item": "P13 银盾 Suisei Channel 与 P14 Project Winter 全界面 HUD",
+      "phase1_claim": "P13 实读 YouTube 播放键与 Suisei Channel；P14 逐词复刻 Project Winter HUD（SECRET ROLE · KEEP QUIET / 2 survivors down / F Search Body 等）",
+      "raw_verification": "02m12s_p13_plaque.png 证实圆角矩形播放键浮雕与 Suisei Channel 刻字清晰可辨；02m13s_p14_TL/TR/BL/BR.png 逐象限核验证实全部十余项英文 HUD 文本 100% 锐利真实（小细节修正：小队 4 圆头像中仅第 2、3 个打红叉，精确对应 2 survivors down）。",
+      "verdict": "维持成立 Upheld",
+      "new_grade": "S",
+      "remediation": "维持 S 级确证；细化 P14 小队头像阵亡叉描述为“4人中2人标红叉”。"
+    },
+    {
+      "id": "V-10",
+      "timestamp": "03:55",
+      "item": "终场软木板正中主照直接压在 P16 武道馆照片之上",
+      "phase1_claim": "终场软木板四周环绕全部 16 张记忆，最中央最大主照(P17)直接压覆在 P16 武道馆照片正上方 [Confirmed]",
+      "raw_verification": "将 uhd_03m55s_corkboard_finale.png 旋转 -6.8° 水平校正并与 uhd_02m14s_photo16_arena_budokan.png 并排比对（p16_vs_03m55s_comparison.png），并严格在未遮挡内图区域（80,601 px = 仅占内图面积 9.9%，90.1% 被 P17 遮挡；外框 83.7% 被遮挡）上对全部 16 张写真执行掩膜像素相关测算：P16 以 r = +0.4559 稳居全部 16 张写真第 1 位（次席 P08 r = +0.3473，其余 -0.22~+0.25），且下缘露出的星街白边披风、蓝色裙褶、左侧返听音箱剪影、深蓝舞台前沿与左上角青光束均与 P16 逐像素 1:1 吻合！故 P16 确实物理存在于 P17 正下方（非幻觉），但 Phase I 未提供旋转比对取证图且隐去了高达 90.1%（武道馆八角看台 100% 被遮挡）的极端遮挡事实。",
+      "verdict": "维持成立 Upheld",
+      "new_grade": "A (需附 90.1% 遮挡说明与旋转对齐证据图)",
+      "remediation": "保留该发现但严禁轻描淡写为“肉眼一览无余”；Phase II 报告与网站必须附带 p16_vs_03m55s_comparison.png 对齐铁证并显式标注 90.1% 遮挡率。"
+    }
+  ],
+  "pillar_2_external_facts_credits_charts": [
+    {
+      "id": "F-01",
+      "item": "订阅曲线数据点：2019.05 ~15k (suisei_career_timeline.json / fig12 / index.html) 及 2018.11 = 8k",
+      "phase1_claim": "2019-05-19 加入 INNK 时约 15,000（约1万余）；index.html 另标 2018.11 为 8k，且 2021–2025 里程碑点采用未注明来源的估算值",
+      "raw_verification": "独立日文信源查证确证：星街すいせい于 2019 年 1 月仅约 5,000 订阅，直到【2019 年 6 月 5 日】才达成 1 万人订阅——即加入 INNK Music（2019.05.19）17 天之后才破万！故 2019.05 标 15k 严重高估 50%–150%，2018.11 标 8k 更与 2019.01 约 5k 直接矛盾！",
+      "verdict": "证伪推翻 Refuted",
+      "new_grade": "D",
+      "remediation": "立即删除 2019.05=15k 与 2018.11=8k 两项虚构估值；改用可查证的 2019.06.05 (1万) 及官方里程碑（2020.01.31 10万 / 2020.09.27 50万 / 2021.06.26 100万 / 2023.09.27 200万 / 2026.12.24 294万实时元数据）。"
+    },
+    {
+      "id": "F-02",
+      "item": "核心订阅里程碑与 2026.12.24 实时频道数据",
+      "phase1_claim": "2020.01.31 10万 / 2020.09.27 50万 / 2021.06.26 100万 / 2023.09.27 200万 / 2026.12 约293–294万",
+      "raw_verification": "独立多源（Wikipedia JP、PANORA、KAI-YOU、SeesaaWiki）及一手 youtube_official_meta.json 实时抓取证实：2026-12-24 订阅精确为 2,940,000，MV 播放 3,004,696，点赞 84,467；四大里程碑日期均吻合。",
+      "verdict": "维持成立 Upheld",
+      "new_grade": "S",
+      "remediation": "维持成立，并在 Phase II 统一升级为 youtube_official_meta.json 精确数值。"
+    },
+    {
+      "id": "F-03",
+      "item": "全部核心生涯日期与商业榜单数据",
+      "phase1_claim": "声带结节官宣2022.09.15/休止09.16/复归11.04；武道馆2025.02.01；Studio STELLAR 2026.03.22；ぱじゃまぱーてぃー 2026.07.08/13；Echoes+WME 2026.11.12；《だって僕は》2026.12.09；TFT #734 12.11 / #736 12.23；Oricon数字#2(~3,677 DL)/CD#10(~12,174枚, 12/21付 12/07–13)/Billboard Hot 100 #51",
+      "raw_verification": "经 Real Sound、ITmedia、KAI-YOU、COVER 官宣、PR TIMES、THE FIRST TIMES、ORICON NEWS、Billboard JAPAN 全部独立复核 100% 属实（另补充核得：Oricon 周间合算单曲 #24 / 15,515 PT；Billboard Top Singles Sales #11）。",
+      "verdict": "维持成立 Upheld",
+      "new_grade": "S",
+      "remediation": "维持成立，Phase II 可补充合算单曲 #24 与 Billboard Top Singles Sales #11。"
+    },
+    {
+      "id": "F-04",
+      "item": "萨克斯演奏乐器误植：Tenor Saxophone vs Alto Saxophone",
+      "phase1_claim": "00_MASTER、01、04、05 (甚至在 PR-02 作为“修正项”！) 与 discography_credits.json 均将橋本和也记为 Tenor Saxophone（次中音萨克斯）",
+      "raw_verification": "一手真源 research/phase2/data/youtube_official_meta.json 官方简介明确署名：『Alto Saxophone：Kazuya Hashimoto』（中音萨克斯）！Phase I 同行评审 PR-02 反而将次级误植固化为“权威口径”。",
+      "verdict": "证伪推翻 Refuted",
+      "new_grade": "D",
+      "remediation": "全库全报告立即将 Tenor Saxophone / 次中音萨克斯 彻底订正为 Alto Saxophone / 中音萨克斯。"
+    },
+    {
+      "id": "F-05",
+      "item": "误删第二位小号手 Rintaro Saito 及“10人实录乐队”人数错误",
+      "phase1_claim": "04 报告 Tier 3 与 discography_credits.json 以 Apple Music 摘录未见为由剔除第二位铜管手（次级误作“斎藤葵”），并全库宣称“10人实录管弦乐队”",
+      "raw_verification": "youtube_official_meta.json 官方简介明确列出两位小号手：『Trumpet：Tatsuhiko Yoshizawa』与『Trumpet：Rintaro Saito』！实录乐手共计 11 人（TAKU INOUE 吉他/贝斯、永山ひろなお 钢琴、BOBO 鼓、多久潤一朗 长笛、佐藤帆乃佳 小提琴、三品芽生 中提琴、渡邉雅弦 大提琴、吉澤達彦 小号、Rintaro Saito 小号、高井天音 长号、橋本和也 中音萨克斯）；且官方 YT 仅写 Flute（未列 Piccolo）。",
+      "verdict": "证伪推翻 Refuted",
+      "new_grade": "D",
+      "remediation": "立即恢复第二位小号手 Rintaro Saito，将“10人实录乐队”订正为“11人实录乐队（9名特邀乐手 + TAKU INOUE + 永山ひろなお）”，并补录 Executive Producer: Hoshimachi Suisei、Aobadai studio 录音师团队（Minori Ishikawa / Momone Watanabe）及 7 位 NERD 制作团队名单与官方 Piapro 伴奏免费授权链接。"
+    }
+  ],
+  "pillar_3_acoustics_sync_symbolism": [
+    {
+      "id": "A-01",
+      "item": "204.9s C5 强混 H2 超出 H1 +16.04 dB 归因为“教科书级声道共振峰调谐”",
+      "phase1_claim": "高潮 204.9s C5 强混二次谐波 H2(1,047 Hz) 高出 H1 +16.04 dB，直接证明教科书级声道共振峰调谐（Formant Tuning）与高声门闭合商",
+      "raw_verification": "数值在 204.9s 处可复现（Mid +15.96 dB，CenterMask +16.45 dB），但独立频谱拆解揭露三大致命局限：① 严重中置乐器/和声串扰——204.9s 处中置声道 A♭4 (417.2 Hz) 达 51.94 dB（S-M = -18.84 dB），比星街基频 H1(43.08 dB) 还高 +8.86 dB！且 A♭5/A♭6 同样强居中置，证明全编制管弦/铜管/长笛/和声叠轨与主唱严重共占 1,047 Hz (C6) 频点；② 缺乏纯干声分轨，无法剔除混音 EQ（1–3 kHz 临场增益、500 Hz 以下切低）、-4.4 LUFS 多段压限与双轨叠唱贡献；③ 单点樱桃采摘与算法崩坏——在同一 2.7s 长音内，Mid H2-H1 从 205.2s 的 +16.90 dB 暴跌至 206.4s 的 +4.41 dB，而 Phase I 的 sqrt(max(M²-1.5S²,0)) 在 206.4s 因 S-M=-1.03 dB 触发零值钳位畸变至 +227.51 dB！",
+      "verdict": "降级限缩 Downgraded",
+      "new_grade": "C",
+      "remediation": "严禁将混音立体声中测得的 +16.04 dB 直接等同于纯生理共振峰调谐；降级为“混音中心声道表观谐波能量比（受声道共振峰、混音 EQ、双轨和声及中置管弦共同影响）”，并报告整个 204.4–207.1s 区间波动范围（+4.4 至 +16.9 dB）。"
+    },
+    {
+      "id": "A-02",
+      "item": "音域最低点 162.8s Ochabi 触及 G3 (196.0 Hz)",
+      "phase1_claim": "01_musicology_acoustics.md §1.1 声称星街最低触点为 G3（如 58.75s「もう少しで夜」与 162.8s 弱奏副歌），并称经微距精听核验",
+      "raw_verification": "窄带谐波谱分析与直接切片精听（clip_161_165_ochabi.wav）100% 证伪：162.85–163.00s（「ないまぜの感情が」）处星街实际演唱 G4 (393 Hz，H1=46 dB / H2=55 dB / H3=40 dB)，比 G3 (196.5 Hz, 31 dB) 高出 15–24 dB，根本不接近 G3！系 Phase I pYIN 未检出的经典八度下跳错误。",
+      "verdict": "证伪推翻 Refuted",
+      "new_grade": "D",
+      "remediation": "立即删除 162.8s G3 这一错误例证。"
+    },
+    {
+      "id": "A-03",
+      "item": "音域 G3–F5（22半音）较《Stellar Stellar》G♯3–E5 两端拓宽1半音“实证 2022 声带手术后发声重建与音域拓展”",
+      "phase1_claim": "有效音域 G3–F5 较 2021《Stellar Stellar》(G♯3–E5) 低高各拓宽 1 半音，印证 2022 声带手术休养后音域拓展与成熟",
+      "raw_verification": "① 58.75–58.90s G3 经 25ms 音高追踪与直接精听（clip_55_60_G3.wav）确有人声下探，但仅持续约 150 ms（系 A♭3 音节「る」内的短暂经过装饰下滑，同时暴露出 lyrics_aligned.json L08 将结束时间误标为 58.6s 的 0.9s 偏差）；② 135.70–136.15s F5 经精听（clip_133_137_F5.wav）确为真实人声瞬时高混/头声峰值（约 0.4s，位于 P16 结束后 0.7–1.1s 的抽象星轨镜头 #51 上）；③ 致命逻辑谬误：独立核查星街 2022 手术前的旧作音域，《comet》(2018)、《天球》(2019)、《GHOST》(2021) 早已低至 F♯3（比 G3 还低 1 半音！），《NEXT COLOR PLANET》(2020) 假声早已远超 F5！单曲音域取决于作曲家旋律与调性（E大调 vs A♭大调），绝非歌手生理极限拓展证明。",
+      "verdict": "证伪推翻 Refuted (因果归因) / 降级限缩 Downgraded (有效音域边界)",
+      "new_grade": "D (手术拓展因果) / B (单曲旋律音域)",
+      "remediation": "推翻“两端各拓宽1半音实证手术后音域扩张”的因果谬误，仅可审慎表述为“本作旋律跨度 G3(150ms瞬时经过音)–F5(0.4s高混极值)，显示其术后保持了完整机能与动态控制力”；同步修正 L08 时间戳（56.3–59.5s）。"
+    },
+    {
+      "id": "A-04",
+      "item": "1–2 帧系统性“导演级视觉抢拍（12.5:1, p=1.0×10⁻⁵）”补偿心理声学潜伏期",
+      "phase1_claim": "叙事切点抢拍窗 [-83.3, 0) ms 占 49.0%(25/51) vs 滞后窗 3.9%(2/51)（12.5:1, p=1.0e-5）；即使扣除 AAC 预热不确定带（仅扣 ~23ms）仍证实约 1 帧心理声学视觉抢拍补偿",
+      "raw_verification": "【本轮最重磅方法论证伪！】容器取证显示 elst media_time=0、initial_padding=0、Lavf60.16.100 混流，YouTube itag 140 AAC-LC 未裁切编码预热延迟可达 2,048–2,112 样点（46.44–47.89 ms = 1.11–1.15 视频帧！）。在 Phase I 原始数据上重跑完整敏感性检验：一旦补偿标准 2,112 样点（47.89 ms）AAC 预热延迟，① 12.5:1 (p=5.65e-6) 抢拍不对称彻底崩塌为 1.21:1（17 vs 14, 二项检验 p=0.720，完全不显著！2,048 样点为 1.38:1, p=0.473）；② 邻近拍中位偏移由 -43.9 ms 骤缩至 -11.3 ms（仅 0.27 帧！全70切点 Wilcoxon p=0.081 不显著）；③ 叙事切点零滞后 ±1 帧命中率翻倍（23.5% → 51.0%），全 70 切点对 801 强瞬态的循环置换检验由不显著（p=0.066–0.084）跃升为高度显著（Z=-2.25, p=0.0070）！④ 原始波形起振直测三大宏观切点（Shot #03 -60ms / #58 -45ms / #70 -50ms）扣除 47.89ms 后分别为 -12.1ms / +2.9ms / -2.1ms，恰好是零帧同步！在无未压缩母带音频/ProRes参照前，将编码器未补偿预热延迟宣称为“导演心理声学 1 帧抢拍”属严重混淆偏误。",
+      "verdict": "证据不足 Insufficient (严重编码延迟混淆，应从确立结论中降级/撤回)",
+      "new_grade": "D (因果定论) / C (待母带验证假说)",
+      "remediation": "立即撤回“证实导演刻意 1–2 帧心理声学视觉抢拍（12.5:1）”及网站直方图定论！如实报告：在 0–47.89 ms AAC-LC 未补偿预热不确定带内，该偏移与“零帧精确对齐 + 2,112 样点 AAC 编码延迟”在统计上不可区分（二项 p=0.720）。"
+    },
+    {
+      "id": "A-05",
+      "item": "片尾 23 帧叠化终点 (233.29s) 与钢琴归零 (233.284s) “仅差 6 毫秒”",
+      "phase1_claim": "00_MASTER、02、03、05、index.html 与 READER_EDITION 反复盛赞 23 帧叠化落点与钢琴归零仅差 6 ms",
+      "raw_verification": "两重虚假精度（Spurious Precision）：① 对 original_24bit.wav 执行淡出门限敏感性测试，钢琴尾音跨过 -40 dBFS 在 231.625s（差 +1667ms）、-50 dBFS 在 232.855s（差 +437ms）、-60 dBFS 在 233.285s（差 +7ms）、-70 dBFS 在 233.305s（差 -13ms），所谓“6ms”完全依赖人为选择的 -60 dBFS 截断阈值；② 叠加 23.22–47.89 ms AAC 预热不确定带与 24fps 单帧量化步长 41.67 ms，宣称 6 ms 跨模态对齐毫无物理意义。",
+      "verdict": "证伪推翻 Refuted",
+      "new_grade": "D",
+      "remediation": "删除所有“仅差 6 毫秒”表述，改为“片尾 23 帧叠化落点（~233.3 s）与独奏钢琴尾音完全淡入静音区在帧级/听感上无缝衔接”。"
+    },
+    {
+      "id": "A-06",
+      "item": "宏观 4/4 小节重拍同步（p=0.0122）与抗自相关 BH-FDR 连续耦合（LUFS↔L*/Sat/Flow/VBR）",
+      "phase1_claim": "10,000 次循环移位置换检验确认宏观 4/4 小节重拍显著对齐（273.5 vs 338.0 ms, p=0.0122），并剔除 12–14 对自相关假阳性后锁定 LUFS↔L*(+0.515)、LUFS↔Sat(-0.479)、LUFS↔Flow(+0.493) 等真耦合",
+      "raw_verification": "复算证实宏观 4/4 小节对齐在 0–47.89ms AAC 预热补偿全范围内保持稳健（47.89ms 处 mean|Δt| 进一步收紧至 269.5ms，±1f 命中率由 7.1% 升至 18.6%）；秒级循环移位+BH-FDR 抗自相关方法论规范严谨。",
+      "verdict": "维持成立 Upheld",
+      "new_grade": "A",
+      "remediation": "维持成立（补充报告 AAC 预热敏感性区间下的稳健性）。"
+    },
+    {
+      "id": "A-07",
+      "item": "过度象征化审查：0 半音零转调、纯黑↔纯白、未解决 IVmaj7、CA<0.22px、卧室≡列车/断轨、非编年史剪辑",
+      "phase1_claim": "Phase I 将上述六项视听/乐理特征高度拔高为星街与主创层层精密编码的“四维同构神级隐喻”与“反套路宣言”",
+      "raw_verification": "物理/文本测量本身成立（终副歌确为 0 半音 r=+0.9620、尾奏确为 D♭maj7、首尾确为黑→白、CA 确 <0.22px），但阐释层面存在明显确认偏误（先射箭再画靶）：① 现代 J-Rock / TAKU INOUE 多数作品本就不在终副歌升半音，零转调并非罕见的哲学抗争；② 黑场淡入+纯白淡出、以 IVmaj7 开放收尾、4K 数字合成克制全局色差均是日本商业动画 MV 常见工业标准语法；③ 银河列车承袭《银河铁道之夜》公共原型，将其与断轨、反编年史剪辑（亦受色彩/动势/压轴武道馆的常规剪辑律驱动）唯一绑定为创作者蓄意编码的“后武道馆哲学宣言”，缺乏监督涌元トモタカ/星街访谈直证。",
+      "verdict": "降级限缩 Downgraded",
+      "new_grade": "A (客观测量值) / B–C (美学诠释，须明示工业常规基线与阐释边界)",
+      "remediation": "严格区隔“客观声画实测”与“批评阐释”；每项隐喻讨论须并列说明其作为 J-Pop / 动画 MV 常见工业手法的基线概率，避免造神式过度修辞。"
+    }
+  ],
+  "pillar_4_website_and_data_defects": [
+    {
+      "id": "W-01",
+      "severity": "P0 Critical",
+      "location": "research/phase1_snapshot/web_site/index.html:1243 & research/web_site/index.html:1243",
+      "issue": "P14 数据对象缺失 year 字段，且误将年份 '2019末–2020' 填入 ts 字段（丢失 MV 时间戳 '02:12.6'），导致页面卡片与灯箱标题直接渲染出字面 'undefined'（'P14（2019末–2020 · undefined）'）！",
+      "verdict": "证伪推翻 Refuted (明确线上 Bug)",
+      "fix": "补回 ts: '02:12.6', year: '2019末–2020'，并在模板渲染增加空值兜底 (p.year ?? '')。"
+    },
+    {
+      "id": "W-02",
+      "severity": "P0 Critical",
+      "location": "research/phase1_snapshot/reports/READER_EDITION_星街彗星だって僕は深度精读.md:4 & research/web_assets/index.html",
+      "issue": "READER_EDITION 引导读者打开 research/web_assets/index.html，但该文件系从 web_site/index.html 逐字节拷贝（diff 完全一致），内部引用 assets/*.jpg，而 research/web_assets/assets/ 目录根本不存在——导致该入口页全部 28/28 张图片 100% 断链 404！",
+      "verdict": "证伪推翻 Refuted (严重部署断链)",
+      "fix": "废弃或删除重复的 research/web_assets/index.html，统一将所有入口链接指向规范目录并做自动化 0-404 校验。"
+    },
+    {
+      "id": "W-03",
+      "severity": "P0 Critical",
+      "location": "research/phase1_snapshot/web_site/index.html:1291",
+      "issue": "initDataViz() 直接调用 await fetch('viz_data.json') 且无 try/catch 与内联回退。按文档说明本地 file:// 直接双击打开时，浏览器 CORS 策略导致整个第 5 节交互色彩条形码、双曲线 SVG、段落跳转栏与剪辑直方图完全空白瘫痪！",
+      "verdict": "证伪推翻 Refuted (本地打开瘫痪)",
+      "fix": "将轻量数据内联为 window.__VIZ_DATA__ 或提供优雅降级 try/catch 提示。"
+    },
+    {
+      "id": "W-04",
+      "severity": "P1 High",
+      "location": "research/phase1_snapshot/web_site/viz_data.json (cut_bins) & index.html:958",
+      "issue": "cut_bins.counts = [3, 5, 14, 11, 1, 1, 5, 9]，总和仅为 49，却宣称 n: 51 且图表标题写“51 处叙事切点”——因 176 BPM 半拍为 ±170.45ms 而 8 柱仅覆盖 ±166.67ms，凭空吞掉了 2 个切点！且该图建立在未扣除 AAC 预热的误导结论之上。",
+      "verdict": "证伪推翻 Refuted (算术错误 + 混淆结论)",
+      "fix": "修复直方图边界覆盖完整半拍 ±170.5ms 使总和严格等于 51，并改为展示 AAC 预热敏感性对照而非单一“12.5:1 抢拍定论”。"
+    },
+    {
+      "id": "W-05",
+      "severity": "P1 High",
+      "location": "research/phase1_snapshot/web_site/index.html:1031-1068",
+      "issue": "生涯曲线硬编码错误估值 2019.38=15k 与 2018.89=8k，且 4 个里程碑圆点(2021.77/2022.71/2024.87/2025.08)的 y 坐标与折线插值脱节达 +35.8k 至 +141.2k，导致圆点明显悬空脱离曲线！",
+      "verdict": "证伪推翻 Refuted (史实与几何双重错误)",
+      "fix": "使用经核验的真实订阅节点（含 2019.06.05 1万），里程碑 y 值严格由曲线函数计算或独立标注不强行贴附伪估值。"
+    },
+    {
+      "id": "W-06",
+      "severity": "P1 High",
+      "location": "research/phase1_snapshot/web_site/index.html (多处文案)",
+      "issue": "网站正文硬编码了多项本次审稿已证伪或降级的旧结论（“10人实录乐队”、“音域两端拓宽1半音”、“PAJAMA PARTY 精准对应2026.07睡衣”、“12.5:1 视觉抢拍”、“仅差6毫秒”）。",
+      "verdict": "降级限缩 Downgraded",
+      "fix": "Phase II 新版网站全面同步修订后的口径与置信度评级徽章。"
+    },
+    {
+      "id": "W-07",
+      "severity": "P2 Medium",
+      "location": "research/phase1_snapshot/web_site/index.html:472, 232, 960, 8-10",
+      "issue": "移动端与离线适配多处漏洞：① .bar-val 固定宽度 92px，导致 '0 次（化为「聞いてよ」）' 与 '1.83 / 百拍 (13次)' 严重换行挤压；② .career-svg min-width:620px 在手机端横向溢出且无滑动提示；③ #cutHistSvg 880px viewBox 在 360px 窄屏缩至 ~4.7px 不可读；④ 强依赖外部 Google Fonts CDN，离线环境字体回退失效。",
+      "verdict": "降级限缩 Downgraded",
+      "fix": "改用自适应 grid 列宽 (minmax(120px, auto))、移动端重排 SVG 布局与纯本地系统字体栈降级。"
+    },
+    {
+      "id": "W-08",
+      "severity": "P2 Medium",
+      "location": "research/phase1_snapshot/web_site/index.html:517 & 1419-1444",
+      "issue": "CSS 注释宣称 'Lightbox with Prev/Next'，但 JS 仅实现单图打开与 ESC 关闭，完全缺失上一张/下一张按钮与左右方向键切换逻辑。",
+      "verdict": "降级限缩 Downgraded",
+      "fix": "补全灯箱组内 Prev/Next 切换与键盘左右键/滑动支持。"
+    },
+    {
+      "id": "W-09",
+      "severity": "P2 Medium",
+      "location": "research/phase1_snapshot/web_site/assets/ & index.html:1190-1260",
+      "issue": "资源冗余与编号断层：① assets/ 中 18/46 个文件（5.10 MB / 7.48 MB = 68.2%，含全部 fig01–fig12.jpg 与 6 张 still_*.jpg）从未被 HTML 引用；② PHOTOS 数组 chronoOrder 缺少编号 7（1–6 后直跳 8–18）。",
+      "verdict": "降级限缩 Downgraded",
+      "fix": "清理未引用死资产或合理集成科研图表抽屉；修复 chronoOrder 连续编号。"
+    },
+    {
+      "id": "W-10",
+      "severity": "P2 Medium",
+      "location": "research/phase1_snapshot/data/lyrics_aligned.json, discography_credits.json, storyboard_log.json",
+      "issue": "底层 JSON 数据缺陷：① lyrics_aligned.json L08 (もう少しで夜) end_s=58.6s 比实际唱完「る」(59.5s) 早截断 0.9s，且自身 vocal_note 写 57.2–61.0s 自相矛盾；② discography_credits.json 含错误萨克斯(Tenor)且遗漏 Rintaro Saito 与官方 YT 制作名单；③ storyboard_log.json 有 9 处 kinetic_lyric_typography.text=null 需显式空值处理。",
+      "verdict": "降级限缩 Downgraded",
+      "fix": "在 Phase II 统一生成洁净、全量校验的新版 JSON 数据集。"
+    }
+  ],
+  "quantitative_verification_tables": {
+    "aac_priming_sensitivity_narrative_n51": [
+      {"priming_samples": 0, "priming_ms": 0.00, "mean_abs_ms": 89.4, "near_mean_ms": -30.5, "near_median_ms": -43.9, "lead_count": 25, "lag_count": 2, "ratio": 12.50, "binom_p": 5.65e-06, "hit_1f_pct": 23.5, "wilcox_p": 0.0155, "circ_perm_p": 0.5649},
+      {"priming_samples": 1024, "priming_ms": 23.22, "mean_abs_ms": 79.5, "near_mean_ms": -29.6, "near_median_ms": -30.2, "lead_count": 27, "lag_count": 1, "ratio": 27.00, "binom_p": 2.16e-07, "hit_1f_pct": 41.2, "wilcox_p": 0.0001, "circ_perm_p": 0.4245},
+      {"priming_samples": 1600, "priming_ms": 36.28, "mean_abs_ms": 72.6, "near_mean_ms": -25.1, "near_median_ms": -22.9, "lead_count": 25, "lag_count": 4, "ratio": 6.25, "binom_p": 1.04e-04, "hit_1f_pct": 47.1, "wilcox_p": 0.0002, "circ_perm_p": null},
+      {"priming_samples": 2048, "priming_ms": 46.44, "mean_abs_ms": 69.0, "near_mean_ms": -17.9, "near_median_ms": -12.7, "lead_count": 18, "lag_count": 13, "ratio": 1.38, "binom_p": 0.473, "hit_1f_pct": 49.0, "wilcox_p": 0.0237, "circ_perm_p": 0.2086},
+      {"priming_samples": 2112, "priming_ms": 47.89, "mean_abs_ms": 68.7, "near_mean_ms": -19.4, "near_median_ms": -11.3, "lead_count": 17, "lag_count": 14, "ratio": 1.21, "binom_p": 0.720, "hit_1f_pct": 51.0, "wilcox_p": 0.0340, "circ_perm_p": 0.2070},
+      {"priming_samples": 2624, "priming_ms": 59.50, "mean_abs_ms": 65.9, "near_mean_ms": -17.3, "near_median_ms": -1.5, "lead_count": 12, "lag_count": 18, "ratio": 0.67, "binom_p": 0.362, "hit_1f_pct": 52.9, "wilcox_p": 0.2799, "circ_perm_p": null}
+    ],
+    "all_70_cuts_vs_801_onsets_priming_sweep": [
+      {"priming_samples": 0, "priming_ms": 0.00, "obs_ms": 77.5, "null_ms": 95.8, "z": -1.39, "perm_p": 0.0658},
+      {"priming_samples": 1024, "priming_ms": 23.22, "obs_ms": 72.4, "null_ms": 96.1, "z": -1.79, "perm_p": 0.0232},
+      {"priming_samples": 2048, "priming_ms": 46.44, "obs_ms": 66.5, "null_ms": 95.7, "z": -2.27, "perm_p": 0.0064},
+      {"priming_samples": 2112, "priming_ms": 47.89, "obs_ms": 66.4, "null_ms": 95.8, "z": -2.25, "perm_p": 0.0070}
+    ],
+    "p16_corkboard_occlusion_and_masked_correlation": {
+      "outer_frame_occluded_pct": 83.7,
+      "inner_image_occluded_pct": 90.1,
+      "inner_image_visible_pixels": 80601,
+      "p16_masked_pearson_r": 0.4559,
+      "rank_among_16_photos": 1,
+      "runner_up_photo": "P08",
+      "runner_up_r": 0.3473
+    },
+    "c5_belt_204p9s_mix_bleed": {
+      "h1_524p9hz_mid_db": 43.08,
+      "h2_1049p7hz_mid_db": 59.04,
+      "mid_h2_minus_h1_at_204p9s_db": 15.96,
+      "center_mask_h2_minus_h1_at_204p9s_db": 16.45,
+      "ab4_417p2hz_center_bleed_mid_db": 51.94,
+      "ab4_side_minus_mid_db": -18.84,
+      "sweep_204p2_to_207p2_mid_h2_minus_h1_min_db": 4.41,
+      "sweep_204p2_to_207p2_mid_h2_minus_h1_max_db": 16.90,
+      "center_mask_blowup_at_206p4s_db": 227.51
+    },
+    "piano_fadeout_threshold_sensitivity": [
+      {"threshold_dbfs": -40, "crossing_s": 231.625, "diff_vs_dissolve_233p292_ms": 1667.0},
+      {"threshold_dbfs": -50, "crossing_s": 232.855, "diff_vs_dissolve_233p292_ms": 437.0},
+      {"threshold_dbfs": -60, "crossing_s": 233.285, "diff_vs_dissolve_233p292_ms": 7.0},
+      {"threshold_dbfs": -70, "crossing_s": 233.305, "diff_vs_dissolve_233p292_ms": -13.0}
+    ]
+  }
+}

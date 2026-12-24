@@ -1,0 +1,582 @@
+{
+  "metadata": {
+    "research_group": "Group K (官方副音声 / オーディオコメンタリー S 级一手史料破译组)",
+    "source_video_id": "vPuFd6XJcM4",
+    "source_title": "だって僕は / 星街すいせい(official)",
+    "audio_track_label": "日本語(解説)",
+    "youtube_format_id": "251-0",
+    "youtube_lang_code": "ja-desc",
+    "source_files": {
+      "original_opus_webm": "audio_commentary/suisei_commentary.webm",
+      "wav_16khz_mono": "audio_commentary/suisei_commentary_16bit.wav"
+    },
+    "duration_s": 239.3,
+    "transcription_methodology": "Two-pass full-coverage independent auditory verification: Pass 1 on 48kHz stereo WAV decoded directly from source Opus in 35s overlapping windows (1 clip/turn); Pass 2 full-span verification on vocal-boosted EQ WAV (highpass 180Hz, lowpass 7500Hz, +4dB @ 2800Hz, dynaudnorm) in 20-35s surgical windows. Zero cross-reading of Groups A-J reports to eliminate confirmation bias.",
+    "mv_upload_date": "2026-12-09",
+    "recording_timing_evidence": "Recorded AFTER MV premiere and after view count surpassed multiple millions (03:40-03:46: 'もう早くもですね、もう何百万回再生といっておりますけれども'); youtube_official_meta.json records 3,004,696 views.",
+    "series_context": "Official 2nd song-MV audio commentary by Hoshimachi Suisei, following 'Stellar Stellar' (00:07-00:11)."
+  },
+  "speakers": [
+    {
+      "id": "suisei",
+      "name_ja": "星街すいせい",
+      "name_en": "Hoshimachi Suisei",
+      "role": "Solo commentator / Artist / Executive Producer / Co-lyricist / Partial storyboard & 16-photo rough draft creator",
+      "is_solo": true,
+      "notes": "Entire 239.3s track is solo commentary by Hoshimachi Suisei overlaid onto a ducked full mix of 'だって僕は'. No guest speakers, director, or TAKU INOUE appear on the track."
+    }
+  ],
+  "non_speech_intervals": [
+    {
+      "start_s": 0.0,
+      "end_s": 2.5,
+      "description": "Opening guitar intro; no commentary speech."
+    },
+    {
+      "start_s": 149.5,
+      "end_s": 152.0,
+      "description": "Dramatic silence/pause as the track transitions from the pre-bridge climax into the quiet piano/strings C-melody ('何度と光っていたって')."
+    },
+    {
+      "start_s": 234.0,
+      "end_s": 239.3,
+      "description": "Post-sign-off silence; only MV ending reverb and closing bell chime remain. No spoken commentary over the final 03:55-03:59 frames."
+    }
+  ],
+  "segments": [
+    {
+      "id": "S01",
+      "start_s": 2.5,
+      "end_s": 7.3,
+      "timestamp_label": "00:02-00:07",
+      "speaker": "星街すいせい",
+      "ja_verbatim": "始まりました！『だって僕は』副音声ターイムー！",
+      "zh_translation": "开始了！《だって僕は》副音声时间——！",
+      "delivery_notes": "明亮活泼的主持人式开场腔，尾音「ターイムー」愉悦拖长",
+      "mv_sync_target": "00:00-00:07 片头吉他前奏与开场画面",
+      "confidence": "high"
+    },
+    {
+      "id": "S02",
+      "start_s": 7.5,
+      "end_s": 11.6,
+      "timestamp_label": "00:07-00:11",
+      "speaker": "星街すいせい",
+      "ja_verbatim": "はい、『Stellar Stellar』に続きまして第2回目ということなんですけれども、",
+      "zh_translation": "是的，继《Stellar Stellar》之后，这是第 2 次（歌曲 MV 副音声）呢，",
+      "delivery_notes": "自然流畅，轻松叙述",
+      "mv_sync_target": "00:07-00:11 前奏推进",
+      "confidence": "high"
+    },
+    {
+      "id": "S03",
+      "start_s": 11.6,
+      "end_s": 17.2,
+      "timestamp_label": "00:11-00:17",
+      "speaker": "星街すいせい",
+      "ja_verbatim": "未だに、この楽曲に副音声を付けるというね、このやり方がよく分かっておりません。",
+      "zh_translation": "直到现在，给歌曲配上副音声这件事呢，我还是不太明白该怎么弄。",
+      "delivery_notes": "自嘲式幽默口吻，声音带笑意",
+      "mv_sync_target": "00:11-00:17 前奏尾声切入 A 段",
+      "confidence": "high"
+    },
+    {
+      "id": "S04",
+      "start_s": 17.2,
+      "end_s": 22.2,
+      "timestamp_label": "00:17-00:22",
+      "speaker": "星街すいせい",
+      "ja_verbatim": "どのように喋ったらいいのか……えー、ただ実況になってしまうのではないか、そういう感じがありますけれども。",
+      "zh_translation": "该怎么说才好呢……呃，总觉得会不会变成单纯的实况解说啊，有这种感觉呢。",
+      "delivery_notes": "句中自然停顿并带「えー」思考词",
+      "mv_sync_target": "00:17-00:22 A 段开始，卧室人物场景",
+      "confidence": "high"
+    },
+    {
+      "id": "S05",
+      "start_s": 22.2,
+      "end_s": 26.4,
+      "timestamp_label": "00:22-00:26",
+      "speaker": "星街すいせい",
+      "ja_verbatim": "はい、こちらのすいちゃんはですね、『だって僕は』を聴いているというすいちゃんでございます。",
+      "zh_translation": "好，这里的すいちゃん呢，设定上是正在听《だって僕は》这首歌的すいちゃん。",
+      "delivery_notes": "切换至实时画面解说，带俏皮郑重语尾「でございます」",
+      "mv_sync_target": "00:22-00:26 房间内听歌的星街镜头",
+      "confidence": "high"
+    },
+    {
+      "id": "S06",
+      "start_s": 26.4,
+      "end_s": 30.6,
+      "timestamp_label": "00:26-00:30",
+      "speaker": "星街すいせい",
+      "ja_verbatim": "ここら辺の絵コンテもですね、私が、えー、ちょこっとだけ描かせていただきましたね。",
+      "zh_translation": "这一带的分镜（絵コンテ）呢，也是由我、呃，稍微画了一点点哦。",
+      "delivery_notes": "略带谦逊回忆口吻",
+      "mv_sync_target": "00:26-00:30 卧室开头分镜段落",
+      "confidence": "high"
+    },
+    {
+      "id": "S07",
+      "start_s": 30.8,
+      "end_s": 37.2,
+      "timestamp_label": "00:30-00:37",
+      "speaker": "星街すいせい",
+      "ja_verbatim": "はい、ここら辺のお部屋でいろんなすいちゃんがいろんなことをしているっていうね、ここら辺も絵コンテ私が描かせていただきましたね、そんな記憶がございます。",
+      "zh_translation": "是的，像这一带在房间里各种各样的すいちゃん在做各种事情的画面呢，这一带的分镜也是我画的呢，我记得是这样。",
+      "delivery_notes": "边看画面边确认回忆的平稳语气",
+      "mv_sync_target": "00:31-00:37 房间内多个星街进行不同日常活动的镜头",
+      "confidence": "high"
+    },
+    {
+      "id": "S08",
+      "start_s": 37.5,
+      "end_s": 39.5,
+      "timestamp_label": "00:37-00:39",
+      "speaker": "星街すいせい",
+      "ja_verbatim": "はい、綺麗な雲がありまして、はい。",
+      "zh_translation": "好，这里有很漂亮的云彩呢，是的。",
+      "delivery_notes": "简短实况描述",
+      "mv_sync_target": "00:37-00:39 云层空镜过渡",
+      "confidence": "high"
+    },
+    {
+      "id": "S09",
+      "start_s": 39.5,
+      "end_s": 43.2,
+      "timestamp_label": "00:39-00:43",
+      "speaker": "星街すいせい",
+      "ja_verbatim": "あ、ここら辺の歌詞とかはですね、はい、イノタクさんが書いてくださいましたね。",
+      "zh_translation": "啊，这一带的歌词之类的呢，是的，是 INOTAKU 桑（TAKU INOUE）帮我写的呢。",
+      "delivery_notes": "忽然想起作词分工的切入语气（「あ、」）",
+      "mv_sync_target": "00:39-00:43 1 番 A/B 段歌词部分",
+      "confidence": "high"
+    },
+    {
+      "id": "S10",
+      "start_s": 43.2,
+      "end_s": 51.6,
+      "timestamp_label": "00:43-00:51",
+      "speaker": "星街すいせい",
+      "ja_verbatim": "で、ちょっとだけいじったりもしたんですけれども、でも3分の1かな？言うて私が歌詞を書いたのは3分の1くらいかなと思っ、思うんですけれども、",
+      "zh_translation": "然后我也有稍微修改润色了一点，不过大概三分之一吧？说起来我写的歌词大概占三分之一左右吧，我是这么觉得的，",
+      "delivery_notes": "坦诚估算作词占比，尾句「と思っ、思うんですけれども」有轻微口语自纠",
+      "mv_sync_target": "00:43-00:51 1 番 B 段推进",
+      "confidence": "high"
+    },
+    {
+      "id": "S11",
+      "start_s": 51.6,
+      "end_s": 57.4,
+      "timestamp_label": "00:51-00:57",
+      "speaker": "星街すいせい",
+      "ja_verbatim": "あ、綺麗なお目々が、綺麗なお目々が、はい、映りまして、綺麗な星空が映りまして、",
+      "zh_translation": "啊，漂亮的眼睛、漂亮的眼睛，是的，映出来了，漂亮的星空也映出来了，",
+      "delivery_notes": "由衷赞叹作画，连说两遍「綺麗なお目々が」",
+      "mv_sync_target": "00:51-00:57 眼眸特写与星空映照（1 番副歌前蓄力）",
+      "confidence": "high"
+    },
+    {
+      "id": "S12",
+      "start_s": 57.5,
+      "end_s": 65.0,
+      "timestamp_label": "00:57-01:05",
+      "speaker": "星街すいせい",
+      "ja_verbatim": "で、サビのこの疾走感をどうやってこのMVで表すのかと言いますと、この電車が発車するんですね！電車が発車する。",
+      "zh_translation": "然后呢，要说这部 MV 是怎么表现副歌这种疾走感的——就是这辆电车发车了！电车发车了。",
+      "delivery_notes": "随副歌切入语调明显拔高，充满推进感",
+      "mv_sync_target": "00:57-01:05 1 番副歌切入与列车发车镜头",
+      "confidence": "high"
+    },
+    {
+      "id": "S13",
+      "start_s": 65.0,
+      "end_s": 70.2,
+      "timestamp_label": "01:05-01:10",
+      "speaker": "星街すいせい",
+      "ja_verbatim": "で、この電車の中にこのお部屋があったということでございます。はい。",
+      "zh_translation": "原来这个房间就在这辆电车里面，是这样的设定。是的。",
+      "delivery_notes": "揭晓空间设定的笃定语气",
+      "mv_sync_target": "01:05-01:10 镜头拉远展现房间位于列车车厢内",
+      "confidence": "high"
+    },
+    {
+      "id": "S14",
+      "start_s": 70.2,
+      "end_s": 84.5,
+      "timestamp_label": "01:10-01:24",
+      "speaker": "星街すいせい",
+      "ja_verbatim": "いいですね。あのー、電車から降りるんですけれども、この『電車から降りる』っていうフェーズを、そう、電車に乗るというフェーズが必要ですから、どうしようとなった結果、監督さんと話し合って『電車の中にお部屋があるのはいいんじゃないか』ということになりました。はい。",
+      "zh_translation": "真不错呢。那个——之后会有从电车上下车的桥段，为了这个‘下电车’的阶段，没错，就必须先有‘乘电车’的阶段嘛。结果琢磨着‘怎么办呢’，和监督（涌元トモタカ）商量之后，就定成了‘房间就在电车里面不是挺好的吗’这样。是的。",
+      "delivery_notes": "语速轻快流畅，清晰讲述与导演的企划推演逻辑",
+      "mv_sync_target": "01:10-01:24 1 番副歌中列车载房疾驰",
+      "confidence": "high"
+    },
+    {
+      "id": "S15",
+      "start_s": 84.8,
+      "end_s": 92.2,
+      "timestamp_label": "01:24-01:32",
+      "speaker": "星街すいせい",
+      "ja_verbatim": "はい、綺麗な宇宙……え、これ宇宙なんでしょうか？うん。空に、空に飛んでおりますね、綺麗な星が、うん。ビュビュビュビュビューンですね。",
+      "zh_translation": "好，漂亮的宇宙……咦，这是宇宙吗？嗯。正飞向天空、飞向天空呢，漂亮的星星，嗯。咻咻咻咻咻——这样呢。",
+      "delivery_notes": "轻松随性的吐槽与俏皮拟声词「ビュビュビュビュビューン」",
+      "mv_sync_target": "01:24-01:32 列车跃入星空、群星高速掠过",
+      "confidence": "high"
+    },
+    {
+      "id": "S16",
+      "start_s": 92.5,
+      "end_s": 96.2,
+      "timestamp_label": "01:32-01:36",
+      "speaker": "星街すいせい",
+      "ja_verbatim": "あ、ここら辺はなんか概念、概念系・抽象すいちゃん。",
+      "zh_translation": "啊，这一带有点像是概念、概念系·抽象すいちゃん。",
+      "delivery_notes": "略带幽默感的即兴贴标签式命名",
+      "mv_sync_target": "01:32-01:36 2 番 A 段抽象/概念视觉段落",
+      "confidence": "high"
+    },
+    {
+      "id": "S17",
+      "start_s": 96.5,
+      "end_s": 102.5,
+      "timestamp_label": "01:36-01:42",
+      "speaker": "星街すいせい",
+      "ja_verbatim": "どこにいるんだろうか。どこの空間にいるんだろうか。そこら辺はあまり考えずにね、見ていただければと思うんですけれども。",
+      "zh_translation": "到底在哪里呢？究竟处在怎样的空间里呢？这一块大家不用想太多，直接欣赏就好呢。",
+      "delivery_notes": "温和洒脱的观影指引",
+      "mv_sync_target": "01:36-01:42 抽象空间延续镜头",
+      "confidence": "high"
+    },
+    {
+      "id": "S18",
+      "start_s": 102.8,
+      "end_s": 117.2,
+      "timestamp_label": "01:42-01:57",
+      "speaker": "星街すいせい",
+      "ja_verbatim": "はい、ここら辺ね、あ、歌詞に悩んでいるというフェーズじゃないでしょうか。たぶん。歌詞、な、何、どの言葉がいいんだろうかっていうのが、あ、このいろんな紙にバツとか書いてあると思うんですけれども、そこら辺でこう表現されているんじゃないか。",
+      "zh_translation": "好，这一带呢，啊，大概就是‘为歌词而苦恼’的阶段吧。歌词——什、什么、到底用哪个词才好呢，这一点呢，画面里各种纸上应该画着叉号之类的吧，大概就是通过那些来表现的吧。",
+      "delivery_notes": "边看画面边确认表达意图的思索口吻",
+      "mv_sync_target": "01:43-01:57 2 番 B 段画满叉号（×）的纸页与思索镜头",
+      "confidence": "high"
+    },
+    {
+      "id": "S19",
+      "start_s": 117.5,
+      "end_s": 120.6,
+      "timestamp_label": "01:57-02:00",
+      "speaker": "星街すいせい",
+      "ja_verbatim": "あ、そしてここで思い出ボムです！思い出ボムが来ました！[拍手×2]",
+      "zh_translation": "啊，然后这里就是回忆炸弹（思い出ボム）了！回忆炸弹来了！[拍手×2]",
+      "delivery_notes": "音调骤升、极度兴奋，话音刚落清晰鼓掌两下",
+      "mv_sync_target": "01:57-02:00 第 1 波 16 张记忆照片高速闪回开始",
+      "confidence": "high"
+    },
+    {
+      "id": "S20",
+      "start_s": 120.8,
+      "end_s": 126.2,
+      "timestamp_label": "02:00-02:06",
+      "speaker": "星街すいせい",
+      "ja_verbatim": "はい、ここの思い出ボム、数えました？16枚ですね。16枚、私がね、全てラフを描かせていただいたんです！",
+      "zh_translation": "来，这里的回忆炸弹，大家数了吗？是 16 张哦！全部 16 张，都是由我亲手画的草稿（ラフ）哦！",
+      "delivery_notes": "语速飞快、自豪而热烈，重音落在「16枚」与「全てラフを描かせていただいたんです！」",
+      "mv_sync_target": "02:00-02:06 第 1 波 16 张记忆照片高速连闪",
+      "confidence": "high"
+    },
+    {
+      "id": "S21",
+      "start_s": 126.4,
+      "end_s": 130.6,
+      "timestamp_label": "02:06-02:10",
+      "speaker": "星街すいせい",
+      "ja_verbatim": "はい、こちらすいちゃん掲げたのはアストロラーベです！アストロラーベを掲げて！",
+      "zh_translation": "好，这里すいちゃん高举的是星盘（Astrolabe）！高举起星盘！",
+      "delivery_notes": "高能播报感，连续两次清晰读出「アストロラーベ」",
+      "mv_sync_target": "02:06-02:10 星街高举发光星盘（Astrolabe）镜头",
+      "confidence": "high"
+    },
+    {
+      "id": "S22",
+      "start_s": 130.6,
+      "end_s": 137.3,
+      "timestamp_label": "02:10-02:17",
+      "speaker": "星街すいせい",
+      "ja_verbatim": "はい、そしてまた思い出ボムタイム！思い出ボムタイム！今までのすいちゃんのいろんな思い出がここに詰まっています！これを見たことで皆さんはですね、すごい感動することでしょう！",
+      "zh_translation": "好，然后又是回忆炸弹时间！回忆炸弹时间！至今为止すいちゃん的各种回忆都浓缩在这里面！大家看到这个之后呢，一定会非常感动吧！",
+      "delivery_notes": "全轨语速最快的高能冲刺段，充满欢欣与自信",
+      "mv_sync_target": "02:10-02:17 第 2 波记忆照片闪回段落",
+      "confidence": "high"
+    },
+    {
+      "id": "S23",
+      "start_s": 137.5,
+      "end_s": 141.8,
+      "timestamp_label": "02:17-02:21",
+      "speaker": "星街すいせい",
+      "ja_verbatim": "はい、ここでね、美しい星がこうやって舞っていって、勢いよく舞っていって、",
+      "zh_translation": "是的，在这里呢，美丽的星光就这样飞舞着、气势十足地飞舞出去，",
+      "delivery_notes": "随间奏张力向上推进",
+      "mv_sync_target": "02:17-02:21 2 番副歌后星光奔涌飞舞画面",
+      "confidence": "high"
+    },
+    {
+      "id": "S24",
+      "start_s": 142.0,
+      "end_s": 149.5,
+      "timestamp_label": "02:22-02:29",
+      "speaker": "星街すいせい",
+      "ja_verbatim": "一体どこに到達するのか！どこに到達するのか！……この電車はどこに到達するのか！",
+      "zh_translation": "究竟会抵达何方！会抵达何方！……这辆电车究竟会抵达何方！",
+      "delivery_notes": "戏剧化播音员式三连追问，第二句后停顿换气约 1.5 秒再呼喊第三句",
+      "mv_sync_target": "02:22-02:29 桥段前列车全力疾驰冲刺",
+      "confidence": "high"
+    },
+    {
+      "id": "S25",
+      "start_s": 152.0,
+      "end_s": 160.5,
+      "timestamp_label": "02:32-02:40",
+      "speaker": "星街すいせい",
+      "ja_verbatim": "そう思っていたら……この線路はですね……もう……壊れているんですね。はい。",
+      "zh_translation": "正这么想着的时候……这条铁轨呢……已经……坏掉了呢。是的。",
+      "delivery_notes": "配合 C 段骤降的静谧钢琴弦乐，声音突转为平静、沉稳而略带惆怅的慢速旁白，句中多处留白",
+      "mv_sync_target": "02:32-02:40 C 段静谧过渡与 02:39 铁轨断裂画面",
+      "confidence": "high"
+    },
+    {
+      "id": "S26",
+      "start_s": 160.5,
+      "end_s": 165.5,
+      "timestamp_label": "02:40-02:45",
+      "speaker": "星街すいせい",
+      "ja_verbatim": "限界というわけではないんでしょう。限界というわけではないんだけど、壊れてしまって。",
+      "zh_translation": "大概并不是所谓的极限吧。虽然并不是到了极限，但它还是坏掉了。",
+      "delivery_notes": "冷静内省的哲思口吻，反复强调「限界というわけではない」",
+      "mv_sync_target": "02:40-02:45 面对断裂铁轨的停顿与凝望",
+      "confidence": "high"
+    },
+    {
+      "id": "S27",
+      "start_s": 165.5,
+      "end_s": 169.5,
+      "timestamp_label": "02:45-02:49",
+      "speaker": "星街すいせい",
+      "ja_verbatim": "えー、この先に進むには、じゃあどうするべきなのか。",
+      "zh_translation": "呃，那么要继续往前走的话，该怎么做才好呢？",
+      "delivery_notes": "伴随编曲渐强，转为设问与蓄势语气",
+      "mv_sync_target": "02:45-02:49 准备下车/迈步前的蓄势",
+      "confidence": "high"
+    },
+    {
+      "id": "S28",
+      "start_s": 169.5,
+      "end_s": 173.5,
+      "timestamp_label": "02:49-02:53",
+      "speaker": "星街すいせい",
+      "ja_verbatim": "己の星の光を信じ、さあ、一歩を踏み出してみよう。",
+      "zh_translation": "相信自己那颗星的光芒，来吧，试着迈出一步吧。",
+      "delivery_notes": "富有诗意与英雄气概的朗诵式口吻",
+      "mv_sync_target": "02:49-02:53 跃出列车、跨出关键一步",
+      "confidence": "high"
+    },
+    {
+      "id": "S29",
+      "start_s": 173.5,
+      "end_s": 181.2,
+      "timestamp_label": "02:53-03:01",
+      "speaker": "星街すいせい",
+      "ja_verbatim": "そうなった時に、そう、こうやって、己の、えー、赴くままに進んだ時に道が出来上がるという、そういうことですよね。うん。",
+      "zh_translation": "在那一刻，没错，就像这样，当你顺随自己的心之所向不断前进时，道路自然就会在脚下生成——就是这么一回事呢。嗯。",
+      "delivery_notes": "坚定笃定、句末带轻声肯定的「うん」",
+      "mv_sync_target": "02:53-03:01 脚下延展出新路并奔入最后副歌",
+      "confidence": "high"
+    },
+    {
+      "id": "S30",
+      "start_s": 181.5,
+      "end_s": 185.0,
+      "timestamp_label": "03:01-03:05",
+      "speaker": "星街すいせい",
+      "ja_verbatim": "大事です！やっぱり己を信じるということですよ、大事なことは。",
+      "zh_translation": "这很重要！果然最重要的事情，就是相信自己啊。",
+      "delivery_notes": "情绪昂扬、直抒胸臆的核心主题宣言",
+      "mv_sync_target": "03:01-03:05 最后副歌前段冲刺",
+      "confidence": "high"
+    },
+    {
+      "id": "S31",
+      "start_s": 185.5,
+      "end_s": 196.8,
+      "timestamp_label": "03:05-03:16",
+      "speaker": "星街すいせい",
+      "ja_verbatim": "うん、ないまぜの感情で、何かを掴もうとして、幾度も転んだけど——ここの『けど』が大事なんです！1番は『のに』だけど、ここでは『けど』。",
+      "zh_translation": "嗯，‘怀着交织的情感，想要抓住什么，无数次跌倒，但是（けど）’——这里的‘けど’非常重要！第一段副歌是‘のに’（明明/尽管），但在这里变成了‘けど’（但是/即便如此）。",
+      "delivery_notes": "精准贴合原唱节奏诵读歌词，随后热情强调「けど」与「のに」的一字之变",
+      "mv_sync_target": "03:05-03:16 最后副歌歌词演变高潮",
+      "confidence": "high"
+    },
+    {
+      "id": "S32",
+      "start_s": 196.8,
+      "end_s": 207.5,
+      "timestamp_label": "03:16-03:27",
+      "speaker": "星街すいせい",
+      "ja_verbatim": "これがね、ちょっと確かな、こう……確信みたいな、確信みたいなものが……はい、『だって僕は……星だから』って確信を得たからこその、はい、こちらのMVでございました！[拍手開始]",
+      "zh_translation": "这个呢，就是一种确实的、怎么说……像是确信一样的、像是确信一样的东西……是的，正因为获得了‘因为我是……星星啊’这份确信，才诞生了这部 MV！[开始鼓掌]",
+      "delivery_notes": "全篇情感巅峰，严丝合缝卡点原唱终极名句「だって僕は星だから」，话音未落便爆发热烈掌声",
+      "mv_sync_target": "03:16-03:27 终极高潮句「だって僕は星だから」与破晓/终章大景",
+      "confidence": "high"
+    },
+    {
+      "id": "S33",
+      "start_s": 207.5,
+      "end_s": 218.5,
+      "timestamp_label": "03:27-03:38",
+      "speaker": "星街すいせい",
+      "ja_verbatim": "[拍手継続] いや、素晴らしい！いや、いい出来です、本当に！これはね、皆さんに愛していただける楽曲になったんじゃないかなと、私は……そう、確信しております！",
+      "zh_translation": "[持续鼓掌] 哎呀，太棒了！真的做得太好了！我觉得这首歌一定会成为受到大家喜爱的作品，我……是的，我对此深信不疑！",
+      "delivery_notes": "持续有节奏鼓掌，发自内心的欣喜自豪，尾句再次呼应「確信しております！」",
+      "mv_sync_target": "03:27-03:38 管弦乐宏大尾奏",
+      "confidence": "high"
+    },
+    {
+      "id": "S34",
+      "start_s": 219.0,
+      "end_s": 226.8,
+      "timestamp_label": "03:39-03:46",
+      "speaker": "星街すいせい",
+      "ja_verbatim": "ありがとう皆さん。もう早くもですね、もう何百万回再生といっておりますけれども、もう大変嬉しい気持ちでございます。",
+      "zh_translation": "谢谢大家。已经如此之快就达到了数百万次播放了呢，我心里真的感到非常开心。",
+      "delivery_notes": "真挚温暖的感谢语气",
+      "mv_sync_target": "03:39-03:46 尾奏舒缓收束",
+      "confidence": "high"
+    },
+    {
+      "id": "S35",
+      "start_s": 227.0,
+      "end_s": 231.0,
+      "timestamp_label": "03:47-03:51",
+      "speaker": "星街すいせい",
+      "ja_verbatim": "これからもね、末永く愛していただきますと嬉しいでございますよ、はい。",
+      "zh_translation": "今后呢，如果能长长久久地喜爱这首歌的话，我会非常高兴的哟，是的。",
+      "delivery_notes": "温柔亲切，带标志性俏皮敬语尾音「嬉しいでございますよ、はい」",
+      "mv_sync_target": "03:47-03:51 尾声余韵",
+      "confidence": "high"
+    },
+    {
+      "id": "S36",
+      "start_s": 231.0,
+      "end_s": 234.0,
+      "timestamp_label": "03:51-03:54",
+      "speaker": "星街すいせい",
+      "ja_verbatim": "ありがとうございました！『だって僕は』副音声でした！",
+      "zh_translation": "非常感谢大家！以上就是《だって僕は》副音声！",
+      "delivery_notes": "元气干脆的谢幕收尾；03:54.0 后无语音",
+      "mv_sync_target": "03:51-03:54 曲终收束（03:54-03:59.3 留白无解说）",
+      "confidence": "high"
+    }
+  ],
+  "s_tier_revelations": [
+    {
+      "id": "R01",
+      "category": "meta_series_and_timing",
+      "title": "继『Stellar Stellar』之后第 2 次官方 MV 副音声，且为突破数百万播放后补录",
+      "timestamp_labels": [
+        "00:07-00:11",
+        "03:39-03:46"
+      ],
+      "evidence_ja": "『Stellar Stellar』に続きまして第2回目ということなんですけれども / もう早くもですね、もう何百万回再生といっておりますけれども、もう大変嬉しい気持ちでございます。",
+      "significance": "确立本音轨与『Stellar Stellar』副音声的官方谱系关系，并铁证其录制时间在 2026-12-09 首播且突破数百万播放量之后（对应元数据 3,004,696 播放）。"
+    },
+    {
+      "id": "R02",
+      "category": "mv_opening_and_storyboard",
+      "title": "开场设定为「正在听《だって僕は》的すいちゃん」，且开头房间段落部分分镜（絵コンテ）由星街本人亲绘",
+      "timestamp_labels": [
+        "00:22-00:37"
+      ],
+      "evidence_ja": "こちらのすいちゃんはですね、『だって僕は』を聴いているというすいちゃんでございます。ここら辺の絵コンテもですね、私が、えー、ちょこっとだけ描かせていただきましたね。はい、ここら辺のお部屋でいろんなすいちゃんがいろんなことをしているっていうね、ここら辺も絵コンテ私が描かせていただきましたね",
+      "significance": "揭示开场构成了“元叙事/套娃听歌”设定（MV 里的星街在听这首歌本身），并补充了官方 Staff 表未明写的隐性贡献：除涌元トモタカ外，星街本人也亲自绘制了开场及房间多重日常活动段落的分镜草图。"
+    },
+    {
+      "id": "R03",
+      "category": "lyrics_authorship",
+      "title": "词作分工实锤：TAKU INOUE 主笔约 2/3，星街すいせい 执笔约 1/3 并微调",
+      "timestamp_labels": [
+        "00:39-00:51"
+      ],
+      "evidence_ja": "あ、ここら辺の歌詞とかはですね、はい、イノタクさんが書いてくださいましたね。で、ちょっとだけいじったりもしたんですけれども、でも3分の1かな？言うて私が歌詞を書いたのは3分の1くらいかなと思っ、思うんですけれども",
+      "significance": "首次由共同作词者本人量化了『Hoshimachi Suisei / TAKU INOUE』双署名的实际比例（约 1:2），且明确 1 番前段歌词主要由 TAKU INOUE 撰写、星街润色。"
+    },
+    {
+      "id": "R04",
+      "category": "mv_spatial_architecture",
+      "title": "「列车发车」对应副歌疾走感；「列车里装着房间」由星街与监督涌元トモタカ从“下车→必先乘车”逻辑反推共创",
+      "timestamp_labels": [
+        "00:57-01:24"
+      ],
+      "evidence_ja": "サビのこの疾走感をどうやってこのMVで表すのかと言いますと、この電車が発車するんですね！ / 『電車から降りる』っていうフェーズを、そう、電車に乗るというフェーズが必要ですから、どうしようとなった結果、監督さんと話し合って『電車の中にお部屋があるのはいいんじゃないか』ということになりました。",
+      "significance": "彻底解码全片最具标志性的超现实空间隐喻（移动车厢内的卧室）：不是凭空炫技，而是为服务后半程“下车/告别既有轨道”这一核心叙事动作，与监督（Tomotaka Wakumoto）逆向共创出的结构方案。"
+    },
+    {
+      "id": "R05",
+      "category": "mv_midsection_meaning",
+      "title": "01:32 为「概念系・抽象すいちゃん」；01:43 写满叉号（バツ）的纸张象征「为歌词苦恼的阶段」",
+      "timestamp_labels": [
+        "01:32-01:57"
+      ],
+      "evidence_ja": "ここら辺はなんか概念、概念系・抽象すいちゃん。 / 歌詞に悩んでいるというフェーズじゃないでしょうか。たぶん。歌詞、な、何、どの言葉がいいんだろうかっていうのが、あ、このいろんな紙にバツとか書いてあると思うんですけれども、そこら辺でこう表現されているんじゃないか。",
+      "significance": "一锤定音 01:43-01:57 纸页画叉镜头（×）的创作者隐喻——并非泛化的学业或失败焦虑，而是直指“寻找正确词句的作词瓶颈期”。"
+    },
+    {
+      "id": "R06",
+      "category": "memory_bomb_16_photos",
+      "title": "01:58-02:17 记忆闪回官方定名「思い出ボム」（回忆炸弹），总数实锤 16 枚，且全部 16 张的草稿（ラフ）均由星街本人亲手绘制",
+      "timestamp_labels": [
+        "01:57-02:06",
+        "02:10-02:17"
+      ],
+      "evidence_ja": "あ、そしてここで思い出ボムです！思い出ボムが来ました！[拍手×2] はい、ここの思い出ボム、数えました？16枚ですね。16枚、私がね、全てラフを描かせていただいたんです！ / はい、そしてまた思い出ボムタイム！思い出ボムタイム！今までのすいちゃんのいろんな思い出がここに詰まっています！これを見たことで皆さんはですね、すごい感動することでしょう！",
+      "significance": "核弹级一手史料：1) 确立官方专名「思い出ボム」；2) 精确锁定总数为 16 张并明确其分为星盘前后的两波释放（01:58-02:06 与 02:10-02:17）；3) 铁证全部 16 张的构图与内容原始草稿（ラフ）均出自星街本人之手（非动画团队自行挑选）；4) 确认副音声中未逐张点名 P01-P16 具体条目。"
+    },
+    {
+      "id": "R07",
+      "category": "key_prop_canonical_name",
+      "title": "02:06-02:10 高举的发光天文仪道具官方定名为「アストロラーベ」（星盘 / Astrolabe）",
+      "timestamp_labels": [
+        "02:06-02:10"
+      ],
+      "evidence_ja": "はい、こちらすいちゃん掲げたのはアストロラーベです！アストロラーベを掲げて！",
+      "significance": "一字定音全片最核心象征道具的身份——古代观测星辰定位航海的「星盘（Astrolabe）」，将两波「回忆炸弹」一分为二并引出星辰导航主题。"
+    },
+    {
+      "id": "R08",
+      "category": "broken_track_philosophy",
+      "title": "02:39 断轨的官方界定：「并非极限，只是轨道坏掉了」→ 相信自身星光迈出一步，顺心而行便会生成新路",
+      "timestamp_labels": [
+        "02:32-03:05"
+      ],
+      "evidence_ja": "この線路はですね……もう……壊れているんですね。はい。限界というわけではないんでしょう。限界というわけではないんだけど、壊れてしまって。えー、この先に進むには、じゃあどうするべきなのか。己の星の光を信じ、さあ、一歩を踏み出してみよう。そうなった時に、そう、こうやって、己の、えー、赴くままに進んだ時に道が出来上がるという、そういうことですよね。うん。大事です！やっぱり己を信じるということですよ、大事なことは。",
+      "significance": "彻底防止将 02:39 断轨过度窄化为“个人极限”：断轨不是“极限”，而是既有轨道终结；破局之道在于相信自身星光、迈步离开既定轨道，顺应己心前行便会走出新的道路，最终凝练为全片核心信念「やっぱり己を信じるということ」。"
+    },
+    {
+      "id": "R09",
+      "category": "lyrical_architecture_climax",
+      "title": "全曲最深歌词机关实锤：1 番副歌『のに』→ 最后副歌『けど』的一字跃迁，承载『だって僕は星だから』的确信",
+      "timestamp_labels": [
+        "03:05-03:27"
+      ],
+      "evidence_ja": "ないまぜの感情で、何かを掴もうとして、幾度も転んだけど——ここの『けど』が大事なんです！1番は『のに』だけど、ここでは『けど』。これがね、ちょっと確かな、こう……確信みたいな、確信みたいなものが……はい、『だって僕は……星だから』って確信を得たからこその、はい、こちらのMVでございました！",
+      "significance": "由词曲共创与演唱者本人亲自揭示的文本核心密码：从 1 番副歌带有徒劳/不甘色彩的逆接助词「のに」，跃迁为最后副歌通往坚定自我肯定的「けど」，正是这份由迷茫蜕变为「因为我是星星」的“确信（確信）”，构成了整部 MV 诞生的情感与叙事原点。"
+    }
+  ],
+  "not_mentioned_in_commentary": [
+    "未逐张点名或列举 16 张「思い出ボム」（P01-P16）的具体单张事件、年份或人物",
+    "未在副音声中口头提及 03:55-03:59 终场软木板或最终舞台照（03:54.0 即道谢结束）",
+    "未专门口头提及“日出”这一画面意象（03:20 附近专注讲解『のに→けど』与『だって僕は星だから』的确信）",
+    "未提及编曲技术细节（如是否使用合成器、管弦乐手或录音室细节）",
+    "未提及「八周年 / 过去八年」「日本武道馆」「主流出道（メジャーデビュー）」等具体历史里程碑词眼",
+    "提及『Stellar Stellar』仅限于“这是继『Stellar Stellar』之后第 2 次录副音声”，未在副音声中讨论两作房间设定或音乐谱系联系"
+  ]
+}

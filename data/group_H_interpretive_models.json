@@ -1,0 +1,855 @@
+{
+  "metadata": {
+    "research_group": "Group H — Psychological Narrative, Temporal Ontology & Philosophy of Memory",
+    "research_group_zh": "研究组 H：心理叙事、时间本体论与记忆哲学研究专家",
+    "work_title_jp": "だって僕は",
+    "work_title_en": "Because I Am...",
+    "artist": "星街すいせい (Hoshimachi Suisei)",
+    "youtube_id": "vPuFd6XJcM4",
+    "release_date": "2026-12-09",
+    "video_duration_s": 240.375,
+    "audio_duration_s": 240.443,
+    "analysis_date": "2026-12-24",
+    "primary_visual_assets_inspected": [
+      "research/shots/narrative_uhd/uhd_00m05s_starchart_desk.png",
+      "research/shots/narrative_uhd/uhd_00m11s_gloved_hands_star.png",
+      "research/shots/narrative_uhd/uhd_00m16s_title_kneeling.png",
+      "research/shots/narrative_uhd/uhd_00m20s_bed_casual_cat.png",
+      "research/shots/narrative_uhd/uhd_00m25s_phone_player.png",
+      "research/shots/narrative_uhd/uhd_00m28s_pen_handwriting.png",
+      "research/shots/narrative_uhd/uhd_00m30s_room_timelapse_1.png",
+      "research/shots/narrative_uhd/uhd_00m32s_room_timelapse_3.png",
+      "research/shots/narrative_uhd/uhd_00m34s_bed_phone_despair.png",
+      "research/shots/narrative_uhd/uhd_00m45s_floor_lyrics_sprawl.png",
+      "research/shots/narrative_uhd/uhd_00m54s_eye_star_tear.png",
+      "research/shots/narrative_uhd/uhd_01m04s_train_window_study.png",
+      "research/shots/narrative_uhd/uhd_01m16s_train_saturn_profile.png",
+      "research/shots/narrative_uhd/uhd_01m34s_orbital_sleep.png",
+      "research/shots/narrative_uhd/uhd_01m40s_dark_floor_waking.png",
+      "research/shots/narrative_uhd/uhd_01m50s_pillar_memos.png",
+      "research/shots/narrative_uhd/uhd_01m57s_corkboard_starchart.png",
+      "research/shots/narrative_uhd/uhd_01m58s_photo01_tetris.png",
+      "research/shots/narrative_uhd/uhd_01m59s_photo02_recording.png",
+      "research/shots/narrative_uhd/uhd_02m00s_photo04_editing_desk.png",
+      "research/shots/narrative_uhd/uhd_02m01s_photo05_car_night.png",
+      "research/shots/narrative_uhd/uhd_02m02s_photo06_mirror.png",
+      "research/shots/narrative_uhd/uhd_02m07s_split_pocketwatch.png",
+      "research/shots/narrative_uhd/uhd_02m10s_photo11_lake_bench.png",
+      "research/shots/narrative_uhd/uhd_02m12s_photo13_smile_paper.png",
+      "research/shots/narrative_uhd/uhd_02m13s_photo14_project_winter.png",
+      "research/shots/narrative_uhd/uhd_02m13s_photo15_backstage_chair.png",
+      "research/shots/narrative_uhd/uhd_02m14s_photo16_arena_budokan.png",
+      "research/shots/narrative_uhd/uhd_02m27s_light_train_ascent.png",
+      "research/shots/narrative_uhd/uhd_02m39s_tracks_end.png",
+      "research/shots/narrative_uhd/uhd_02m44s_platform_abyss.png",
+      "research/shots/narrative_uhd/uhd_02m48s_hand_star_bloom.png",
+      "research/shots/narrative_uhd/uhd_02m55s_step_flowers_ripple.png",
+      "research/shots/narrative_uhd/uhd_03m03s_running_meadow_bloom.png",
+      "research/shots/narrative_uhd/uhd_03m13s_running_dawn_smile.png",
+      "research/shots/narrative_uhd/uhd_03m19s_eye_dawn_star.png",
+      "research/shots/narrative_uhd/uhd_03m21s_meadow_hoshi_dakara.png",
+      "research/shots/narrative_uhd/uhd_03m35s_ringed_planet_day.png",
+      "research/shots/narrative_uhd/uhd_03m42s_pillar_of_light.png",
+      "research/shots/narrative_uhd/uhd_03m49s_credits_full.png",
+      "research/shots/narrative_uhd/uhd_03m55s_corkboard_finale.png"
+    ]
+  },
+  "epistemic_firewall": {
+    "core_principle": "严禁将艺术文本解读直接等同于星街すいせい本人的真实私下心理状态。所有心理与哲学推论的阐释对象均为由星街すいせい、TAKU INOUE、涌元トモタカ、syo5、Kazuhiro Niwa 等主创共同建构的『MV 叙事主体（Narrative Persona / 抒情“僕”）』。",
+    "three_analytical_strata": {
+      "stratum_1_textual_persona": {
+        "label": "文本建构层（Narrative Persona / Lyric 'Boku'）",
+        "accessibility": "Directly analyzable via 4K visuals, lyrics, typography, editing, and acoustics",
+        "scope": "Primary object of all Group H models and philosophical deductions."
+      },
+      "stratum_2_public_biographical_intertext": {
+        "label": "公开自传互文层（Public Career & Discography Corpus）",
+        "accessibility": "Verifiable through public releases (2018–2026), live concerts, and official statements",
+        "scope": "Used strictly as intertextual corroboration (B-tier) without claiming private mental states."
+      },
+      "stratum_3_private_psyche": {
+        "label": "现实个体私下心理（Real-World Private Clinical/Inner Psyche）",
+        "accessibility": "Epistemically inaccessible black box",
+        "scope": "STRICTLY EXCLUDED. Zero S-tier or A-tier psychological diagnosis permitted."
+      }
+    },
+    "evidence_tier_definitions": {
+      "B": "多模态文本结构（画面/歌词/剪辑/声学）与公开履历或跨作品谱系（2018–2026）形成独立交叉互证的艺术/叙事阐释（仍不构成个人临床心理诊断）。",
+      "C": "基于片内具体视听语言、语法特征与哲学/叙事学框架提出的有合理文本依据的艺术阐释与理论假说。",
+      "prohibited_tiers": [
+        "S (临床心理诊断/真实私下动机确证)",
+        "A (心理事实宣称)"
+      ]
+    },
+    "phase2_empirical_cautions_applied": [
+      "关于 03:55 终场软木板中 P16（武道馆）的位置：直视 4K 原帧可见 P17 正下方露出一个逆时针倾斜的深蓝暗边相纸角，且其左右邻接物（P13 银盾、灰格日程纸、P12 弯月、P14 雪山人狼）与 02:14 帧 P16 的邻接关系高度一致，故将『P17 覆盖于 P16 槽位之上』界定为基于空间拓扑连续性的强推论（B/C 级），避免宣称在 03:55 中直接肉眼辨认出武道馆八角看台。",
+      "关于 00:20 白色连帽衫『PAJAMA PARTY』刺绣：虽与 2026.07 FC 见面会主题强呼应，但在未逐针核对实物周边前，仅将其用作『2026 现时私密居家外框』的视觉符号锚点，不将周边对应作为唯一决定论前提。",
+      "关于 00:25 手机播放器倒计时『-2:39 → -2:36』与进度条约 35%–40% 的错位：直接纳入时间本体论异常分析，揭示片内播放时间与片外播放时间的莫比乌斯错位，而不强行牵强附会单一数字密码。"
+    ]
+  },
+  "temporal_ontology": {
+    "master_thesis_zh": "螺旋羊皮纸时间本体论（Spiral Palimpsest Temporality）：MV 既非简单的线性成功史，也非封闭的循环怀旧，而是在同一物理原点（午后卧室与木框软木板）上经历三层地层覆写——从潜在星图蓝图（Stratum 0）、到既定轨道与静态创伤物证（Stratum 1）、再到弃车踏空生花与撤回未完句的开放现在时（Stratum 2）。",
+    "master_thesis_en": "Spiral Palimpsest Temporality: Neither flat linear progress nor closed nostalgic recurrence, the MV overwrites the same domestic origin (afternoon bedroom and wooden corkboard) across three ontological strata—potential star-chart blueprint, pre-laid career tracks with fixed photographic scars, and trackless embodied world-genesis returning to an open ellipsis.",
+    "temporal_layers": [
+      {
+        "layer_id": "T0",
+        "name_zh": "前视觉/副文本零度静默层（呼吸外框）",
+        "name_en": "Pre-Visual & Paratextual Silence Frame",
+        "timestamps_s": [[0.0, 1.583], [225.042, 240.443]],
+        "beats": ["B01", "B42", "B43"],
+        "dominant_costume": "None / Crystal Star Microphone Emblem / 17 Archival Prints",
+        "grammatical_tense": "Elliptical incomplete clause ('だって僕は') + Zero-speech acoustic silence",
+        "acoustic_signature": "Pre-roll silence 1.282s -> Outro B unresolved Dbmaj7 solo piano (7.9s) -> Post-roll digital silence 7.14s (S14)",
+        "philosophical_function": "Frames the 232-second musical combustion between two asymmetrical silences (1.28s black inhalation vs 7.14s sunlit white exhalation), opening the closed work back into private time."
+      },
+      {
+        "layer_id": "T1",
+        "name_zh": "叙述当下与反复重演的私密原点层",
+        "name_en": "Narrating Present & Iterative Psychic Origin",
+        "timestamps_s": [[17.625, 27.833]],
+        "beats": ["B06", "B07"],
+        "dominant_costume": "White 'PAJAMA PARTY' fluffy hoodie, loose unbraided hair, blue-cyan ombré nails",
+        "grammatical_tense": "Retrospective self-confirmation ('始まりはそうだ こんな午後で / 震えていたんだっけ')",
+        "acoustic_signature": "Verse 1 intimate chest voice (-9.17 LUFS), conversational phrasing",
+        "philosophical_function": "Dual ontology: serves as the 2026 diegetic present (listening to an artwork-less demo of 'だって僕は' at -2:39..-2:36, creating a Hofstadterian strange loop) AND Genettean iterative routine condensing 8 years of pre-release solitary afternoons."
+      },
+      {
+        "layer_id": "T2",
+        "name_zh": "当下主体重访过往的时空叠印层（卧室=列车=废稿深渊）",
+        "name_en": "Chronotope Superimposition / Re-Inhabited Past",
+        "timestamps_s": [[9.583, 17.625], [27.833, 116.958]],
+        "beats": ["B04", "B05", "B08", "B09", "B10", "B11", "B12", "B13", "B14", "B15", "B16", "B17", "B18", "B19", "B20", "B21", "B22", "B23", "B24", "B25"],
+        "dominant_costume": "2026 syo5-evolved asymmetrical grey-blue plaid idol outfit (present-day framing persona worn INSIDE past scenarios!)",
+        "grammatical_tense": "Shift from past imperfect ('空回って / 歌ってた / だったな') to ongoing unresolved present progressive ('あれからもうずっと迷っている / まだここで歌ってる')",
+        "acoustic_signature": "Full-band nocturnal rush (Chorus 1, -4.67 LUFS) collapsing into dark syncopated Verse 2 (-10.63 LUFS)",
+        "philosophical_function": "Crucial temporal discovery: past scenes are NOT inhabited by period-costumed younger selves, but re-inhabited by the 2026 framing persona, demonstrating Bergsonian coexistence where the present self probes and re-enacts past frustration inside the bedroom-train hybrid."
+      },
+      {
+        "layer_id": "T3",
+        "name_zh": "固态历史档案层（书桌星图、16张不可能写真与三层软木板）",
+        "name_en": "Solidified Archival Materiality (Desk, 16 Photographs & Palimpsest Corkboard)",
+        "timestamps_s": [[1.583, 6.875], [116.958, 135.042], [232.792, 240.375]],
+        "beats": ["B02", "B26", "B27", "B28", "B29", "B43"],
+        "dominant_costume": "Period-authentic multi-era outfits quarantined strictly inside static prints (2018 debut dress on AviUtl monitor, 2020 1st fes uniform, 2020.11 orange tights, 2021 crescent dress, 2025 Budokan capelet) + 2026 syo5 centerpiece P17",
+        "grammatical_tense": "Urgent confession -> causal hinge ('だからいまもここにいる') -> volitional drive ('止まらない / 探してたい') -> finitude conditional ('終わりをいつか迎えるなら')",
+        "acoustic_signature": "Bridge chromatic lament bass (Fm->Fm/Eb->Dø7->Cm, -4.66 LUFS) -> Finale total digital silence (S14)",
+        "philosophical_function": "Only layer where historically dated past selves appear in period costume; anchors virtual ephemerality in physical photographic 'ça-a-été' (Barthes) and transforms abstract sky blueprints (01:57) into lived stratigraphic palimpsest (03:55)."
+      },
+      {
+        "layer_id": "T4",
+        "name_zh": "后巅峰断轨与存在真空层",
+        "name_en": "Post-Terminus Existential Vacuum & Threshold",
+        "timestamps_s": [[135.042, 173.417]],
+        "beats": ["B30", "B31", "B32", "B33", "B34", "B35 (first half)"],
+        "dominant_costume": "2026 syo5-evolved plaid outfit (solitary silhouette on dark platform)",
+        "grammatical_tense": "First appearance of pronoun '僕' (141.8s) -> trajectory question ('その星の行方はどこ？') -> ontological epiphany ('なんだ') -> sole direct vocative ('ねえ 聞いてよ')",
+        "acoustic_signature": "Eb dominant pedal climax (F5 peak @ 135.8s) -> sudden Ochabi drop (-8.19 LUFS) -> snare crescendo & 0.54s pure black suspension (172.88–173.42s)",
+        "philosophical_function": "Stages the exact philosophical rupture: the pre-laid 2018–2025 railway ends at a void; disembarking terminates passive conveyance and catalyzes self-generated starlight."
+      },
+      {
+        "layer_id": "T5",
+        "name_zh": "无轨创世与昼夜和解的开放现在时层",
+        "name_en": "Trackless World-Genesis & Reconciled Daylight Present",
+        "timestamps_s": [[173.417, 225.042]],
+        "beats": ["B35 (second half)", "B36", "B37", "B38", "B39", "B40", "B41"],
+        "dominant_costume": "2026 syo5-evolved plaid outfit (billowing freely in sunlit wind, facing camera calmly)",
+        "grammatical_tense": "Forgiving concessive ('転んだけど') -> 200.2s delayed predicate completion ('だって僕は星だから') -> enduring present-progressive action ('まだここで歌ってる')",
+        "acoustic_signature": "Final Chorus 0-semitone non-modulation (Ab major, r=0.969) at peak loudness (-4.53 / -4.43 LUFS), monumental 19.54s continuous crane shot (#69)",
+        "philosophical_function": "Overturns 2021 'Stellar Stellar''s nocturnal shelter ('太陽なんていらないから 明けないでいて') by staging stars, planets, and singing squarely in bright daylight, culminating in night/dawn synthesis (03:42)."
+      }
+    ],
+    "corkboard_stratigraphy": {
+      "stratum_0_blueprint": {
+        "timestamps": ["00:05 (desk)", "00:30 (bedroom wall)", "01:57 (corkboard close-up)"],
+        "state": "Abstract 8-medallion parchment star chart fully exposed at center, flanked by unpopulated sky prints, blank video player UI, and ticket stub.",
+        "ontological_meaning": "Pure aspiration / unlived potentiality before historical scars."
+      },
+      "stratum_1_historical_archive": {
+        "timestamps": ["01:58.58–02:15.04 (P01–P16)"],
+        "state": "16 lived photographs (joy, exhaustion, medical crisis, tears, memes, concerts) pinned around and over the star chart, culminating in back-view P16 (Budokan) at center.",
+        "ontological_meaning": "Contingent historical reality overwriting abstract ideals; 'naimaze' braided emotions made materially undeniable."
+      },
+      "stratum_2_present_overwriting_pinnacle": {
+        "timestamps": ["03:52.79–04:00.38 (B43 Finale)"],
+        "state": "All 16 archival photos remain visible around the board (P14 transformed from HUD screenshot to cropped Polaroid), while a massive frontal 2026 stage photo (P17) occupies the exact central slot formerly held by P16 (with a tilted dark-edged print corner peeking beneath P17's lower border), sandwiched vertically between P15 (backstage chair exhaustion, above) and P11 (solitary lakeside bench, below), bathed in warm afternoon sunlight fading to white.",
+        "epistemic_note": "Spatial continuity of surrounding neighbors (P13 + timetable left, P12 + P14 right) strongly supports P17 overwriting P16's central slot, while respecting Phase II's visual-audit boundary that P16's octagonal tiers are occluded in 03:55.",
+        "ontological_meaning": "Past pinnacle becomes structural substratum rather than museum shrine; public glory is permanently bracketed by bodily exhaustion above and solitary silence below."
+      }
+    },
+    "eleven_fundamental_inquiries": [
+      {
+        "inquiry_id": "Q01",
+        "question_zh": "过去的自己与现在的自己是否在同一时空并存？还是呈现为“回忆嵌套框架”？",
+        "core_thesis": "拒绝简单的“外框—倒叙”二元对立，MV 呈现为『非对称叠印的莫比乌斯回忆结构（Asymmetric Palimpsestic Möbius Frame）』：动态镜头中由 2026 现时主体（穿 syo5 演化格纹服）亲身重访并重演过往心境，而年代化的“过去之我”则被严格隔离于 16 张静态相纸之内。",
+        "competing_hypotheses": [
+          {
+            "label": "H1：经典电影嵌套闪回说",
+            "strength": "符合 00:20 卧床听歌启动回忆、03:55 回到卧室软木板的表层首尾呼应。",
+            "weakness": "无法解释 00:30 同一卧室床位上方软木板仍处于 01:57 空白状态，也无法解释过去场景里为何全程穿着 2026 新衣装。"
+          },
+          {
+            "label": "H2：柏格森“记忆圆锥”潜存共存说（主推综合视角）",
+            "strength": "借柏格森《物质与记忆》解释过去作为“潜在态”与当下“行动尖端”的同时在场；动态 2026 格纹服主体是当下意识的探针，16 写真则是固态不可逆的历史层，解释力覆盖服装错位、语法叠加（んだっけ→ずっと迷っている→まだ歌ってる）与空间贯通。",
+            "weakness": "属于高度抽象的哲学建模，需谨慎不将其等同于创作者的自觉哲学术语。"
+          },
+          {
+            "label": "H3：心理剧式重演与补唱说",
+            "strength": "将动态段落读作 2026 主体以成熟声线替昔日无声的自己重新走完八年，贴合声乐表演的“当下再现性”。",
+            "weakness": "较难单独解释 00:25 手机倒计时错位的元叙事装置。"
+          }
+        ],
+        "textual_anchors": [
+          "00:20 (B06) vs 00:30 (B09) 同一木床头、床头柜与猫玩偶，但软木板尚未填满",
+          "00:30–01:56 全部动态过去场景均着 2026 syo5 演化格纹服",
+          "01:58–02:14 16 写真内部首次呈现 2018–2025 分年代历史衣装",
+          "歌词时态叠合：L02 んだっけ（回溯）→ L15 ずっと迷っている（延续至今）→ L14/L41 まだここで歌ってる（持续现在）"
+        ],
+        "theoretical_frameworks": ["Henri Bergson (Matter and Memory)", "Gérard Genette (Narrative Metalepsis)", "Mikhail Bakhtin (Chronotope)"],
+        "evidence_tier": "B"
+      },
+      {
+        "inquiry_id": "Q02",
+        "question_zh": "01:58–02:14 的记忆爆发是主动回顾（voluntary recall），还是被歌词/列车扫屏触发的被动涌现（involuntary memory / Proustian flash）？",
+        "core_thesis": "呈现精密的『双阶段相位转换』：第一爆发组（P01–P08）是面具崩裂与列车高速扫屏（wipe_train）触发的普鲁斯特式被动涌现；经由 02:04–02:09 黄金星盘怀表分屏中“伸手执掌星盘”的认知接管后，第二爆发组（P09–P16）转为主动清算与面向终结的决断推进。",
+        "competing_hypotheses": [
+          {
+            "label": "H1：非自主创伤闪回说（Proustian / Trauma Flash）",
+            "strength": "精准捕捉 01:58.08 列车扫屏暴力切入、Shot #34 全片最短 0.375s 冲击、P01–P08 非编年乱序（2019→2021→2020/24→2018→2022）及 Fm 半音下行哀歌低音带来的失控感。",
+            "weakness": "忽略了 16 镜严格的 8+8（4快4慢）镜像剪辑秩序、照片全部规整钉在软木板上的空间组织，以及第二段收束于 P16 武道馆的高度目的性。"
+          },
+          {
+            "label": "H2：成年自我策展式主动检索说",
+            "strength": "解释了 8+8 严密对称结构与“摄影机沿软木板扫描”的策展逻辑。",
+            "weakness": "削弱了「本当はわかってる / 綺麗な言葉じゃ足りないこと」刺破「張り付いた笑顔」时的情感爆破力。"
+          },
+          {
+            "label": "H3：被动涌现→星盘接管→主动决断的两段式转换（主推）",
+            "strength": "将 02:04–02:09（Shot #42）黄金星盘怀表与竖排中轴「だからいまもここにいる」识别为意识阀门，完整统合两段剪辑节奏与歌词从承认（わかってる）向意志（止まらない/探してたい）的语法跃迁。",
+            "weakness": "依赖对星盘怀表“时间主权”符号的解读（属 C 级象征阐释）。"
+          }
+        ],
+        "textual_anchors": [
+          "01:56.96 (B26) 从 -10.63 LUFS 骤升至 -4.66 LUFS，硬切空软木板「本当は」",
+          "01:58.08–01:58.58 (Shot #33, 0.500s) wipe_train 扫屏直接切入最短镜头 Shot #34 (P01, 0.375s)",
+          "P01–P08 打破编年顺序，将 P04(2018)/P05(2022)/P06 痛苦停顿拉长至 0.67–0.83s",
+          "02:04.12–02:09.42 (Shot #42, 5.292s) 主角戴手套之手跨界提起黄金星盘怀表 + 竖排「だからいまもここにいる」",
+          "P09–P16 配合意志句「止まらない / 探してたい / 終わりをいつか迎えるなら」精准收束于 P16 武道馆"
+        ],
+        "theoretical_frameworks": ["Marcel Proust (Mémoire involontaire)", "Walter Benjamin (Shock & Montage)", "Cognitive Appraisal & Narrative Reclamation"],
+        "evidence_tier": "B"
+      },
+      {
+        "inquiry_id": "Q03",
+        "question_zh": "00:20 卧室场景究竟位于哪一个时间层（2026 现时外框？反复重演的日常循环？还是独立于线性时间的心理原点）？",
+        "core_thesis": "00:20 具有『三重叠加的时间本体』：外层是指向 2026 现时试听无封面 Demo 的元叙事怪圈（Strange Loop），中层是浓缩八年无数次发歌前夕独处午后的热奈特式“重复叙述（Iterative）”，底层则是独立于线性编年的巴什拉式“心理庇护所原点”。",
+        "competing_hypotheses": [
+          {
+            "label": "H1：纯粹 2026 现时回忆外框",
+            "strength": "手机播放《だって僕は》、白绒连帽衫 PAJAMA PARTY 刺绣与蓝青渐变美甲指向当下时间锚点。",
+            "weakness": "无法单靠线性现实逻辑解释 00:25 手机倒计时 -2:39 与 MV 自身时间轴的错位，以及 00:20 与 00:30 空软木板列车卧室的完全同构。"
+          },
+          {
+            "label": "H2：热奈特式“反复重演的日常循环”（Iterative Narrative）",
+            "strength": "契合 L01–L04 语感及 00:30–00:32 三段缩时摄影，将 2018 听《comet》小样与 2026 听《だって僕は》小样叠印为同一日常原型。",
+            "weakness": "略微稀释了手机屏上明确写着曲名『だって僕は』所带来的 2026 特定指向性。"
+          },
+          {
+            "label": "H3：无时间性的心理原点与元叙事怪圈（Strange Loop）",
+            "strength": "直面 00:25 手机播放“正在讲述她自己的这首歌”的自我指涉悖论，将 00:20 定位为脱去舞台装甲后的心灵零点坐标。",
+            "weakness": "偏重哲学抽象，需与 H1 的 2026 视觉锚点并行保留。"
+          }
+        ],
+        "textual_anchors": [
+          "00:20 (uhd_00m20s_bed_casual_cat.png) 雕花木床头、蓝皮书床头柜、缝线灰猫与 00:30 卧室完全同源",
+          "00:25 (uhd_00m25s_phone_player.png) 无封面灰音符占位符、曲名「だって僕は」、点亮蓝心、进度条约 35%–40% 且倒计时 -2:39→-2:36",
+          "00:28 (0.79s 划改英文手稿) 作为裂隙切换服装：从居家连帽衫突变为 2026 全套格纹制服"
+        ],
+        "theoretical_frameworks": ["Gérard Genette (Iterative Narrative)", "Douglas Hofstadter (Strange Loop)", "Gaston Bachelard (Poetics of Space)"],
+        "evidence_tier": "C"
+      },
+      {
+        "inquiry_id": "Q04",
+        "question_zh": "银河列车究竟是现实隐喻、梦境载具、记忆介质还是“被设定好轨道的职业人生进程”？",
+        "core_thesis": "四重属性并非互斥，而是构成随四幕演进的『多价时空复合载具（Polyvalent Chronotopic Vessel）』：它始于私人宅录卧室的现实延伸，升格为夜间梦境庇护所，在桥段充当扫出记忆照片的胶片介质，最终在 02:39 暴露其最深层的哲学本质——“由既定目标铺设好的单线职业铁轨”。",
+        "competing_hypotheses": [
+          {
+            "label": "H1：卧室延伸的虚拟创作现实隐喻",
+            "strength": "00:30 卧室弧形车窗与 01:04 车窗内完全一致的浑天仪吊灯与书桌构成全片最硬核空间实证。",
+            "weakness": "无法单独解释为何后半段必须彻底离开这列“卧室车厢”。"
+          },
+          {
+            "label": "H2：宫泽贤治式梦境载具与夜空庇护所",
+            "strength": "紧接 00:56「もう少しで夜」出发，并驶入 01:34 轨道环梦境，呼应《Stellar Stellar》夜间宇宙及日本文化中的银河铁道原型。",
+            "weakness": "若只看作梦境，会淡化 02:39 断轨与现实武道馆圆梦节点的强烈对应。"
+          },
+          {
+            "label": "H3：时间胶片与记忆介质",
+            "strength": "精准解释 01:58 wipe_train 刮开 16 写真与 02:27 化为半透明光速幽灵列车的媒介变形。",
+            "weakness": "偏向局部功能解释。"
+          },
+          {
+            "label": "H4：被设定好轨道的职业人生进程（核心哲学解释）",
+            "strength": "完美统一“前半程赋能高速爬坡”与“武道馆后铁轨断裂悬空、必须弃车”的结构反转。",
+            "weakness": "需注意列车并未被憎恨或炸毁，02:44 仍静停月台亮灯目送，表明其为值得致谢的阶段性载具而非邪恶压迫机器。"
+          }
+        ],
+        "textual_anchors": [
+          "00:30 (B09) & 01:04 (B16) 卧室即车厢空间拓扑反转",
+          "01:16 (B19) 隔着车窗玻璃托腮凝望土星环的乘客距离感",
+          "01:34 (B22) 轨道环内蜷缩沉睡的星光梦境",
+          "01:58 (Shot #33) 列车扫屏触发记忆与 02:27 (B30) 光速幽灵列车冲刺",
+          "02:39 (B32) 车头前铁轨折断扭曲悬空于漆黑深渊"
+        ],
+        "theoretical_frameworks": ["Miyazawa Kenji cultural archetype (non-verbatim resonance)", "Wolfgang Schivelbusch (The Railway Journey & Panoramic Glass)", "Martin Heidegger (Thrownness vs Projection)"],
+        "evidence_tier": "B"
+      },
+      {
+        "inquiry_id": "Q05",
+        "question_zh": "为什么必须离开列车？为什么不能开着列车继续飞向下一站，而一定要下车“步行与奔跑”？",
+        "core_thesis": "这是全片最具哲学密度的本体论断裂——从『依靠预铺铁轨的被动乘客惯性』跃迁为『无路之处以双脚创生大地的具身主体能动性』：列车只能在既有轨道上飞驰且永不摔倒，唯有下车奔跑才能打破车窗玻璃隔膜、直面摔倒风险（転んだけど）、并走出黑夜庇护所进入白昼世界。",
+        "competing_hypotheses": [
+          {
+            "label": "H1：被动乘客惯性 vs 具身主体能动性（海德格尔/梅洛-庞蒂视角，核心阐释）",
+            "strength": "打通 01:16 车窗托腮被动凝视 → 02:44 孤身下车立于深渊 → 02:52 纵身踏黑 0.54s → 02:55 脚下涟漪生花 → 03:03 奔跑退去黑夜的完整行动哲学链条，并与「月並みな正解よりも 僕だけの『らしい』答えを」无缝咬合。",
+            "weakness": "哲学术语密度高，需严格标注为 C 级文本阐释。"
+          },
+          {
+            "label": "H2：职业路径隐喻——告别既定行业轨道、开创独立新形态",
+            "strength": "与 2025 武道馆圆梦后设立个人事务所 Studio STELLAR 及签约 Echoes/WME 开辟前人未行之路的现实轨迹高度同构。",
+            "weakness": "若过度简化为商业战略宣传，会丢失 02:55 踏空生花与 03:09 含笑奔跑的普适存在主义力量。"
+          },
+          {
+            "label": "H3：身体动力学与语法进化耦合说（のに → けど）",
+            "strength": "揭示极隐蔽的声画反讽：坐火车时唱「転んだのに」（机械匀速掩盖了摔倒实感），唯有弃车用双脚奔跑于泥土野花间，才真正配得上释然的「転んだけど」。",
+            "weakness": "侧重局部修辞分析，需与 H1 共同构成完整解释。"
+          }
+        ],
+        "textual_anchors": [
+          "01:16 (B19) 隔着矩形玻璃窗框与世界保持观察距离",
+          "02:39–02:44 (B32–B33) 断轨迫停，主角独自走下车厢面对无垠黑渊",
+          "02:51.88–02:55.62 (B35) 鞋跟踏入 0.54s 纯黑虚空后落地生涟漪与青草野花",
+          "02:58–03:14 (B37) 暗夜在奔跑轨迹后退卷为白昼山丘；L13「転んだのに」→ L37「転んだけど」"
+        ],
+        "theoretical_frameworks": ["Maurice Merleau-Ponty (Phenomenology of Perception / Embodied Agency)", "Wolfgang Schivelbusch (Glass Isolation of Rail Travel)", "Søren Kierkegaard (Leap into the Unmapped)"],
+        "evidence_tier": "B"
+      },
+      {
+        "inquiry_id": "Q06",
+        "question_zh": "为什么过往记忆以静态照片（Photographs）而非流动影像的形式存在？",
+        "core_thesis": "通过静止白边相纸与物理图钉的『物质性拟真』，借罗兰·巴特“此曾在（ça-a-été）”抵抗虚拟数字生命的轻盈易逝，放大微小创伤“刺点（punctum）”，并创造出本组命名的『无摄影师的不可能写真（Impossible Photographs）』——由当下自我为当年无人见证的孤寂赋予物证资格。",
+        "competing_hypotheses": [
+          {
+            "label": "H1：巴特《明室》“此曾在”与“刺点”物证论（核心阐释）",
+            "strength": "精准解释静态画幅如何锁定 P04 紧握鼠标的手与便利贴、P05 红色医疗叹号、P06 毛巾边角、P15 捏皱水瓶等刺痛细节，赋予虚拟生涯可触摸的历史重量。",
+            "weakness": "偏重摄影美学解读。"
+          },
+          {
+            "label": "H2：桑塔格《论摄影》切片占有与微型悼亡（Memento Mori）论",
+            "strength": "解释静态照片如何把已逝青春封存为不可逆的过去切片，从而在情感逻辑上自然引出 L24 的「終わりをいつか迎えるなら」。",
+            "weakness": "若过度强调悼亡感，会偏离终场软木板明亮暖阳的生机感。"
+          },
+          {
+            "label": "H3：动画制片成本与剪辑密度权衡（工业现实互竞假说）",
+            "strength": "在 11.17 秒内塞入 16 个不同年代与衣装场景，采用高质量精细静帧插画远比制作 16 段全动态作画更具工业可行性与信息辨识度。",
+            "weakness": "虽属重要制作约束，但制作组专门绘制实体白边相纸、图钉阴影、软木板底层叠压及与 01:57/03:55 的跨片空间闭环，证明“照片形式”不仅是工期妥协，更是核心叙事语法。"
+          }
+        ],
+        "textual_anchors": [
+          "01:58–02:14 全部 16 镜均带白边相纸质感并可见底层软木板与邻接照片边角",
+          "不可能写真序列：P04（独自通宵趴桌）、P05（深夜车内独看诊断书）、P06（独自对镜拭泪）、P11（独坐樱花湖畔）均属现实中无第三者摄影师在场的私密瞬间",
+          "02:15–02:28 静态相片轮廓熔解为 2D 光效作画，形成极致的动静媒介对比"
+        ],
+        "theoretical_frameworks": ["Roland Barthes (Camera Lucida: ça-a-été, Studium & Punctum)", "Susan Sontag (On Photography: Memento Mori)", "Original Concept: Photographerless Impossible Photographs"],
+        "evidence_tier": "C"
+      },
+      {
+        "inquiry_id": "Q07",
+        "question_zh": "为什么精选的照片里包含大量并不光鲜的瞬间（趴桌熟睡、车内诊断书、镜前拭泪、后台折叠椅虚脱、鬼畜血斧）？",
+        "core_thesis": "践行『反圣徒传记的“綯い交ぜ（Naimaze）”诚实伦理』：在主流出道单曲中主动拒绝对亚文化根系（P14 血斧、P01/P10 直播）的“高雅化漂白”，并以肉身病痛与疲惫刺穿二次元完美偶像滤镜，直接以视觉铁证兑现「綺麗な言葉じゃ足りないこと」与「ないまぜの感情が“大切なもの”なんだ」。",
+        "competing_hypotheses": [
+          {
+            "label": "H1：反“綺麗事”与“綯い交ぜ”情感平等伦理（核心阐释）",
+            "strength": "P04/P05/P06 精确落在歌词「綺麗な言葉じゃ足りないこと」之上，且终场软木板将 P15（极度虚脱）直接钉在 P17（巅峰舞台）正上方，彻底取消荣光与狼狈的等级差。",
+            "weakness": "需防将其浪漫化为“苦难崇拜”，实际上作品强调的是杂糅情感的真实性而非歌颂痛苦本身。"
+          },
+          {
+            "label": "H2：反主流漂白与亚文化身份防卫（聚焦 P14 雪山人狼与 P01/P10）",
+            "strength": "揭示 P14 占据 16 写真中最长单镜时长（0.875s）且在主流出道 MV 中拒绝隐藏 VTuber 搞笑/狂气黑历史的极强文化主体性。",
+            "weakness": "主要覆盖 P01/P10/P14，需与 H1 互补以解释 P05/P06/P15。"
+          },
+          {
+            "label": "H3：核心粉丝共同记忆召唤策略（传播心理学互竞假说）",
+            "strength": "AviUtl、喉疾手术、雪山人狼、橙袜衣装均为老粉最高情感共鸣符号，能极大提升粉丝认同与二创传播度。",
+            "weakness": "传播效果与艺术诚实并不互斥，但不能单靠商业迎合解释其与《綺麗事》一脉相承的反完美哲学。"
+          }
+        ],
+        "textual_anchors": [
+          "02:00–02:02 P04(趴桌)+P05(诊断书)+P06(拭泪) 精确同步 L20「綺麗な言葉じゃ足りないこと」",
+          "02:12.58–02:13.46 P14 雪山人狼持血斧占据 16 写真最长时长 0.875s",
+          "03:55 终场软木板中央垂直轴：上(P15 折叠椅虚脱) — 中(P17 荣耀舞台) — 下(P11 湖畔独坐)"
+        ],
+        "theoretical_frameworks": ["Dan McAdams (Narrative Identity & Redemption Sequence)", "Carl Jung (Shadow Integration as artistic metaphor)", "Cultural Studies (Anti-Sanitization of Subcultural Origins)"],
+        "evidence_tier": "B"
+      },
+      {
+        "inquiry_id": "Q08",
+        "question_zh": "为什么整部作品刻意不停留在武道馆的宏大荣光，反而紧接着武道馆就切向“断轨”与“终结之问”？",
+        "core_thesis": "以『后巅峰戏剧结构（Post-Summit Drama）』击碎纪念碑主义：在目的论意义上，七年夙愿的达成恰恰意味着旧导航引擎的熄火；将「終わりをいつか迎えるなら」压在 P16 之上并立即导向断轨，是为了借虚空考验淬炼出保罗·利科意义上的“二次天真（Second Naivety）”与非标准答案的再出发。",
+        "competing_hypotheses": [
+          {
+            "label": "H1：目标达成即旧轨终结的存在主义悖论（核心阐释）",
+            "strength": "完美解释 P16（02:14，全片仅 56% 处）为何被同步赋予「終わりをいつか迎えるなら」，并在 22 秒后呈现断轨（02:39）与「その星の行方はどこ？」的转向。",
+            "weakness": "需防将文本结构直接等同于艺人现实中的抑郁失落（事实上 2025 武道馆当晚即已宣布下一站东京巨蛋）。"
+          },
+          {
+            "label": "H2：反毕业册/反纪念碑主义的事业宣言",
+            "strength": "Echoes 主流出道单曲必须面向未来而非躺平于过去荣光，终场软木板以 P17 压住 P16 槽位强化了“荣光只是基座而非终点”的立意。",
+            "weakness": "偏重企划定位视角，略低估 02:28–02:47 弱奏副歌中极其真实沉重的孤寂感。"
+          }
+        ],
+        "textual_anchors": [
+          "02:14.29–02:15.04 (P16 武道馆) 同步 L24「終わりをいつか迎えるなら」",
+          "02:28.71–02:36.38 (B31) 爆发后骤跌至暗淡孤星与双侧竖排内省独白",
+          "02:36.38–02:42.33 (B32) 铁轨断裂悬空 + 提问由「名前は何？」转为「行方はどこ？」",
+          "03:55 (B43) P17 新舞台覆盖于原 P16 中央槽位"
+        ],
+        "theoretical_frameworks": ["Paul Ricoeur (Second Naivety)", "Aristotle (Peripeteia / Structural Reversal)", "Existential Teleology Crisis"],
+        "evidence_tier": "B"
+      },
+      {
+        "inquiry_id": "Q09",
+        "question_zh": "为什么结局经历浩瀚宇宙、白昼星环、天地光柱之后，反而退回到最具私人生活气息的卧室软木板？",
+        "core_thesis": "全片最精妙的『去神化着陆（De-mythologizing Grounding）』：通过全片唯一一次叠化转场（dissolve），将宇宙星环与天地光柱的神话崇高（The Sublime）重新锚定回凡人生活的物证档案馆，以“演职员表之后的私人回望”宣告日常记忆才是支撑一切宏大光芒的真实地基。",
+        "competing_hypotheses": [
+          {
+            "label": "H1：去神化着陆与主体召回（核心阐释）",
+            "strength": "解释了为何在 19.54s 宇宙长镜（#69）与天地光柱（#70）之后，必须用全片唯一的 dissolve（#71→#72）将作品温柔接回卧室墙面，完成“从空星图到实存历史”的螺旋闭环。",
+            "weakness": "属于高度电影诗学解读。"
+          },
+          {
+            "label": "H2：公私领地边界的礼仪性划定",
+            "strength": "利用 Post-Credits（演职员表之后）的位置制造“剧场散场后独归私人房间”的心理区隔，呼应公众凝视下守护私密记忆的主题。",
+            "weakness": "在公开 YouTube MV 中，这种私密回望本身亦是向观众敞开的“策展式亲密”。"
+          }
+        ],
+        "textual_anchors": [
+          "03:20–03:45 尺度极速膨胀至白昼巨型星环（#69）与天地光柱（#70）",
+          "03:45–03:52 演职员表与星形麦克风（#71）标志公共演出落幕",
+          "03:52.79 (Shot #71->#72) 全片 71 处转场中唯一的 dissolve 叠化，切入暖阳卧室软木板并渐白至 04:00.38"
+        ],
+        "theoretical_frameworks": ["Edmund Burke / Immanuel Kant (The Sublime vs The Everyday)", "Gaston Bachelard (Domestic Anchoring)", "Film Narratology (Post-Credits Coda)"],
+        "evidence_tier": "B"
+      },
+      {
+        "inquiry_id": "Q10",
+        "question_zh": "为什么终场软木板选择长达 7.14 秒的绝对静默？",
+        "core_thesis": "践行『听觉退位后的私人凝视哲学』：当 176 BPM 高能管弦摇滚与未解决 D♭maj7 钢琴余韵彻底归零，强制性的音乐情绪霸权（Michel Chion）撤离，7.14 秒真空把时间主权交还给观者的自主凝视，同时成为未完句「だって僕は（……）」在听觉维度上的真实省略号与“无需再嘶吼自证”的心理松弛。",
+        "competing_hypotheses": [
+          {
+            "label": "H1：听觉霸权撤场与私人静观空间（希翁/凯奇美学，核心阐释）",
+            "strength": "精确对应 233.28s 声学归零与软木板全貌完全显影的毫秒级对齐，将 7.14 秒无声期转化为细读 17 张微小记忆相片的沉思剧场，并与片头 1.28s 黑屏静音构成 1:5.58 的呼吸对称。",
+            "weakness": "对无声留白的诗意体验高度依赖观者专注度。"
+          },
+          {
+            "label": "H2：未解决 D♭maj7 的无声延音与未完句省略号",
+            "strength": "把和声悬置（IVmaj7）、语法悬置（だって僕は）与 7.14 秒静默统一为同一套“开放未来”的跨模态修辞。",
+            "weakness": "偏重音乐结构—语言学同构视角。"
+          },
+          {
+            "label": "H3：YouTube 平台片尾卡片缓冲与情绪余韵（实用工业互竞假说）",
+            "strength": "符合流媒体视频末尾留出视觉安全区以承载 End Screen 或避免 abrupt cut 的制作经验。",
+            "weakness": "常规流行 MV 即使留片尾缓冲也极少采用长达 7.14 秒的纯 -inf dBFS 数字归零静音且精巧卡点于叠化终点与渐白起点，实用动机不足以取代其美学意图。"
+          }
+        ],
+        "textual_anchors": [
+          "225.4–233.3s (S13) 独奏钢琴未解决 D♭maj7 衰减 7.9s",
+          "233.28s 跌破 -60 dBFS，233.35–240.44s 持续 7.14s 纯数字归零静音（S14, RMS -96.0 dBFS）",
+          "0.00–1.282s (S00) 纯黑静音 vs 233.30–240.44s (S14) 暖白软木板静音，呈 1:5.58 非对称呼吸"
+        ],
+        "theoretical_frameworks": ["Michel Chion (Audio-Vision / Synchresis & Absence of Sound)", "John Cage (Silence as Perceptual Frame)", "Japanese Aesthetics (Ma / 間)"],
+        "evidence_tier": "B"
+      },
+      {
+        "inquiry_id": "Q11",
+        "question_zh": "为何全片在 03:20 补全「だって僕は星だから」之后，演职员表（03:45）却刻意撤回残缺未完句「だって僕は」，并伴随零升调、未解决和弦与渐白收尾？",
+        "core_thesis": "确立全片最高阶的时间本体论命题——『反目的论的开放现在时（Anti-Teleological Open Presentism）』：如果一个已完成的名词性定义（“星”）成为句号，它本身就会凝固为下一条既定铁轨；重新撤回未完句「だって僕は」并以进行时「まだここで歌ってる」、零升调、未解决 D♭maj7 与渐白收尾，宣告主体永远向未定义的未来敞开。",
+        "competing_hypotheses": [
+          {
+            "label": "H1：拒绝定义固化、守护开放生成主体（核心哲学阐释）",
+            "strength": "一举贯通五项跨模态异常：标题截断、L41 进行时收尾（对比《Stellar Stellar》过去时「星だった」）、终副歌 0 半音零升调（拒绝虚假大结局亢奋）、D♭maj7 未解决尾奏、以及渐白而非渐黑。",
+            "weakness": "高度抽象的本体论综合，需作为 C 级哲学提炼呈现。"
+          },
+          {
+            "label": "H2：商业曲名一致性与续篇悬念设计",
+            "strength": "片尾演职员表依常规必须展示官方正式单曲名《だって僕は》，自然呈现残缺形态。",
+            "weakness": "官方单曲名本身即由创作者刻意截断定名，且声学上的未解决 D♭maj7 与视觉上的蓝晶麦克风劈分「だって | 僕は」强化了其自觉开放意图，绝非被动遵循字幕格式。"
+          }
+        ],
+        "textual_anchors": [
+          "03:20–03:28 (B40) 补全「だって僕は星だから」后紧接 L41 持续态「まだここで歌ってる」（对比 2021「そうだ僕は星だった」）",
+          "S10 终副歌维持 A♭ 大调 0 半音转调（r=0.969）",
+          "03:45–03:52 (B42) 演职员表星形麦克风将标题重回开放残缺态「だって | 僕は」+ 未解决 D♭maj7",
+          "238.5–240.44s (B43) 终幕渐白（Fade to White）而非闭幕渐黑"
+        ],
+        "theoretical_frameworks": ["Jean-Paul Sartre (Existence Precedes Essence / Open Project)", "Paul Ricoeur (Narrative Identity as Ongoing Reconfiguration)", "Music Semiotics (Unresolved Subdominant IVmaj7 Openness)"],
+        "evidence_tier": "C"
+      }
+    ]
+  },
+  "interpretive_models": [
+    {
+      "model_id": "M01",
+      "category": "mandated_core",
+      "name_zh": "模型 1：梦想实现后的目标真空模型",
+      "name_en": "Post-Dream Goal Vacuum Model",
+      "core_proposition": "当叙事主体历经漫长奔袭终于站上最初确立的终极梦想坐标（日本武道馆）后，驱动过往七年的“目标差”骤然归零，旧铁轨戛然而止；MV 呈现的正是主体穿过“圆梦后失重真空”、学会在无既定目的地处自我生成方向的心灵重构历程。",
+      "key_theoretical_lenses": [
+        "Existential Vacuum (Viktor Frankl)",
+        "Post-Achievement Teleological Crisis",
+        "Arrival Fallacy (Tal Ben-Shahar, adapted strictly to textual persona)"
+      ],
+      "strongest_textual_evidence": [
+        "02:14 (P16 武道馆) 紧接 L24「終わりをいつか迎えるなら」，仅 22 秒后即切入 02:39 断轨终点站（uhd_02m39s_tracks_end.png）",
+        "副歌核心设问的精准突变：Chorus 1 L11「その星の名前は何？」→ Ochabi L29 断轨旁「その星の行方はどこ？」",
+        "Verse 2 L15–L16「あれからもうずっと迷っている / 宛てのない夜も星を探している」与 01:34→01:40 轨道沉睡骤坠黑暗惊醒的匹配剪辑",
+        "公开履历互证：2025.02.01 武道馆圆梦后将 2025 年定位为充电准备期，至 2026 设立 Studio STELLAR 与 Echoes 开启新航道"
+      ],
+      "weaknesses_counterevidence_and_boundaries": [
+        "对 MV 前半段（00:20–01:57）追溯 2018 初心空转、2022 喉疾诊断（P05）及大量游戏/日常主播写真（P01/P10/P14）的解释覆盖度有限；",
+        "现实履历反证边界：2025 武道馆现场当晚星街便已明确宣告下一目标为“东京巨蛋”，并未陷入现实层面的长期失能，故严禁将“断轨意象”误读为艺人私下真实抑郁或丧失事业规划。"
+      ],
+      "evidence_tier": "B",
+      "explanatory_coverage_rubric": {
+        "note": "Analytical rubric (1=weak, 5=strong) reflecting textual explanatory scope, NOT empirical psychology.",
+        "opening_bedroom": 2,
+        "train_ascent": 3,
+        "sixteen_photos": 3,
+        "broken_tracks": 5,
+        "dawn_sprint_daylight_star": 4,
+        "finale_silent_corkboard": 3
+      },
+      "persona_vs_reality_firewall_note": "严格界定为“后顶峰叙事母题”的文本分析，绝不推论星街すいせい本人 2025 年私下心理危机程度。"
+    },
+    {
+      "model_id": "M02",
+      "category": "mandated_core",
+      "name_zh": "模型 2：成年人与过去自我的和解模型",
+      "name_en": "Integration & Reconciliation with the Exhausted Past Self",
+      "core_proposition": "MV 建构了一场跨越八年时间纵深的温情回望与自我整合：成熟后的叙事主体不再对昔日怯懦、空转、痛哭与不体面的自己感到羞耻或苛责，而是以平和宽容的目光收编全部伤痕与杂糅情绪，完成从对抗性执念到自我接纳的蜕变。",
+      "key_theoretical_lenses": [
+        "Narrative Identity & Redemption Sequence (Dan McAdams)",
+        "Self-Compassion & Temporal Distancing",
+        "Psychodynamic Integration (applied strictly as literary-aesthetic framework)"
+      ],
+      "strongest_textual_evidence": [
+        "微观语法演变铁证①：L02「震えていたんだっけ」以柔和回溯语气词重写 2021《Stellar Stellar》的「部屋の隅で膝を抱えて震えていた」；",
+        "微观语法演变铁证②：L13「幾度も転んだのに」（怨怼/不甘的逆接）→ L37「幾度も転んだけど」（释然/微笑的缓和转折）；",
+        "核心诗眼 L30「ないまぜの感情が“大切なもの”なんだ」将昔日所有狼狈与复杂情绪正式加冕为珍宝；",
+        "视觉闭环：00:54 含泪冷星瞳 → 03:19 干爽彩虹晨星瞳（SYM02），以及 03:55 终场软木板在暖阳下平等供奉 P04/P05/P06/P15 与光辉舞台。"
+      ],
+      "weaknesses_counterevidence_and_boundaries": [
+        "若单一套用“温柔和解”框架，会严重低估 Bridge 至 Final Chorus 中极富锋芒的反抗意志与向前突破动能（如「月並みな正解よりも 僕だけの『らしい』答えを」、176 BPM 疾驰摇滚、嘶吼「聞いてよ——！」及踏空奔跑的决绝感）；",
+        "和解是本作的情感底色之一，但本作并未满足于温情脉脉地回首，而是在和解之后爆发出更凌厉的开创野心。"
+      ],
+      "evidence_tier": "B",
+      "explanatory_coverage_rubric": {
+        "note": "Analytical rubric (1=weak, 5=strong) reflecting textual explanatory scope.",
+        "opening_bedroom": 5,
+        "train_ascent": 3,
+        "sixteen_photos": 5,
+        "broken_tracks": 3,
+        "dawn_sprint_daylight_star": 4,
+        "finale_silent_corkboard": 5
+      },
+      "persona_vs_reality_firewall_note": "所有“和解”证据均锚定于日语助词演变、跨作品歌词互文及镜头对称系统，不构成对艺人真实私下心理疗愈进程的诊断。"
+    },
+    {
+      "model_id": "M03",
+      "category": "mandated_core",
+      "name_zh": "模型 3：从“渴望被看见”到“内在价值确认”的跃迁模型",
+      "name_en": "Transition from External Gaze-Seeking to Intrinsic Agency",
+      "core_proposition": "叙事主体的存在合法性来源发生根本反转：从早年急切乞求外部目光与听众回音以证明自己存在，跃迁为不依赖黑夜反衬、不迎合外界标准答案、由内而外自主绽放星光并稳稳立足于白昼大地的内在主体确信。",
+      "key_theoretical_lenses": [
+        "Self-Determination Theory (Extrinsic Validation -> Intrinsic Agency, adapted textually)",
+        "Sartrean Look / Politics of the Gaze",
+        "Autonomy & Self-Authorship (Robert Kegan)"
+      ],
+      "strongest_textual_evidence": [
+        "跨文本演化铁证：P04 2018 电脑便利贴实读「私のこと見ていてね☆」与 2021《GHOST》卑微发问「僕のこの声が聞こえてる？」→ 本作 L31–L32 转化为不卑不亢的主动呼唤「ねえ 聞いてよ」；",
+        "全词 42 行中第二人称代词「君」出现次数为 0（彻底内收为自我与歌唱的直接契约）；",
+        "手部星光对称（SYM04）：00:11 双手护持微弱外来冷星 → 02:48 单手张开自主喷薄暖金星芒直冲云霄；",
+        "白昼星环哲学（03:35）：颠覆 2021《Stellar Stellar》「太陽なんていらないから 明けないでいて」，证明星辰无需依赖黑夜背景即可在烈日下自明其存在。"
+      ],
+      "weaknesses_counterevidence_and_boundaries": [
+        "强反证：全片情感引爆点仍是呼唤他者倾听的「ねえ 聞いてよ」（说明主体并非孤绝自足，歌唱天然指向他者耳朵），且终场软木板正中最大主照 P17 依然面向浩瀚蓝色荧光棒海洋（观众），P07 牵手与 P13 银盾均肯定他者联结；",
+        "边界修正：这一跃迁不是“拒绝被看见”，而是从『依附性乞求凝视』进化为『拥有独立内核后的平等召唤与共享』。"
+      ],
+      "evidence_tier": "B",
+      "explanatory_coverage_rubric": {
+        "note": "Analytical rubric (1=weak, 5=strong) reflecting textual explanatory scope.",
+        "opening_bedroom": 3,
+        "train_ascent": 4,
+        "sixteen_photos": 4,
+        "broken_tracks": 4,
+        "dawn_sprint_daylight_star": 5,
+        "finale_silent_corkboard": 3
+      },
+      "persona_vs_reality_firewall_note": "聚焦于 2018–2026 歌词修辞与视觉发光机制的变迁，严禁将其简单等同于个人心理学意义上的“自尊水平变化”。"
+    },
+    {
+      "model_id": "M04",
+      "category": "mandated_core",
+      "name_zh": "模型 4：对职业寿命、有限性与终点的清醒认知模型",
+      "name_en": "Mortality, Career Finitude & Being-Towards-the-End Model",
+      "core_proposition": "剥离偶像工业惯常贩卖的“永恒神话”，叙事主体以海德格尔式“向终结而在”的冷峻清醒直面声带损耗、热情流逝与职业生涯必然有尽头的事实，并正是以“终将结束”作为伦理杠杆，倒逼自己拒绝平庸模板、践行独一无二的道路。",
+      "key_theoretical_lenses": [
+        "Martin Heidegger (Being-towards-death / Sein-zum-Tode, transposed to artistic finitude)",
+        "Susan Sontag (Photography as Memento Mori)",
+        "Temporal Finitude & Authenticity Ethics"
+      ],
+      "strongest_textual_evidence": [
+        "核心条件句 L24「終わりをいつか迎えるなら」（倘若终有一天必将迎来终结）刻意压在 02:13–02:15 的 P15（身体耗竭）与 P16（武道馆巅峰）之上；",
+        "P05（02:01）直面 2022 声带医疗危机「診断結果」红线警报，将歌手肉身器官的有限性硬核写入纪念文本；",
+        "02:07 黄金星盘怀表、02:39 物理断裂的铁轨、以及 02:28 逐渐熄灭的孤星共同营造时间有尽头的危机感；",
+        "反转 2021《Stellar Stellar》停滞时间的愿望（「明日なんて来ないままでいて」），正视昼夜更替与尾奏声音消散后的 7.14 秒绝对静默。"
+      ],
+      "weaknesses_counterevidence_and_boundaries": [
+        "全片最后 85 秒（02:52–04:00）的主导情感与视听能量为高度昂扬的生命扩张、全速奔跑、白昼日出与持续态宣言「まだここで歌ってる」，且终幕为象征光明的渐白而非闭合渐黑；",
+        "语法上「終わりをいつか迎えるなら」仅作假设条件从句服务于主句「僕だけの『らしい』答えを」，绝非隐退宣言或消极宿命论，过度引申为“告别预兆”将直接违背文本全貌。"
+      ],
+      "evidence_tier": "C",
+      "explanatory_coverage_rubric": {
+        "note": "Analytical rubric (1=weak, 5=strong) reflecting textual explanatory scope.",
+        "opening_bedroom": 2,
+        "train_ascent": 2,
+        "sixteen_photos": 4,
+        "broken_tracks": 5,
+        "dawn_sprint_daylight_star": 2,
+        "finale_silent_corkboard": 4
+      },
+      "persona_vs_reality_firewall_note": "属哲学层面的“有限性美学”阐释（C 级），严禁借此臆测星街すいせい本人的现实职业年限或健康状况。"
+    },
+    {
+      "model_id": "M05",
+      "category": "mandated_core",
+      "name_zh": "模型 5：永不衰老的虚拟化身与现实时间不可逆流逝的张力模型",
+      "name_en": "The Virtual Avatar Paradox (Ageless Image vs Irreversible Time)",
+      "core_proposition": "揭示 VTuber 影像文本独有的现代性本体裂缝：画面中的二次元虚拟化身永远青春无瑕、不留皱纹，但嵌入同一画框的声带诊断书、过时剪辑软件、汗湿排练、后台虚脱与衣装年轮却不断宣告背后现实时间与生物肉身的不可逆流逝与磨损。",
+      "key_theoretical_lenses": [
+        "Media Ontology of Virtual Idols / Digital Avatars",
+        "Dorian Gray Inversion (Ageless Digital Shell vs Wearing Bodily Voice)",
+        "Material Media Archaeology (AviUtl UI, Smartphone Medical UI, Physical Prints)"
+      ],
+      "strongest_textual_evidence": [
+        "视觉年龄恒定与历史介质剧变的强烈张力：从 2018 P04 到 2026 P17，二次元角色面庞零老化，但周围却精准记录着 2018 免费软件 AviUtl、2020 银盾、2021 纸质歌词、2022 医疗警报与 2025 八角场馆的不可逆时间刻度；",
+        "肉身损耗证据刺入虚拟画框：P03 汗滴、P05 声带「診断結果」红线、P08 满脸汗珠、P15 瘫软折叠椅攥皱矿泉水瓶；",
+        "衣装迭代充当虚拟主体的“时间年轮”：至少 16 套以上分年代服装构成肉眼可见的编年史；",
+        "00:20 脱去人设装甲穿睡衣 vs 00:34 穿着全套格纹偶像制服和手套瘫倒床头面对白屏手机，直观暴露“化身角色”与“私密肉身”的黏连与压迫。"
+      ],
+      "weaknesses_counterevidence_and_boundaries": [
+        "歌词文本 42 行中零次出现「バーチャル」「画面」「アバター」等虚拟媒介显性词汇（与《GHOST》形成反差），该张力高度依赖视觉媒介属性与观者的 VTuber 先验知识激活；",
+        "互竞美术惯例说明：2D 动画角色在跨年回忆中保持面容不变也是常规商业动画的角色统一性规范，因此必须把论据严格锚定在 P05 医疗单、P04 软件考古、P15 体力透支与衣装年轮等主动设计的历史刻痕上，而非泛谈“画风不老”。"
+      ],
+      "evidence_tier": "C",
+      "explanatory_coverage_rubric": {
+        "note": "Analytical rubric (1=weak, 5=strong) reflecting textual explanatory scope.",
+        "opening_bedroom": 4,
+        "train_ascent": 2,
+        "sixteen_photos": 5,
+        "broken_tracks": 3,
+        "dawn_sprint_daylight_star": 2,
+        "finale_silent_corkboard": 5
+      },
+      "persona_vs_reality_firewall_note": "聚焦虚拟化身作为艺术媒介的结构性张力（C 级），严禁由此跨界揣测艺人的现实隐私、年龄焦虑或身体机能细节。"
+    },
+    {
+      "model_id": "M06",
+      "category": "mandated_core",
+      "name_zh": "模型 6：如何面对那个曾经拼尽全力的自己",
+      "name_en": "Ethical Debt & Unbinding from One's Former Self",
+      "core_proposition": "面对 2018 年那个孤注一掷、通宵自剪 MV、死抓着星光不放的昔日自己，成长后的叙事主体面临一种双重伦理困境：既不能在成名或主流化后背叛她的初心，又不能被她当年的恐惧、夜空避难所与单线轨道永久锁死——唯有带着她的火种走下旧列车、走进她曾畏惧的白昼，才是对昔日自己最高级的履约与解放。",
+      "key_theoretical_lenses": [
+        "Paul Ricoeur (Ipse vs Idem — Promise-Keeping Identity vs Sameness)",
+        "Inter-Temporal Self-Ethics (Derek Parfit / Ethical Debt to Past Self)",
+        "Sartorial Semiotics of Heritage & Evolution"
+      ],
+      "strongest_textual_evidence": [
+        "原点契约物证：00:05 书桌「COMET」人台草图与 P04 趴桌熟睡仍紧握鼠标、屏幕边贴着「私のこと見ていてね☆」的拼命形象，构成沉重的初心锚点；",
+        "衣装符号学辩证：2026 syo5 新衣装没有复刻旧服，也未抹除格纹/蓝领带/斜冠贝雷帽基因，而是以“不对称重构”象征“继承初心但不被原样复刻”；",
+        "跨五年自我对话：2026 主体以 L30 回答了 2021 自己悬而未决的「本当に大切なものは目に見えないみたいなんだ」，并以白昼草原与白昼星环宽慰了当年害怕天亮的自己；",
+        "02:44 月台告别：列车静停亮灯未毁，下车是对昔日引擎的郑重致谢而非否定。"
+      ],
+      "weaknesses_counterevidence_and_boundaries": [
+        "片中刻意回避了常见回顾 MV 中“现在的自己与过去的自己双身同框牵手/拥抱”的显性戏剧桥段，跨时代自我关系全部通过物件（照片、草图、歌词纸、衣装演化）间接折射；",
+        "因此“伦理负债与解绑”虽具极强情感穿透力，但在叙事表层属于隐性主题而非显性冲突，须诚实归为 C 级深层阐释。"
+      ],
+      "evidence_tier": "C",
+      "explanatory_coverage_rubric": {
+        "note": "Analytical rubric (1=weak, 5=strong) reflecting textual explanatory scope.",
+        "opening_bedroom": 4,
+        "train_ascent": 4,
+        "sixteen_photos": 5,
+        "broken_tracks": 4,
+        "dawn_sprint_daylight_star": 4,
+        "finale_silent_corkboard": 4
+      },
+      "persona_vs_reality_firewall_note": "讨论文本内部跨时间自我（2018 档案形象 vs 2026 叙事主体）的叙事伦理关系，不作现实心理负担推论。"
+    },
+    {
+      "model_id": "M07",
+      "category": "mandated_core",
+      "name_zh": "模型 7：长期处于公众凝视下的人如何守护私人记忆",
+      "name_en": "Archiving Privacy Under Hyper-Visibility",
+      "core_proposition": "在数百万公众目光的“超可见性”注视下，艺人的个人经历极易被异化为公共消费奇观。MV 通过『有度透明（Calibrated Opacity）』与『空间—听觉隔离』——在极度宏大的公共舞台与演职员表之外，构建无封面 Demo、不可辨识废稿、去 HUD 拍立得化迷因与 7.14 秒绝对静默软木板——示范如何在彻底公开的作品里为私人记忆保留不可被彻底消费的内核。",
+      "key_theoretical_lenses": [
+        "Erving Goffman (Front Stage vs Back Stage Performance)",
+        "Édouard Glissant (Right to Opacity / 有度不透明权)",
+        "Media Sociology of Staged Intimacy & Celebrity Archiving"
+      ],
+      "strongest_textual_evidence": [
+        "前后场空间剧烈辩证：舞台神坛（P08/P12/P16/P17/天地光柱）与私密领地（00:20 卧室床铺、00:25 无封面灰色音符 Demo、01:57 与 03:55 卧室软木板）形成全片基本张力；",
+        "“有度不透明”的微细节控制：00:45 与 01:50 的海量废稿和便签、00:28 被双线划去的草稿、P05 诊断书具体病名细节均被刻意虚化或遮掩——展示痛苦的质感却保留私密边界；",
+        "P14（雪山人狼）的媒介回收：在 02:13 公共回溯中是满屏游戏 HUD 的直播切片形态，到 03:55 卧室软木板上却被裁剪去 HUD 转化为方形拍立得相片，象征将公共迷因重新驯化为私人记忆；",
+        "后字幕（Post-Credits）软木板 + 7.14 秒绝对静默：在演出与演职员表全部落幕、强煽情音乐彻底撤场后，才以安静无声的日常午后光线呈现私人档案馆。"
+      ],
+      "weaknesses_counterevidence_and_boundaries": [
+        "根本媒介反身悖论（Paradox of Publicized Privacy）：本作本质仍是大型唱片厂牌 Echoes 主流出道宣发矩阵中的 4K 商业公映作品，屏幕上展示的一切“私密卧室”“擦泪瞬间”“私人软木板”皆为经过导演、分镜、作画团队精密设计的『被策展的亲密（Curated / Staged Intimacy）』；",
+        "严禁将 MV 中的私密美学误当作毫无中介的真实生活偷窥窗口，此模型所分析的是“文本如何象征性地协商公私边界”。"
+      ],
+      "evidence_tier": "B",
+      "explanatory_coverage_rubric": {
+        "note": "Analytical rubric (1=weak, 5=strong) reflecting textual explanatory scope.",
+        "opening_bedroom": 5,
+        "train_ascent": 2,
+        "sixteen_photos": 5,
+        "broken_tracks": 2,
+        "dawn_sprint_daylight_star": 2,
+        "finale_silent_corkboard": 5
+      },
+      "persona_vs_reality_firewall_note": "严格界定为“超可见性媒介语境下的公私空间符号政治”，承认商业 MV 中“私密性即建构”的反身前提。"
+    },
+    {
+      "model_id": "M08",
+      "category": "unexpected_eighth_path",
+      "name_zh": "意外第 8 路径：元诗学与“一首歌如何被写出来”的创作自生模型",
+      "name_en": "Meta-Poetic Autopoiesis: The MV as the Genesis of the Song Itself",
+      "core_proposition": "跳出前 7 种全部聚焦于“艺人人生心理传记”的阐释惯性，将整支 MV 颠覆性地读作一部『关于词曲创作如何突破语言无能与“自我影响焦虑”、最终写完《だって僕は》这首歌本身』的元诗学寓言！片中大量前 7 模型难以彻底消化的方法论异常（无封面 Demo、划改英文草稿、无尽 X 号废稿海、141.8 秒才写出第一个「僕」、200.2 秒才写出「星だから」），在此模型下瞬间严丝合缝地闭合。",
+      "key_theoretical_lenses": [
+        "Harold Bloom (Anxiety of Influence -> Anxiety of Self-Influence toward 'Stellar Stellar')",
+        "Meta-Poetics & Autopoiesis (Text narrating its own coming-into-being)",
+        "Phenomenology of Writing & Writer's Block"
+      ],
+      "strongest_textual_evidence": [
+        "破解异常 #1（00:25 手机播放器）：屏幕显示『无封面灰色音符图标的《だって僕は》』且进度条异常——它本质上是一首尚未定稿、尚未发行包装的创作中 Demo；",
+        "破解异常 #2（00:28 划改英文手稿）：为何全曲 0.00% 英文歌词，开篇却特意用金钢笔双线狠划英文句「Holding open...」「There were Too many...」？正因为那些被划掉的英文稿象征着试图炮制“体面洋气的漂亮话（綺麗事）”，最终被创作者亲手否决！",
+        "全片反复出现的“废稿建筑学”：00:05 书桌钢笔墨水瓶、00:31 深夜伏案疾书、00:45 倒卧在打满大叉的废稿地板、01:44–01:56 无边无际的废稿地板与贴满涂改便签的立柱，构成视觉比重极高的“写作苦旅”线；",
+        "语言生成时间轴铁证：第一人称「僕」被压抑整整 141.8 秒直至打破「月並みな正解」才在 L26 首次写出；标题谓语「星だから」被难产拖延整整 200.2 秒，直到创作者放弃「綺麗な言葉」、喊出最朴素无修饰的「ねえ 聞いてよ」才水到渠成诞生；",
+        "03:49 演职员表（全员共创署名 + 星形麦克风）不再只是片尾格式，而是这首历经难产终于写就的作品之正式落款；附论：残缺标题与全词零「君」同时使写就的作品化作向听众敞开的“开放省略号镜面（Listener-Projection Mirror）”。"
+      ],
+      "weaknesses_counterevidence_and_boundaries": [
+        "若极端化为“纯形式元写作寓言”，会过度抽空 P05（声带手术危机）、P07（团队牵手）、P13（银盾）、P16（武道馆）所承载的厚重真实生命史与情感重量；",
+        "最佳定位：M08 并非推翻 M01–M07，而是与它们构成『双螺旋耦合』——创作者之所以写不出《Stellar Stellar》的续篇，正是因为人生已跨越武道馆进入无轨境地；而作品最终得以写就，本身就是心理突围的完成形式。"
+      ],
+      "evidence_tier": "C",
+      "explanatory_coverage_rubric": {
+        "note": "Analytical rubric (1=weak, 5=strong) reflecting textual explanatory scope.",
+        "opening_bedroom": 5,
+        "train_ascent": 3,
+        "sixteen_photos": 3,
+        "broken_tracks": 4,
+        "dawn_sprint_daylight_star": 5,
+        "finale_silent_corkboard": 4
+      },
+      "persona_vs_reality_firewall_note": "聚焦 MV 文本内部“创作过程自我指涉”的元诗学结构（C 级），不声称星街すいせい与 TAKU INOUE 在现实填词会议中确实经历了英文草稿推翻。"
+    }
+  ],
+  "model_interaction_matrix": {
+    "synergistic_axes": [
+      {
+        "axis_name": "顶峰—有限性危机轴（M01 + M04）",
+        "models": ["M01", "M04"],
+        "mechanism": "武道馆达成后的目标真空（M01）与“终将迎来终结”的清醒认知（M04）在 02:14–02:44 叠加共振，共同制造出“断轨”的沉重危机感。"
+      },
+      {
+        "axis_name": "跨时代自我伦理轴（M02 + M06）",
+        "models": ["M02", "M06"],
+        "mechanism": "温柔接纳昔日狼狈自己（M02）是前提，不辜负 2018 拼命女孩同时不被其旧轨锁死（M06）是伦理升华，共同驱动衣装重构与语法「のに→けど」演变。"
+      },
+      {
+        "axis_name": "凝视—主权辩证轴（M03 + M07）",
+        "models": ["M03", "M07"],
+        "mechanism": "摆脱对外部凝视的依附（M03）使主体敢于在超可见性环境中划定私密边界（M07），表现为全词零「君」、白昼自发光与后字幕静默软木板。"
+      },
+      {
+        "axis_name": "媒介肉身—元创作双螺旋轴（M05 + M08）",
+        "models": ["M05", "M08"],
+        "mechanism": "虚拟不老皮囊与现实损耗的裂缝（M05）正是导致“漂亮话不够用”、迫使创作者划掉草稿重写新词（M08）的深层语言危机源头。"
+      }
+    ],
+    "dialectical_tensions": [
+      {
+        "tension_name": "内在自足（M03） vs 关系性舞台与公私互构（M07）",
+        "models": ["M03", "M07"],
+        "analysis": "M03 指向无需外部认证的内在发光，但「ねえ 聞いてよ」与终场中央 P17 荧光海证明，此主体依然以“被听见的关系性”为存在方式，两者在“平等独立后的相逢”中达成动态平衡。"
+      },
+      {
+        "tension_name": "终结清醒（M04） vs 新航道重启（M01 / M08）",
+        "models": ["M04", "M01", "M08"],
+        "analysis": "M04 敏锐捕捉终结与逝去感，但后 85 秒的奔跑与渐白表明，有限性并未导向悲观收束，而是转化为“正因有限，更要创造独一无二的新章”的创造力引擎。"
+      },
+      {
+        "tension_name": "反圣徒私密诚实（M02 / M07） vs 商业公映的“被策展亲密”（媒介反身限制）",
+        "models": ["M02", "M07"],
+        "analysis": "任何公开 MV 中的私密揭露皆经过美学编排；真正的艺术深度不在于假装毫无修饰，而在于通过“有度不透明”坦诚呈现可见与不可见的边界。"
+      }
+    ]
+  },
+  "comprehensive_synthetic_framework": {
+    "framework_name_zh": "螺旋羊皮纸时间观 × 四相主体转译模型",
+    "framework_name_en": "The Spiral Palimpsest Temporality & Four-Phase Subject-Translation Framework",
+    "core_insight": "《だって僕は》之所以超越普通艺人周年回顾 MV，在于它用 4 分钟完成了一次极为罕见的『时间—记忆—主体性』三重哲学反转：它把时间建构为可覆写的螺旋羊皮纸，把过去建构为包含“无摄影师的不可能写真”的平等物证档案，并让叙事主体亲手走下由旧梦想铺就的银河铁轨，在无路黑暗中以双脚踩出白昼原野，最终在补全自我宣言后又主动撤回开放未完句、在 7.14 秒绝对静默中退回日常墙面。",
+    "three_original_concepts_proposed": [
+      {
+        "concept_id": "OC1",
+        "name_zh": "螺旋羊皮纸时间观（Spiral Palimpsest Temporality）",
+        "definition": "同一物理原点（午后卧室/软木板）与同一残缺句式（「だって僕は」）在首尾复现，但通过地层覆写（空星图→16 历史写真→P17 覆盖旧巅峰）实现主体态度的不可逆跃迁，统合了线性推进与循环回望。"
+      },
+      {
+        "concept_id": "OC2",
+        "name_zh": "无摄影师的不可能写真与追认式自我见证（Photographerless Impossible Photographs & Retroactive Self-Witnessing）",
+        "definition": "将现实中无人持机拍摄的极度孤寂瞬间（P04 趴桌、P05 车内诊断、P06 对镜拭泪）赋予与万人演唱会同等的白边相纸物质形态，以成年自我的目光追认当年无人见证之痛的历史真实性。"
+      },
+      {
+        "concept_id": "OC3",
+        "name_zh": "从“乘坐预铺铁轨”到“踏空创世”的具身主权跃迁（Embodied Sovereignty: From Pre-Laid Conveyance to Footstep World-Genesis）",
+        "definition": "剖析脱离银河列车的存在主义必然性：摒弃隔着车窗、依赖既定轨道与黑夜掩护的机械匀速，以承担坠落与摔倒风险的肉身双脚在虚空中生成大地，实现从被动乘客到世界创生者的质变。"
+      }
+    ],
+    "four_phase_subject_translation_arc": [
+      {
+        "phase": 1,
+        "name_zh": "相位 I：原点悬置与轨道滞留（00:00–01:56）",
+        "integrates_models": ["M01", "M06", "M08"],
+        "dynamic": "在午后卧室与未定 Demo 的怪圈中回望空转与失语，乘着由卧室幻化而成的旧梦想列车在黑夜穿行，却隔窗失重、笑容僵硬。"
+      },
+      {
+        "phase": 2,
+        "name_zh": "相位 II：破防涌现、星盘接管与肉身收编（01:57–02:28）",
+        "integrates_models": ["M02", "M05", "M07"],
+        "dynamic": "列车扫屏击碎“漂亮话”，16 张包含不可能写真与亚文化根系的静态照片铺展历史刻度；经黄金星盘怀表主动接管后，正视武道馆巅峰之上的终结之问。"
+      },
+      {
+        "phase": 3,
+        "name_zh": "相位 III：断轨弃车、踏空生花与白昼自明（02:29–03:45）",
+        "integrates_models": ["M01", "M03", "M04", "M06", "M08"],
+        "dynamic": "直面旧轨尽头深渊，将杂糅情绪确认为“珍贵之物”，以「ねえ 聞いてよ」引爆自主星光，踏空生花、含笑奔跑（「転んだけど」），在白昼星环下完成 200 秒延迟的「だって僕は星だから」并立起天地光柱。"
+      },
+      {
+        "phase": 4,
+        "name_zh": "相位 IV：开放撤回、去神化着陆与静默留白（03:45–04:00）",
+        "integrates_models": ["M02", "M04", "M07", "M08"],
+        "dynamic": "演职员表重回未完句「だって僕は」，未解决 D♭maj7 衰减归零，全片唯一叠化退回暖阳软木板，在 7.14 秒绝对静默与渐白中把日常主权归还给私人凝视与未定义的未来。"
+      }
+    ]
+  }
+}

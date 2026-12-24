@@ -1,0 +1,5754 @@
+{
+  "metadata": {
+    "research_group": "Group G — Vocal Micro-Acoustics & Music Production Deep-Dive",
+    "track": "だって僕は / 星街すいせい (YouTube ID: vPuFd6XJcM4)",
+    "audio_file": "research/audio/original_24bit.wav",
+    "sample_rate_hz": 44100,
+    "duration_s": 240.4426,
+    "official_tier1_production_credits": {
+      "source": "research/phase2/data/youtube_official_meta.json (Official YouTube vPuFd6XJcM4 Description — S-tier primary source)",
+      "vocal": "Hoshimachi Suisei",
+      "guitar_bass": "TAKU INOUE",
+      "drums": "BOBO",
+      "piano": "Hironao Nagayama",
+      "flute": "Junichiro Taku (official YouTube credit; Piccolo noted on Apple Music secondary credit)",
+      "strings": "Honoka Sato (Violin), Mei Mishina (Viola), Masao Watanabe (Cello)",
+      "brass_and_sax_corrected": "Tatsuhiko Yoshizawa (Trumpet), Rintaro Saito (Trumpet), Amane Takai (Trombone), Kazuya Hashimoto (Alto Saxophone — corrects Phase I Tenor Saxophone error & resolves secondary '斎藤葵' misprint)",
+      "recording_studio": "Aobadai studio (corroborates A4 ≈ 441.27 Hz Tokyo studio piano tuning standard)",
+      "recording_engineers": "Minori Ishikawa (Recording Engineer), Momone Watanabe (Assistant Engineer)",
+      "mixing_engineer": "Ayaka Toki (BLOCKPARTY LLC.)",
+      "mastering_engineer": "Tsubasa Yamazaki (Flugel Mastering)",
+      "official_public_instrumental": "https://piapro.jp/t/m4r_ (noted as official reference; NOT downloaded or used in local DSP)"
+    },
+    "source_codec_limitation": "Decoded lossless 24-bit PCM from official YouTube 128 kbps AAC-LC stream (brickwall low-pass at ~15.75 kHz). All micro-acoustic metrics are strictly bounded below 8.0 kHz (<= 6.0 kHz for breathiness/HNR).",
+    "stem_limitation": "NO isolated acapella stem available. Center-focused vocal proxy |C|=max(0,|M|-0.9|S|) + HPSS reduces stereo accompaniment and center percussive transients, but center-panned piano, bass, brass, and backing harmonies remain a quantified residual interference in dense sections.",
+    "cross_era_audio_inventory_check": "Checked workspace and [local-workspace-ref] ONLY 'だって僕は' (vPuFd6XJcM4) exists locally. Zero other Suisei tracks exist locally; therefore cross-era comparison is strictly qualitative musicological/literature-based with zero fabricated DSP figures for external tracks.",
+    "clinical_boundary": "Zero medical/laryngological diagnosis. All findings pertain strictly to acoustic signal parameters, vocal strategies, and public documented interviews."
+  },
+  "phase1_independent_audits": {
+    "audit_1_coda_204p9s_C5_H2_plus16p04dB": {
+      "phase1_claim": "At 204.9s (C5, '星だから'), H2 (1046.5 Hz) is +16.04 dB above H1 (523.2 Hz) and H3 is +13.74 dB above H1.",
+      "verdict": "PARTIALLY_CONFIRMED_AND_REFINED (Genuine F1:2f0 vocal belt mechanism proven via r=0.996 vibrato phase-lock, but +16.04 dB is an upper-tail straight-tone snapshot peak; full-sustain band-integrated H2-H1 is +11.40 dB [IQR +7.63 to +13.64 dB], and H1 suffers heavier band contamination than H2!).",
+      "sustain_204p4_207p15_bands_db": {
+        "1": {
+          "M": {
+            "median": 39.58,
+            "iqr": [
+              37.39,
+              41.29
+            ]
+          },
+          "S": {
+            "median": 30.43,
+            "iqr": [
+              27.57,
+              33.75
+            ]
+          },
+          "C": {
+            "median": 35.72,
+            "iqr": [
+              32.05,
+              38.42
+            ]
+          }
+        },
+        "2": {
+          "M": {
+            "median": 51.84,
+            "iqr": [
+              50.23,
+              53.61
+            ]
+          },
+          "S": {
+            "median": 36.16,
+            "iqr": [
+              33.04,
+              38.62
+            ]
+          },
+          "C": {
+            "median": 50.44,
+            "iqr": [
+              48.6,
+              52.85
+            ]
+          }
+        },
+        "3": {
+          "M": {
+            "median": 55.05,
+            "iqr": [
+              54.02,
+              55.92
+            ]
+          },
+          "S": {
+            "median": 39.47,
+            "iqr": [
+              37.07,
+              41.5
+            ]
+          },
+          "C": {
+            "median": 53.78,
+            "iqr": [
+              52.43,
+              54.98
+            ]
+          }
+        }
+      },
+      "control_band_only_207p6_210p4_bands_db": {
+        "1": {
+          "M": {
+            "median": 35.03,
+            "iqr": [
+              30.93,
+              38.38
+            ]
+          },
+          "S": {
+            "median": 32.93,
+            "iqr": [
+              29.74,
+              36.46
+            ]
+          },
+          "C": {
+            "median": 25.68,
+            "iqr": [
+              16.03,
+              31.82
+            ]
+          }
+        },
+        "2": {
+          "M": {
+            "median": 34.23,
+            "iqr": [
+              31.39,
+              37.51
+            ]
+          },
+          "S": {
+            "median": 35.06,
+            "iqr": [
+              31.91,
+              37.18
+            ]
+          },
+          "C": {
+            "median": 24.86,
+            "iqr": [
+              18.68,
+              30.41
+            ]
+          }
+        },
+        "3": {
+          "M": {
+            "median": 35.6,
+            "iqr": [
+              33.71,
+              37.76
+            ]
+          },
+          "S": {
+            "median": 34.46,
+            "iqr": [
+              32.48,
+              36.81
+            ]
+          },
+          "C": {
+            "median": 27.18,
+            "iqr": [
+              22.3,
+              31.87
+            ]
+          }
+        }
+      },
+      "control_sparse_C5_kiiteyo_171p15_172p35_bands_db": {
+        "1": {
+          "M": {
+            "median": 40.16,
+            "iqr": [
+              37.33,
+              42.5
+            ]
+          },
+          "S": {
+            "median": 36.64,
+            "iqr": [
+              33.91,
+              38.44
+            ]
+          },
+          "C": {
+            "median": 34.0,
+            "iqr": [
+              27.11,
+              36.79
+            ]
+          }
+        },
+        "2": {
+          "M": {
+            "median": 50.18,
+            "iqr": [
+              49.18,
+              51.05
+            ]
+          },
+          "S": {
+            "median": 34.96,
+            "iqr": [
+              32.6,
+              36.51
+            ]
+          },
+          "C": {
+            "median": 48.6,
+            "iqr": [
+              47.25,
+              49.91
+            ]
+          }
+        },
+        "3": {
+          "M": {
+            "median": 58.56,
+            "iqr": [
+              58.04,
+              59.03
+            ]
+          },
+          "S": {
+            "median": 42.07,
+            "iqr": [
+              39.92,
+              43.76
+            ]
+          },
+          "C": {
+            "median": 57.4,
+            "iqr": [
+              56.71,
+              57.91
+            ]
+          }
+        }
+      },
+      "estimated_band_energy_share_during_sustain_pct": {
+        "H1_523Hz_band_share_pct": 35.1,
+        "H2_1047Hz_band_share_pct": 1.7,
+        "H3_1570Hz_band_share_pct": 1.1
+      },
+      "vibrato_coherence_proof": {
+        "coda_C5_r_H2_vs_H3": 0.996,
+        "coda_C5_r_H1_vs_H2": 0.075,
+        "kiiteyo_C5_r_H2_vs_H3": 0.599,
+        "physical_interpretation": "Because H2 (1047 Hz) and H3 (1570 Hz) co-modulate with r=0.996 across a +-30-cent vibrato while Side-Mid is -17.1 dB, stationary piano and non-synchronized brass cannot account for the dominant H2/H3 ridge. Counter-intuitively, H1 (523 Hz) is the MORE heavily contaminated component (r(H1,H2)=0.173, Side-Mid=-9.3 dB) because vocal F0 energy sits 11-14 dB below H2/H3, allowing center-panned accompaniment + lower backing harmonies to inflate H1 and occasionally compress H2-H1 downward!"
+      },
+      "refined_true_vocal_H2_minus_H1_estimate_db": {
+        "point_estimate": 12.5,
+        "confidence_interval_95": [
+          9.0,
+          15.5
+        ],
+        "grade": "A"
+      }
+    },
+    "audit_2_highest_note_F5_135p85s": {
+      "phase1_claim": "Verified highest note (brief): F5 (698.5 Hz, hiF) @ 135.85s in Bridge B ('終わりをいつか迎えるなら').",
+      "verdict": "REFUTED_AT_135p85s_RELOCATED_TO_L13_AND_L37 (At 135.64-136.00s, Suisei is completely silent during the breath rest between L24 '迎えるなら' [ends ~135.4s] and L25 '月並みな' [starts 136.12s]; the flat 699.8 Hz peak is an orchestral string/brass F5 sustain! However, Suisei DOES hit true brief melodic F5 [696-698 Hz, ~0.10-0.15s] twice on '幾度も' ['ど' syllable] at 77.85s [Chorus 1] and 189.65s [Final Chorus], plus a 70ms non-melodic upward cry-flip to F5/F#5 [716->759 Hz] at 149.42-149.45s releasing the Bridge Eb5 belt.)",
+      "true_melodic_F5_occurrences": [
+        {
+          "time_s": 77.85,
+          "line_id": 13,
+          "lyric": "幾度も（ど）",
+          "freq_hz": 696.0,
+          "H1_db": 46.3,
+          "f_half_db": -240.0,
+          "confidence": "A"
+        },
+        {
+          "time_s": 189.65,
+          "line_id": 37,
+          "lyric": "幾度も（ど）",
+          "freq_hz": 698.0,
+          "H1_db": 45.4,
+          "f_half_db": 2.4,
+          "confidence": "A"
+        }
+      ],
+      "non_melodic_cutoff_flip": {
+        "time_s": 149.42,
+        "line_id": 26,
+        "lyric": "答えを——（語尾しゃくり抜き）",
+        "freq_hz_peak": 759.0,
+        "duration_ms": 70,
+        "Side_minus_Mid_db": -41.0,
+        "confidence": "A"
+      }
+    },
+    "audit_3_lowest_note_G3_58p75s": {
+      "phase1_claim": "Verified lowest note: G3 (196.0 Hz) @ 58.75s ('もう少しで 夜'); core floor Ab3 (207.7 Hz).",
+      "verdict": "CONFIRMED_WITH_PRECISION (Ear + 5ms STFT confirms a genuine ~0.25s lower-neighbor vocal inflection dipping to 193.8-199.2 Hz [G3, S-M = -21 to -27 dB] at 58.70-58.90s on '夜', before settling onto the true sustained chest floor Ab3 [207-210 Hz, 59.00-59.35s]. Also corrects L08 onset from Phase I's 56.3s to audited 55.60s.)"
+    },
+    "audit_4_chorus_Eb5_syllable_alignment": {
+      "phase1_claim": "Chorus 1 lyric note claims belted peak Eb5 falls on 'のに' (L13).",
+      "verdict": "CORRECTED (In both L13 Chorus 1 [77.6-78.05s] and L37 Final Chorus [189.45-189.85s], the Eb5->F5->Eb5 peak lands on the opening word '幾度も', whereas the closing particles 'のに' [79.8-80.5s] and 'けど' [191.6-192.4s] sustain Db5->C5.)"
+    }
+  },
+  "lines_micro_acoustics": [
+    {
+      "line_id": 1,
+      "section_id": "S03",
+      "section_name": "Verse 1",
+      "jp_text": "始まりはそうだ こんな午後で",
+      "is_non_lexical": false,
+      "mora_count": 14,
+      "phase1_window_s": [
+        18.5,
+        22.3
+      ],
+      "audited_window_s": [
+        18.5,
+        22.3
+      ],
+      "duration_s": 3.8,
+      "mora_per_sec": 3.68,
+      "texture_regime": "Moderate_Groove_or_Exposed_Build",
+      "accompaniment_contamination_risk": "Moderate",
+      "vocal_layering": "single_dry_intimate",
+      "confidence_grades": {
+        "pitch": "A",
+        "loudness_ratio": "A",
+        "breathiness_hnr": "B",
+        "consonant_attack": "B"
+      },
+      "dynamics_and_interplay": {
+        "mix_rms_db": -11.07,
+        "mid_rms_db": -11.44,
+        "side_rms_db": -22.0,
+        "mid_vocal_band_db": -16.9,
+        "center_vocal_band_db": -18.42,
+        "low_accomp_lt250hz_db": -13.87,
+        "vocal_to_accomp_ratio_db": -5.17,
+        "stereo_width_vocal_band": 0.418,
+        "lr_corr_vocal_band": 0.716,
+        "line_dynamic_range_db": 13.0
+      },
+      "pitch_and_register": {
+        "voiced_ratio": 0.576,
+        "f0_min_hz": 205.9,
+        "f0_p10_hz": 207.7,
+        "f0_median_hz": 252.7,
+        "f0_median_note": "B3+40",
+        "f0_p90_hz": 636.8,
+        "f0_max_hz": 700.4,
+        "f0_max_note": "F5+5",
+        "pitch_range_semitones": 21.2,
+        "max_continuous_sustain_s": 0.33,
+        "register_pct": {
+          "chest_lt_Ab4": 83.8,
+          "mid_mix_Ab4_to_Db5": 0.0,
+          "high_belt_gt_Db5": 16.2
+        }
+      },
+      "breathiness_and_timbre": {
+        "hnr_comb_median_db": 21.76,
+        "h1_minus_h2_median_db": 7.53,
+        "hf_breath_noise_ratio_db": -28.53,
+        "singer_formant_ring_db": -25.87,
+        "spectral_tilt_db_per_oct": -4.33
+      },
+      "articulation": {
+        "hf_attack_slope_max_db_per_20ms": 19.77,
+        "hf_attack_slope_top3_mean_db_per_20ms": 18.71,
+        "hf_transient_crest_db": 11.93
+      },
+      "semantics": {
+        "category": "scene_framing",
+        "is_vulnerable_or_plea": false,
+        "rationale": "Retrospective afternoon origin"
+      },
+      "exertion_index": {
+        "aei_score": -0.444,
+        "rank_of_42": 29,
+        "components_z": {
+          "z_pitch_p90": 0.95,
+          "z_center_loudness": -0.97,
+          "z_sustain_duration": -0.33,
+          "z_singer_formant_ring": -1.86
+        }
+      }
+    },
+    {
+      "line_id": 2,
+      "section_id": "S03",
+      "section_name": "Verse 1",
+      "jp_text": "少し寒かったな 震えていたんだっけ",
+      "is_non_lexical": false,
+      "mora_count": 19,
+      "phase1_window_s": [
+        22.8,
+        27.6
+      ],
+      "audited_window_s": [
+        22.8,
+        27.6
+      ],
+      "duration_s": 4.8,
+      "mora_per_sec": 3.96,
+      "texture_regime": "Moderate_Groove_or_Exposed_Build",
+      "accompaniment_contamination_risk": "Moderate",
+      "vocal_layering": "single_dry_intimate",
+      "confidence_grades": {
+        "pitch": "A",
+        "loudness_ratio": "A",
+        "breathiness_hnr": "B",
+        "consonant_attack": "B"
+      },
+      "dynamics_and_interplay": {
+        "mix_rms_db": -11.88,
+        "mid_rms_db": -12.25,
+        "side_rms_db": -22.7,
+        "mid_vocal_band_db": -18.7,
+        "center_vocal_band_db": -20.8,
+        "low_accomp_lt250hz_db": -14.89,
+        "vocal_to_accomp_ratio_db": -6.57,
+        "stereo_width_vocal_band": 0.486,
+        "lr_corr_vocal_band": 0.643,
+        "line_dynamic_range_db": 12.29
+      },
+      "pitch_and_register": {
+        "voiced_ratio": 0.64,
+        "f0_min_hz": 204.1,
+        "f0_p10_hz": 212.5,
+        "f0_median_hz": 245.5,
+        "f0_median_note": "B3-10",
+        "f0_p90_hz": 311.1,
+        "f0_max_hz": 316.6,
+        "f0_max_note": "D♯4+30",
+        "pitch_range_semitones": 7.6,
+        "max_continuous_sustain_s": 0.39,
+        "register_pct": {
+          "chest_lt_Ab4": 100.0,
+          "mid_mix_Ab4_to_Db5": 0.0,
+          "high_belt_gt_Db5": 0.0
+        }
+      },
+      "breathiness_and_timbre": {
+        "hnr_comb_median_db": 23.44,
+        "h1_minus_h2_median_db": 8.11,
+        "hf_breath_noise_ratio_db": -25.66,
+        "singer_formant_ring_db": -21.49,
+        "spectral_tilt_db_per_oct": -3.52
+      },
+      "articulation": {
+        "hf_attack_slope_max_db_per_20ms": 19.86,
+        "hf_attack_slope_top3_mean_db_per_20ms": 18.63,
+        "hf_transient_crest_db": 15.28
+      },
+      "semantics": {
+        "category": "vulnerability_doubt",
+        "is_vulnerable_or_plea": true,
+        "rationale": "Coldness & trembling memory"
+      },
+      "exertion_index": {
+        "aei_score": -1.25,
+        "rank_of_42": 41,
+        "components_z": {
+          "z_pitch_p90": -1.74,
+          "z_center_loudness": -1.7,
+          "z_sustain_duration": -0.23,
+          "z_singer_formant_ring": -0.87
+        }
+      }
+    },
+    {
+      "line_id": 3,
+      "section_id": "S03",
+      "section_name": "Verse 1",
+      "jp_text": "訳もなく信じてた未来に空回って",
+      "is_non_lexical": false,
+      "mora_count": 20,
+      "phase1_window_s": [
+        28.0,
+        33.0
+      ],
+      "audited_window_s": [
+        28.0,
+        33.0
+      ],
+      "duration_s": 5.0,
+      "mora_per_sec": 4.0,
+      "texture_regime": "Moderate_Groove_or_Exposed_Build",
+      "accompaniment_contamination_risk": "Moderate",
+      "vocal_layering": "single_dry_intimate",
+      "confidence_grades": {
+        "pitch": "A",
+        "loudness_ratio": "A",
+        "breathiness_hnr": "B",
+        "consonant_attack": "B"
+      },
+      "dynamics_and_interplay": {
+        "mix_rms_db": -10.89,
+        "mid_rms_db": -11.2,
+        "side_rms_db": -22.48,
+        "mid_vocal_band_db": -15.75,
+        "center_vocal_band_db": -17.26,
+        "low_accomp_lt250hz_db": -14.44,
+        "vocal_to_accomp_ratio_db": -3.45,
+        "stereo_width_vocal_band": 0.386,
+        "lr_corr_vocal_band": 0.745,
+        "line_dynamic_range_db": 10.19
+      },
+      "pitch_and_register": {
+        "voiced_ratio": 0.704,
+        "f0_min_hz": 208.9,
+        "f0_p10_hz": 211.3,
+        "f0_median_hz": 277.2,
+        "f0_median_note": "C♯4+0",
+        "f0_p90_hz": 394.3,
+        "f0_max_hz": 417.7,
+        "f0_max_note": "G♯4+10",
+        "pitch_range_semitones": 12.0,
+        "max_continuous_sustain_s": 0.41,
+        "register_pct": {
+          "chest_lt_Ab4": 97.0,
+          "mid_mix_Ab4_to_Db5": 3.0,
+          "high_belt_gt_Db5": 0.0
+        }
+      },
+      "breathiness_and_timbre": {
+        "hnr_comb_median_db": 19.82,
+        "h1_minus_h2_median_db": 4.72,
+        "hf_breath_noise_ratio_db": -22.13,
+        "singer_formant_ring_db": -18.26,
+        "spectral_tilt_db_per_oct": -3.82
+      },
+      "articulation": {
+        "hf_attack_slope_max_db_per_20ms": 15.06,
+        "hf_attack_slope_top3_mean_db_per_20ms": 13.91,
+        "hf_transient_crest_db": 14.46
+      },
+      "semantics": {
+        "category": "vulnerability_doubt",
+        "is_vulnerable_or_plea": true,
+        "rationale": "Spinning wheels against blind hope"
+      },
+      "exertion_index": {
+        "aei_score": -0.503,
+        "rank_of_42": 32,
+        "components_z": {
+          "z_pitch_p90": -0.85,
+          "z_center_loudness": -0.61,
+          "z_sustain_duration": -0.19,
+          "z_singer_formant_ring": -0.13
+        }
+      }
+    },
+    {
+      "line_id": 4,
+      "section_id": "S03",
+      "section_name": "Verse 1",
+      "jp_text": "塞ぎこんで立ち止まりそうだったな",
+      "is_non_lexical": false,
+      "mora_count": 17,
+      "phase1_window_s": [
+        33.4,
+        39.2
+      ],
+      "audited_window_s": [
+        33.4,
+        39.2
+      ],
+      "duration_s": 5.8,
+      "mora_per_sec": 2.93,
+      "texture_regime": "Moderate_Groove_or_Exposed_Build",
+      "accompaniment_contamination_risk": "Moderate",
+      "vocal_layering": "single_dry_intimate",
+      "confidence_grades": {
+        "pitch": "A",
+        "loudness_ratio": "A",
+        "breathiness_hnr": "B",
+        "consonant_attack": "B"
+      },
+      "dynamics_and_interplay": {
+        "mix_rms_db": -10.92,
+        "mid_rms_db": -11.22,
+        "side_rms_db": -22.76,
+        "mid_vocal_band_db": -17.8,
+        "center_vocal_band_db": -19.83,
+        "low_accomp_lt250hz_db": -13.25,
+        "vocal_to_accomp_ratio_db": -7.05,
+        "stereo_width_vocal_band": 0.482,
+        "lr_corr_vocal_band": 0.629,
+        "line_dynamic_range_db": 10.34
+      },
+      "pitch_and_register": {
+        "voiced_ratio": 0.349,
+        "f0_min_hz": 188.2,
+        "f0_p10_hz": 208.9,
+        "f0_median_hz": 238.5,
+        "f0_median_note": "A♯3+40",
+        "f0_p90_hz": 341.7,
+        "f0_max_hz": 349.2,
+        "f0_max_note": "F4+0",
+        "pitch_range_semitones": 10.7,
+        "max_continuous_sustain_s": 0.46,
+        "register_pct": {
+          "chest_lt_Ab4": 100.0,
+          "mid_mix_Ab4_to_Db5": 0.0,
+          "high_belt_gt_Db5": 0.0
+        }
+      },
+      "breathiness_and_timbre": {
+        "hnr_comb_median_db": 18.47,
+        "h1_minus_h2_median_db": 4.85,
+        "hf_breath_noise_ratio_db": -23.09,
+        "singer_formant_ring_db": -20.65,
+        "spectral_tilt_db_per_oct": -3.85
+      },
+      "articulation": {
+        "hf_attack_slope_max_db_per_20ms": 17.22,
+        "hf_attack_slope_top3_mean_db_per_20ms": 15.56,
+        "hf_transient_crest_db": 9.84
+      },
+      "semantics": {
+        "category": "vulnerability_doubt",
+        "is_vulnerable_or_plea": true,
+        "rationale": "Closing off, nearly stopping"
+      },
+      "exertion_index": {
+        "aei_score": -0.994,
+        "rank_of_42": 37,
+        "components_z": {
+          "z_pitch_p90": -1.39,
+          "z_center_loudness": -1.4,
+          "z_sustain_duration": -0.11,
+          "z_singer_formant_ring": -0.67
+        }
+      }
+    },
+    {
+      "line_id": 5,
+      "section_id": "S04",
+      "section_name": "Pre-Chorus 1",
+      "jp_text": "街の外れ 滲んだ夕暮れ",
+      "is_non_lexical": false,
+      "mora_count": 14,
+      "phase1_window_s": [
+        40.0,
+        44.3
+      ],
+      "audited_window_s": [
+        40.0,
+        44.3
+      ],
+      "duration_s": 4.3,
+      "mora_per_sec": 3.26,
+      "texture_regime": "Moderate_Groove_or_Exposed_Build",
+      "accompaniment_contamination_risk": "Moderate",
+      "vocal_layering": "single_warm_reverb",
+      "confidence_grades": {
+        "pitch": "A",
+        "loudness_ratio": "A",
+        "breathiness_hnr": "B",
+        "consonant_attack": "B"
+      },
+      "dynamics_and_interplay": {
+        "mix_rms_db": -12.28,
+        "mid_rms_db": -12.86,
+        "side_rms_db": -21.35,
+        "mid_vocal_band_db": -17.95,
+        "center_vocal_band_db": -19.62,
+        "low_accomp_lt250hz_db": -16.99,
+        "vocal_to_accomp_ratio_db": -3.98,
+        "stereo_width_vocal_band": 0.474,
+        "lr_corr_vocal_band": 0.636,
+        "line_dynamic_range_db": 6.34
+      },
+      "pitch_and_register": {
+        "voiced_ratio": 0.711,
+        "f0_min_hz": 197.7,
+        "f0_p10_hz": 205.3,
+        "f0_median_hz": 233.1,
+        "f0_median_note": "A♯3+0",
+        "f0_p90_hz": 315.5,
+        "f0_max_hz": 349.2,
+        "f0_max_note": "F4+0",
+        "pitch_range_semitones": 9.85,
+        "max_continuous_sustain_s": 0.42,
+        "register_pct": {
+          "chest_lt_Ab4": 100.0,
+          "mid_mix_Ab4_to_Db5": 0.0,
+          "high_belt_gt_Db5": 0.0
+        }
+      },
+      "breathiness_and_timbre": {
+        "hnr_comb_median_db": 24.74,
+        "h1_minus_h2_median_db": 8.43,
+        "hf_breath_noise_ratio_db": -30.7,
+        "singer_formant_ring_db": -18.5,
+        "spectral_tilt_db_per_oct": -4.05
+      },
+      "articulation": {
+        "hf_attack_slope_max_db_per_20ms": 12.93,
+        "hf_attack_slope_top3_mean_db_per_20ms": 10.63,
+        "hf_transient_crest_db": 11.72
+      },
+      "semantics": {
+        "category": "scene_framing",
+        "is_vulnerable_or_plea": false,
+        "rationale": "Blurred twilight on city edge"
+      },
+      "exertion_index": {
+        "aei_score": -0.979,
+        "rank_of_42": 36,
+        "components_z": {
+          "z_pitch_p90": -1.69,
+          "z_center_loudness": -1.34,
+          "z_sustain_duration": -0.18,
+          "z_singer_formant_ring": -0.18
+        }
+      }
+    },
+    {
+      "line_id": 6,
+      "section_id": "S04",
+      "section_name": "Pre-Chorus 1",
+      "jp_text": "一人きりで 歌を歌ってた",
+      "is_non_lexical": false,
+      "mora_count": 14,
+      "phase1_window_s": [
+        44.6,
+        49.2
+      ],
+      "audited_window_s": [
+        44.6,
+        49.2
+      ],
+      "duration_s": 4.6,
+      "mora_per_sec": 3.04,
+      "texture_regime": "Moderate_Groove_or_Exposed_Build",
+      "accompaniment_contamination_risk": "Moderate",
+      "vocal_layering": "single_warm_reverb",
+      "confidence_grades": {
+        "pitch": "A",
+        "loudness_ratio": "A",
+        "breathiness_hnr": "B",
+        "consonant_attack": "B"
+      },
+      "dynamics_and_interplay": {
+        "mix_rms_db": -12.72,
+        "mid_rms_db": -13.19,
+        "side_rms_db": -22.61,
+        "mid_vocal_band_db": -16.7,
+        "center_vocal_band_db": -17.99,
+        "low_accomp_lt250hz_db": -18.21,
+        "vocal_to_accomp_ratio_db": -1.13,
+        "stereo_width_vocal_band": 0.38,
+        "lr_corr_vocal_band": 0.749,
+        "line_dynamic_range_db": 6.64
+      },
+      "pitch_and_register": {
+        "voiced_ratio": 0.552,
+        "f0_min_hz": 194.9,
+        "f0_p10_hz": 196.0,
+        "f0_median_hz": 211.3,
+        "f0_median_note": "G♯3+30",
+        "f0_p90_hz": 315.3,
+        "f0_max_hz": 339.3,
+        "f0_max_note": "F4-50",
+        "pitch_range_semitones": 9.6,
+        "max_continuous_sustain_s": 0.36,
+        "register_pct": {
+          "chest_lt_Ab4": 100.0,
+          "mid_mix_Ab4_to_Db5": 0.0,
+          "high_belt_gt_Db5": 0.0
+        }
+      },
+      "breathiness_and_timbre": {
+        "hnr_comb_median_db": 20.79,
+        "h1_minus_h2_median_db": 3.34,
+        "hf_breath_noise_ratio_db": -24.81,
+        "singer_formant_ring_db": -16.86,
+        "spectral_tilt_db_per_oct": -3.31
+      },
+      "articulation": {
+        "hf_attack_slope_max_db_per_20ms": 19.77,
+        "hf_attack_slope_top3_mean_db_per_20ms": 17.79,
+        "hf_transient_crest_db": 17.83
+      },
+      "semantics": {
+        "category": "vulnerability_doubt",
+        "is_vulnerable_or_plea": true,
+        "rationale": "Singing all alone"
+      },
+      "exertion_index": {
+        "aei_score": -0.774,
+        "rank_of_42": 34,
+        "components_z": {
+          "z_pitch_p90": -1.69,
+          "z_center_loudness": -0.83,
+          "z_sustain_duration": -0.28,
+          "z_singer_formant_ring": 0.19
+        }
+      }
+    },
+    {
+      "line_id": 7,
+      "section_id": "S04",
+      "section_name": "Pre-Chorus 1",
+      "jp_text": "星がひとつ頬を濡らした",
+      "is_non_lexical": false,
+      "mora_count": 13,
+      "phase1_window_s": [
+        49.8,
+        54.8
+      ],
+      "audited_window_s": [
+        49.8,
+        54.8
+      ],
+      "duration_s": 5.0,
+      "mora_per_sec": 2.6,
+      "texture_regime": "Moderate_Groove_or_Exposed_Build",
+      "accompaniment_contamination_risk": "Moderate",
+      "vocal_layering": "single_plus_subtle_tail_swell",
+      "confidence_grades": {
+        "pitch": "A",
+        "loudness_ratio": "A",
+        "breathiness_hnr": "B",
+        "consonant_attack": "B"
+      },
+      "dynamics_and_interplay": {
+        "mix_rms_db": -9.23,
+        "mid_rms_db": -9.51,
+        "side_rms_db": -21.29,
+        "mid_vocal_band_db": -13.85,
+        "center_vocal_band_db": -15.1,
+        "low_accomp_lt250hz_db": -12.34,
+        "vocal_to_accomp_ratio_db": -3.28,
+        "stereo_width_vocal_band": 0.344,
+        "lr_corr_vocal_band": 0.788,
+        "line_dynamic_range_db": 8.34
+      },
+      "pitch_and_register": {
+        "voiced_ratio": 0.363,
+        "f0_min_hz": 305.8,
+        "f0_p10_hz": 312.9,
+        "f0_median_hz": 485.4,
+        "f0_median_note": "B4-30",
+        "f0_p90_hz": 560.8,
+        "f0_max_hz": 617.8,
+        "f0_max_note": "D♯5-12",
+        "pitch_range_semitones": 12.18,
+        "max_continuous_sustain_s": 0.58,
+        "register_pct": {
+          "chest_lt_Ab4": 29.4,
+          "mid_mix_Ab4_to_Db5": 52.7,
+          "high_belt_gt_Db5": 17.9
+        }
+      },
+      "breathiness_and_timbre": {
+        "hnr_comb_median_db": 22.15,
+        "h1_minus_h2_median_db": 0.66,
+        "hf_breath_noise_ratio_db": -27.78,
+        "singer_formant_ring_db": -22.89,
+        "spectral_tilt_db_per_oct": -3.46
+      },
+      "articulation": {
+        "hf_attack_slope_max_db_per_20ms": 17.34,
+        "hf_attack_slope_top3_mean_db_per_20ms": 15.31,
+        "hf_transient_crest_db": 9.68
+      },
+      "semantics": {
+        "category": "vulnerability_doubt",
+        "is_vulnerable_or_plea": true,
+        "rationale": "A star wets the cheek (teardrop)"
+      },
+      "exertion_index": {
+        "aei_score": -0.062,
+        "rank_of_42": 25,
+        "components_z": {
+          "z_pitch_p90": 0.47,
+          "z_center_loudness": 0.06,
+          "z_sustain_duration": 0.09,
+          "z_singer_formant_ring": -1.18
+        }
+      }
+    },
+    {
+      "line_id": 8,
+      "section_id": "S04",
+      "section_name": "Pre-Chorus 1",
+      "jp_text": "もう少しで夜",
+      "is_non_lexical": false,
+      "mora_count": 8,
+      "phase1_window_s": [
+        56.3,
+        58.6
+      ],
+      "audited_window_s": [
+        55.6,
+        59.35
+      ],
+      "duration_s": 3.75,
+      "mora_per_sec": 2.13,
+      "texture_regime": "Sparse/Exposed",
+      "accompaniment_contamination_risk": "Low",
+      "vocal_layering": "single_exposed_bare",
+      "confidence_grades": {
+        "pitch": "A",
+        "loudness_ratio": "A",
+        "breathiness_hnr": "A",
+        "consonant_attack": "A"
+      },
+      "dynamics_and_interplay": {
+        "mix_rms_db": -13.8,
+        "mid_rms_db": -14.18,
+        "side_rms_db": -24.67,
+        "mid_vocal_band_db": -19.35,
+        "center_vocal_band_db": -21.1,
+        "low_accomp_lt250hz_db": -17.29,
+        "vocal_to_accomp_ratio_db": -4.53,
+        "stereo_width_vocal_band": 0.444,
+        "lr_corr_vocal_band": 0.671,
+        "line_dynamic_range_db": 13.24
+      },
+      "pitch_and_register": {
+        "voiced_ratio": 0.782,
+        "f0_min_hz": 197.2,
+        "f0_p10_hz": 206.5,
+        "f0_median_hz": 212.5,
+        "f0_median_note": "G♯3+40",
+        "f0_p90_hz": 294.7,
+        "f0_max_hz": 314.7,
+        "f0_max_note": "D♯4+20",
+        "pitch_range_semitones": 8.09,
+        "max_continuous_sustain_s": 0.55,
+        "register_pct": {
+          "chest_lt_Ab4": 100.0,
+          "mid_mix_Ab4_to_Db5": 0.0,
+          "high_belt_gt_Db5": 0.0
+        }
+      },
+      "breathiness_and_timbre": {
+        "hnr_comb_median_db": 26.87,
+        "h1_minus_h2_median_db": 14.9,
+        "hf_breath_noise_ratio_db": -33.98,
+        "singer_formant_ring_db": -17.39,
+        "spectral_tilt_db_per_oct": -3.06
+      },
+      "articulation": {
+        "hf_attack_slope_max_db_per_20ms": 10.98,
+        "hf_attack_slope_top3_mean_db_per_20ms": 8.7,
+        "hf_transient_crest_db": 21.46
+      },
+      "semantics": {
+        "category": "scene_framing",
+        "is_vulnerable_or_plea": false,
+        "rationale": "Threshold of nightfall"
+      },
+      "exertion_index": {
+        "aei_score": -1.1,
+        "rank_of_42": 38,
+        "components_z": {
+          "z_pitch_p90": -1.94,
+          "z_center_loudness": -1.79,
+          "z_sustain_duration": 0.04,
+          "z_singer_formant_ring": 0.07
+        }
+      }
+    },
+    {
+      "line_id": 9,
+      "section_id": "S05",
+      "section_name": "Chorus 1",
+      "jp_text": "何千と光っていたって",
+      "is_non_lexical": false,
+      "mora_count": 13,
+      "phase1_window_s": [
+        61.1,
+        63.8
+      ],
+      "audited_window_s": [
+        61.1,
+        63.8
+      ],
+      "duration_s": 2.7,
+      "mora_per_sec": 4.81,
+      "texture_regime": "Dense_FullBand_Wall",
+      "accompaniment_contamination_risk": "High",
+      "vocal_layering": "lead_plus_tight_ambient_support",
+      "confidence_grades": {
+        "pitch": "A",
+        "loudness_ratio": "B",
+        "breathiness_hnr": "C",
+        "consonant_attack": "B"
+      },
+      "dynamics_and_interplay": {
+        "mix_rms_db": -7.7,
+        "mid_rms_db": -8.37,
+        "side_rms_db": -16.15,
+        "mid_vocal_band_db": -11.05,
+        "center_vocal_band_db": -12.62,
+        "low_accomp_lt250hz_db": -13.16,
+        "vocal_to_accomp_ratio_db": -1.24,
+        "stereo_width_vocal_band": 0.446,
+        "lr_corr_vocal_band": 0.669,
+        "line_dynamic_range_db": 6.57
+      },
+      "pitch_and_register": {
+        "voiced_ratio": 0.646,
+        "f0_min_hz": 355.3,
+        "f0_p10_hz": 403.5,
+        "f0_median_hz": 468.9,
+        "f0_median_note": "A♯4+10",
+        "f0_p90_hz": 604.5,
+        "f0_max_hz": 636.8,
+        "f0_max_note": "D♯5+40",
+        "pitch_range_semitones": 10.1,
+        "max_continuous_sustain_s": 0.24,
+        "register_pct": {
+          "chest_lt_Ab4": 16.9,
+          "mid_mix_Ab4_to_Db5": 68.4,
+          "high_belt_gt_Db5": 14.6
+        }
+      },
+      "breathiness_and_timbre": {
+        "hnr_comb_median_db": 18.48,
+        "h1_minus_h2_median_db": -7.15,
+        "hf_breath_noise_ratio_db": -12.36,
+        "singer_formant_ring_db": -15.63,
+        "spectral_tilt_db_per_oct": -2.63
+      },
+      "articulation": {
+        "hf_attack_slope_max_db_per_20ms": 14.24,
+        "hf_attack_slope_top3_mean_db_per_20ms": 11.49,
+        "hf_transient_crest_db": 6.47
+      },
+      "semantics": {
+        "category": "quest_persistence",
+        "is_vulnerable_or_plea": false,
+        "rationale": "Concessive resilience amidst thousands"
+      },
+      "exertion_index": {
+        "aei_score": 0.471,
+        "rank_of_42": 10,
+        "components_z": {
+          "z_pitch_p90": 0.75,
+          "z_center_loudness": 0.82,
+          "z_sustain_duration": -0.47,
+          "z_singer_formant_ring": 0.47
+        }
+      }
+    },
+    {
+      "line_id": 10,
+      "section_id": "S05",
+      "section_name": "Chorus 1",
+      "jp_text": "たった一つを描いていた",
+      "is_non_lexical": false,
+      "mora_count": 13,
+      "phase1_window_s": [
+        63.8,
+        66.5
+      ],
+      "audited_window_s": [
+        63.8,
+        66.5
+      ],
+      "duration_s": 2.7,
+      "mora_per_sec": 4.81,
+      "texture_regime": "Dense_FullBand_Wall",
+      "accompaniment_contamination_risk": "High",
+      "vocal_layering": "lead_plus_tight_ambient_support",
+      "confidence_grades": {
+        "pitch": "A",
+        "loudness_ratio": "B",
+        "breathiness_hnr": "C",
+        "consonant_attack": "B"
+      },
+      "dynamics_and_interplay": {
+        "mix_rms_db": -7.7,
+        "mid_rms_db": -8.44,
+        "side_rms_db": -15.75,
+        "mid_vocal_band_db": -10.8,
+        "center_vocal_band_db": -12.64,
+        "low_accomp_lt250hz_db": -13.5,
+        "vocal_to_accomp_ratio_db": -1.17,
+        "stereo_width_vocal_band": 0.479,
+        "lr_corr_vocal_band": 0.627,
+        "line_dynamic_range_db": 6.19
+      },
+      "pitch_and_register": {
+        "voiced_ratio": 0.567,
+        "f0_min_hz": 383.0,
+        "f0_p10_hz": 396.6,
+        "f0_median_hz": 430.0,
+        "f0_median_note": "A4-40",
+        "f0_p90_hz": 622.3,
+        "f0_max_hz": 640.5,
+        "f0_max_note": "E5-50",
+        "pitch_range_semitones": 8.9,
+        "max_continuous_sustain_s": 0.26,
+        "register_pct": {
+          "chest_lt_Ab4": 30.3,
+          "mid_mix_Ab4_to_Db5": 51.1,
+          "high_belt_gt_Db5": 18.6
+        }
+      },
+      "breathiness_and_timbre": {
+        "hnr_comb_median_db": 18.82,
+        "h1_minus_h2_median_db": -14.58,
+        "hf_breath_noise_ratio_db": -17.12,
+        "singer_formant_ring_db": -17.39,
+        "spectral_tilt_db_per_oct": -3.04
+      },
+      "articulation": {
+        "hf_attack_slope_max_db_per_20ms": 10.44,
+        "hf_attack_slope_top3_mean_db_per_20ms": 9.25,
+        "hf_transient_crest_db": 11.36
+      },
+      "semantics": {
+        "category": "quest_persistence",
+        "is_vulnerable_or_plea": false,
+        "rationale": "Drawing the singular star"
+      },
+      "exertion_index": {
+        "aei_score": 0.428,
+        "rank_of_42": 15,
+        "components_z": {
+          "z_pitch_p90": 0.86,
+          "z_center_loudness": 0.81,
+          "z_sustain_duration": -0.44,
+          "z_singer_formant_ring": 0.07
+        }
+      }
+    },
+    {
+      "line_id": 11,
+      "section_id": "S05",
+      "section_name": "Chorus 1",
+      "jp_text": "その星の名前は何？",
+      "is_non_lexical": false,
+      "mora_count": 11,
+      "phase1_window_s": [
+        66.6,
+        71.1
+      ],
+      "audited_window_s": [
+        66.6,
+        71.1
+      ],
+      "duration_s": 4.5,
+      "mora_per_sec": 2.44,
+      "texture_regime": "Dense_FullBand_Wall",
+      "accompaniment_contamination_risk": "High",
+      "vocal_layering": "lead_spotlight_with_stop",
+      "confidence_grades": {
+        "pitch": "A",
+        "loudness_ratio": "B",
+        "breathiness_hnr": "C",
+        "consonant_attack": "B"
+      },
+      "dynamics_and_interplay": {
+        "mix_rms_db": -7.65,
+        "mid_rms_db": -8.19,
+        "side_rms_db": -16.97,
+        "mid_vocal_band_db": -11.38,
+        "center_vocal_band_db": -13.14,
+        "low_accomp_lt250hz_db": -12.77,
+        "vocal_to_accomp_ratio_db": -1.77,
+        "stereo_width_vocal_band": 0.428,
+        "lr_corr_vocal_band": 0.691,
+        "line_dynamic_range_db": 6.02
+      },
+      "pitch_and_register": {
+        "voiced_ratio": 0.648,
+        "f0_min_hz": 260.1,
+        "f0_p10_hz": 274.0,
+        "f0_median_hz": 324.0,
+        "f0_median_note": "E4-30",
+        "f0_p90_hz": 422.6,
+        "f0_max_hz": 670.8,
+        "f0_max_note": "E5+30",
+        "pitch_range_semitones": 16.4,
+        "max_continuous_sustain_s": 0.39,
+        "register_pct": {
+          "chest_lt_Ab4": 75.9,
+          "mid_mix_Ab4_to_Db5": 15.3,
+          "high_belt_gt_Db5": 8.7
+        }
+      },
+      "breathiness_and_timbre": {
+        "hnr_comb_median_db": 17.71,
+        "h1_minus_h2_median_db": 1.88,
+        "hf_breath_noise_ratio_db": -23.34,
+        "singer_formant_ring_db": -19.74,
+        "spectral_tilt_db_per_oct": -4.0
+      },
+      "articulation": {
+        "hf_attack_slope_max_db_per_20ms": 9.0,
+        "hf_attack_slope_top3_mean_db_per_20ms": 8.1,
+        "hf_transient_crest_db": 7.65
+      },
+      "semantics": {
+        "category": "interrogative_riddle",
+        "is_vulnerable_or_plea": false,
+        "rationale": "Identity riddle: what is its name?"
+      },
+      "exertion_index": {
+        "aei_score": -0.118,
+        "rank_of_42": 27,
+        "components_z": {
+          "z_pitch_p90": -0.59,
+          "z_center_loudness": 0.66,
+          "z_sustain_duration": -0.23,
+          "z_singer_formant_ring": -0.47
+        }
+      }
+    },
+    {
+      "line_id": 12,
+      "section_id": "S05",
+      "section_name": "Chorus 1",
+      "jp_text": "ないまぜの感情で 何かを掴もうとして",
+      "is_non_lexical": false,
+      "mora_count": 21,
+      "phase1_window_s": [
+        71.8,
+        76.8
+      ],
+      "audited_window_s": [
+        71.8,
+        76.8
+      ],
+      "duration_s": 5.0,
+      "mora_per_sec": 4.2,
+      "texture_regime": "Dense_FullBand_Wall",
+      "accompaniment_contamination_risk": "High",
+      "vocal_layering": "lead_plus_subtle_chorus_double",
+      "confidence_grades": {
+        "pitch": "A",
+        "loudness_ratio": "B",
+        "breathiness_hnr": "C",
+        "consonant_attack": "B"
+      },
+      "dynamics_and_interplay": {
+        "mix_rms_db": -7.58,
+        "mid_rms_db": -8.29,
+        "side_rms_db": -15.75,
+        "mid_vocal_band_db": -10.81,
+        "center_vocal_band_db": -12.52,
+        "low_accomp_lt250hz_db": -13.35,
+        "vocal_to_accomp_ratio_db": -1.14,
+        "stereo_width_vocal_band": 0.466,
+        "lr_corr_vocal_band": 0.644,
+        "line_dynamic_range_db": 5.66
+      },
+      "pitch_and_register": {
+        "voiced_ratio": 0.592,
+        "f0_min_hz": 392.4,
+        "f0_p10_hz": 400.9,
+        "f0_median_hz": 468.9,
+        "f0_median_note": "A♯4+10",
+        "f0_p90_hz": 636.8,
+        "f0_max_hz": 698.5,
+        "f0_max_note": "F5+0",
+        "pitch_range_semitones": 9.98,
+        "max_continuous_sustain_s": 0.43,
+        "register_pct": {
+          "chest_lt_Ab4": 16.9,
+          "mid_mix_Ab4_to_Db5": 60.8,
+          "high_belt_gt_Db5": 22.4
+        }
+      },
+      "breathiness_and_timbre": {
+        "hnr_comb_median_db": 19.65,
+        "h1_minus_h2_median_db": -6.74,
+        "hf_breath_noise_ratio_db": -17.91,
+        "singer_formant_ring_db": -15.91,
+        "spectral_tilt_db_per_oct": -2.71
+      },
+      "articulation": {
+        "hf_attack_slope_max_db_per_20ms": 13.02,
+        "hf_attack_slope_top3_mean_db_per_20ms": 10.85,
+        "hf_transient_crest_db": 8.7
+      },
+      "semantics": {
+        "category": "vulnerability_doubt",
+        "is_vulnerable_or_plea": true,
+        "rationale": "Tangled mixed emotions grasping blindly"
+      },
+      "exertion_index": {
+        "aei_score": 0.589,
+        "rank_of_42": 5,
+        "components_z": {
+          "z_pitch_p90": 0.95,
+          "z_center_loudness": 0.85,
+          "z_sustain_duration": -0.16,
+          "z_singer_formant_ring": 0.41
+        }
+      }
+    },
+    {
+      "line_id": 13,
+      "section_id": "S05",
+      "section_name": "Chorus 1",
+      "jp_text": "幾度も転んだのに",
+      "is_non_lexical": false,
+      "mora_count": 10,
+      "phase1_window_s": [
+        77.0,
+        81.2
+      ],
+      "audited_window_s": [
+        77.0,
+        81.2
+      ],
+      "duration_s": 4.2,
+      "mora_per_sec": 2.38,
+      "texture_regime": "Dense_FullBand_Wall",
+      "accompaniment_contamination_risk": "High",
+      "vocal_layering": "lead_plus_upper_lower_harmony_accent",
+      "confidence_grades": {
+        "pitch": "A",
+        "loudness_ratio": "B",
+        "breathiness_hnr": "C",
+        "consonant_attack": "B"
+      },
+      "dynamics_and_interplay": {
+        "mix_rms_db": -7.83,
+        "mid_rms_db": -8.6,
+        "side_rms_db": -15.75,
+        "mid_vocal_band_db": -11.31,
+        "center_vocal_band_db": -13.29,
+        "low_accomp_lt250hz_db": -13.39,
+        "vocal_to_accomp_ratio_db": -1.89,
+        "stereo_width_vocal_band": 0.496,
+        "lr_corr_vocal_band": 0.606,
+        "line_dynamic_range_db": 4.95
+      },
+      "pitch_and_register": {
+        "voiced_ratio": 0.645,
+        "f0_min_hz": 412.9,
+        "f0_p10_hz": 466.2,
+        "f0_median_hz": 554.4,
+        "f0_median_note": "C♯5+0",
+        "f0_p90_hz": 622.3,
+        "f0_max_hz": 643.0,
+        "f0_max_note": "E5-43",
+        "pitch_range_semitones": 7.67,
+        "max_continuous_sustain_s": 0.3,
+        "register_pct": {
+          "chest_lt_Ab4": 3.6,
+          "mid_mix_Ab4_to_Db5": 41.8,
+          "high_belt_gt_Db5": 54.6
+        }
+      },
+      "breathiness_and_timbre": {
+        "hnr_comb_median_db": 19.39,
+        "h1_minus_h2_median_db": 3.55,
+        "hf_breath_noise_ratio_db": -21.37,
+        "singer_formant_ring_db": -16.74,
+        "spectral_tilt_db_per_oct": -2.46
+      },
+      "articulation": {
+        "hf_attack_slope_max_db_per_20ms": 8.34,
+        "hf_attack_slope_top3_mean_db_per_20ms": 7.57,
+        "hf_transient_crest_db": 7.99
+      },
+      "semantics": {
+        "category": "vulnerability_doubt",
+        "is_vulnerable_or_plea": true,
+        "rationale": "Adversative frustration: fell countless times yet (のに)"
+      },
+      "exertion_index": {
+        "aei_score": 0.411,
+        "rank_of_42": 16,
+        "components_z": {
+          "z_pitch_p90": 0.86,
+          "z_center_loudness": 0.61,
+          "z_sustain_duration": -0.38,
+          "z_singer_formant_ring": 0.22
+        }
+      }
+    },
+    {
+      "line_id": 14,
+      "section_id": "S05",
+      "section_name": "Chorus 1",
+      "jp_text": "まだここで歌ってる",
+      "is_non_lexical": false,
+      "mora_count": 10,
+      "phase1_window_s": [
+        82.3,
+        86.0
+      ],
+      "audited_window_s": [
+        82.3,
+        86.0
+      ],
+      "duration_s": 3.7,
+      "mora_per_sec": 2.7,
+      "texture_regime": "Dense_FullBand_Wall",
+      "accompaniment_contamination_risk": "High",
+      "vocal_layering": "lead_plus_harmony_stack",
+      "confidence_grades": {
+        "pitch": "A",
+        "loudness_ratio": "B",
+        "breathiness_hnr": "C",
+        "consonant_attack": "B"
+      },
+      "dynamics_and_interplay": {
+        "mix_rms_db": -7.98,
+        "mid_rms_db": -8.62,
+        "side_rms_db": -16.61,
+        "mid_vocal_band_db": -11.4,
+        "center_vocal_band_db": -13.21,
+        "low_accomp_lt250hz_db": -13.56,
+        "vocal_to_accomp_ratio_db": -1.4,
+        "stereo_width_vocal_band": 0.429,
+        "lr_corr_vocal_band": 0.691,
+        "line_dynamic_range_db": 5.93
+      },
+      "pitch_and_register": {
+        "voiced_ratio": 0.368,
+        "f0_min_hz": 307.6,
+        "f0_p10_hz": 316.6,
+        "f0_median_hz": 422.6,
+        "f0_median_note": "G♯4+30",
+        "f0_p90_hz": 629.5,
+        "f0_max_hz": 640.5,
+        "f0_max_note": "E5-50",
+        "pitch_range_semitones": 12.7,
+        "max_continuous_sustain_s": 0.3,
+        "register_pct": {
+          "chest_lt_Ab4": 32.3,
+          "mid_mix_Ab4_to_Db5": 30.6,
+          "high_belt_gt_Db5": 37.0
+        }
+      },
+      "breathiness_and_timbre": {
+        "hnr_comb_median_db": 16.76,
+        "h1_minus_h2_median_db": -2.15,
+        "hf_breath_noise_ratio_db": -22.17,
+        "singer_formant_ring_db": -22.0,
+        "spectral_tilt_db_per_oct": -2.64
+      },
+      "articulation": {
+        "hf_attack_slope_max_db_per_20ms": 10.49,
+        "hf_attack_slope_top3_mean_db_per_20ms": 8.4,
+        "hf_transient_crest_db": 6.05
+      },
+      "semantics": {
+        "category": "quest_persistence",
+        "is_vulnerable_or_plea": false,
+        "rationale": "Present persistence: still singing here"
+      },
+      "exertion_index": {
+        "aei_score": 0.192,
+        "rank_of_42": 22,
+        "components_z": {
+          "z_pitch_p90": 0.9,
+          "z_center_loudness": 0.64,
+          "z_sustain_duration": -0.38,
+          "z_singer_formant_ring": -0.98
+        }
+      }
+    },
+    {
+      "line_id": 15,
+      "section_id": "S07",
+      "section_name": "Verse 2",
+      "jp_text": "あれからもうずっと迷っている",
+      "is_non_lexical": false,
+      "mora_count": 14,
+      "phase1_window_s": [
+        97.6,
+        101.8
+      ],
+      "audited_window_s": [
+        97.6,
+        101.8
+      ],
+      "duration_s": 4.2,
+      "mora_per_sec": 3.33,
+      "texture_regime": "Moderate_Groove_or_Exposed_Build",
+      "accompaniment_contamination_risk": "Moderate",
+      "vocal_layering": "single_dry_intimate",
+      "confidence_grades": {
+        "pitch": "A",
+        "loudness_ratio": "A",
+        "breathiness_hnr": "B",
+        "consonant_attack": "B"
+      },
+      "dynamics_and_interplay": {
+        "mix_rms_db": -14.1,
+        "mid_rms_db": -14.45,
+        "side_rms_db": -25.24,
+        "mid_vocal_band_db": -20.39,
+        "center_vocal_band_db": -21.55,
+        "low_accomp_lt250hz_db": -17.45,
+        "vocal_to_accomp_ratio_db": -4.77,
+        "stereo_width_vocal_band": 0.349,
+        "lr_corr_vocal_band": 0.785,
+        "line_dynamic_range_db": 14.89
+      },
+      "pitch_and_register": {
+        "voiced_ratio": 0.684,
+        "f0_min_hz": 206.5,
+        "f0_p10_hz": 229.1,
+        "f0_median_hz": 263.1,
+        "f0_median_note": "C4+10",
+        "f0_p90_hz": 319.5,
+        "f0_max_hz": 339.3,
+        "f0_max_note": "F4-50",
+        "pitch_range_semitones": 8.6,
+        "max_continuous_sustain_s": 0.3,
+        "register_pct": {
+          "chest_lt_Ab4": 100.0,
+          "mid_mix_Ab4_to_Db5": 0.0,
+          "high_belt_gt_Db5": 0.0
+        }
+      },
+      "breathiness_and_timbre": {
+        "hnr_comb_median_db": 27.63,
+        "h1_minus_h2_median_db": 8.52,
+        "hf_breath_noise_ratio_db": -30.84,
+        "singer_formant_ring_db": -16.77,
+        "spectral_tilt_db_per_oct": -2.52
+      },
+      "articulation": {
+        "hf_attack_slope_max_db_per_20ms": 19.69,
+        "hf_attack_slope_top3_mean_db_per_20ms": 18.92,
+        "hf_transient_crest_db": 11.55
+      },
+      "semantics": {
+        "category": "vulnerability_doubt",
+        "is_vulnerable_or_plea": true,
+        "rationale": "Ongoing existential confusion since then"
+      },
+      "exertion_index": {
+        "aei_score": -1.104,
+        "rank_of_42": 39,
+        "components_z": {
+          "z_pitch_p90": -1.64,
+          "z_center_loudness": -1.93,
+          "z_sustain_duration": -0.38,
+          "z_singer_formant_ring": 0.21
+        }
+      }
+    },
+    {
+      "line_id": 16,
+      "section_id": "S07",
+      "section_name": "Verse 2",
+      "jp_text": "宛てのない夜も星を探している",
+      "is_non_lexical": false,
+      "mora_count": 16,
+      "phase1_window_s": [
+        102.0,
+        106.8
+      ],
+      "audited_window_s": [
+        102.0,
+        106.8
+      ],
+      "duration_s": 4.8,
+      "mora_per_sec": 3.33,
+      "texture_regime": "Moderate_Groove_or_Exposed_Build",
+      "accompaniment_contamination_risk": "Moderate",
+      "vocal_layering": "single_dry_intimate",
+      "confidence_grades": {
+        "pitch": "A",
+        "loudness_ratio": "A",
+        "breathiness_hnr": "B",
+        "consonant_attack": "B"
+      },
+      "dynamics_and_interplay": {
+        "mix_rms_db": -13.57,
+        "mid_rms_db": -13.95,
+        "side_rms_db": -24.33,
+        "mid_vocal_band_db": -20.51,
+        "center_vocal_band_db": -22.12,
+        "low_accomp_lt250hz_db": -16.56,
+        "vocal_to_accomp_ratio_db": -6.22,
+        "stereo_width_vocal_band": 0.419,
+        "lr_corr_vocal_band": 0.701,
+        "line_dynamic_range_db": 14.08
+      },
+      "pitch_and_register": {
+        "voiced_ratio": 0.767,
+        "f0_min_hz": 204.1,
+        "f0_p10_hz": 208.9,
+        "f0_median_hz": 241.3,
+        "f0_median_note": "B3-40",
+        "f0_p90_hz": 312.9,
+        "f0_max_hz": 318.4,
+        "f0_max_note": "D♯4+40",
+        "pitch_range_semitones": 7.7,
+        "max_continuous_sustain_s": 0.46,
+        "register_pct": {
+          "chest_lt_Ab4": 100.0,
+          "mid_mix_Ab4_to_Db5": 0.0,
+          "high_belt_gt_Db5": 0.0
+        }
+      },
+      "breathiness_and_timbre": {
+        "hnr_comb_median_db": 20.95,
+        "h1_minus_h2_median_db": 8.29,
+        "hf_breath_noise_ratio_db": -25.54,
+        "singer_formant_ring_db": -21.88,
+        "spectral_tilt_db_per_oct": -2.91
+      },
+      "articulation": {
+        "hf_attack_slope_max_db_per_20ms": 29.68,
+        "hf_attack_slope_top3_mean_db_per_20ms": 22.0,
+        "hf_transient_crest_db": 15.2
+      },
+      "semantics": {
+        "category": "vulnerability_doubt",
+        "is_vulnerable_or_plea": true,
+        "rationale": "Aimless night searching for stars"
+      },
+      "exertion_index": {
+        "aei_score": -1.361,
+        "rank_of_42": 42,
+        "components_z": {
+          "z_pitch_p90": -1.72,
+          "z_center_loudness": -2.11,
+          "z_sustain_duration": -0.11,
+          "z_singer_formant_ring": -0.95
+        }
+      }
+    },
+    {
+      "line_id": 17,
+      "section_id": "S07",
+      "section_name": "Verse 2",
+      "jp_text": "何ができるかだって分からなくて",
+      "is_non_lexical": false,
+      "mora_count": 16,
+      "phase1_window_s": [
+        107.0,
+        111.8
+      ],
+      "audited_window_s": [
+        107.0,
+        111.8
+      ],
+      "duration_s": 4.8,
+      "mora_per_sec": 3.33,
+      "texture_regime": "Moderate_Groove_or_Exposed_Build",
+      "accompaniment_contamination_risk": "Moderate",
+      "vocal_layering": "single_dry_intimate",
+      "confidence_grades": {
+        "pitch": "A",
+        "loudness_ratio": "A",
+        "breathiness_hnr": "B",
+        "consonant_attack": "B"
+      },
+      "dynamics_and_interplay": {
+        "mix_rms_db": -11.65,
+        "mid_rms_db": -11.93,
+        "side_rms_db": -23.74,
+        "mid_vocal_band_db": -16.24,
+        "center_vocal_band_db": -17.57,
+        "low_accomp_lt250hz_db": -15.18,
+        "vocal_to_accomp_ratio_db": -2.96,
+        "stereo_width_vocal_band": 0.351,
+        "lr_corr_vocal_band": 0.781,
+        "line_dynamic_range_db": 12.71
+      },
+      "pitch_and_register": {
+        "voiced_ratio": 0.52,
+        "f0_min_hz": 189.3,
+        "f0_p10_hz": 229.0,
+        "f0_median_hz": 312.9,
+        "f0_median_note": "D♯4+10",
+        "f0_p90_hz": 398.9,
+        "f0_max_hz": 420.1,
+        "f0_max_note": "G♯4+20",
+        "pitch_range_semitones": 13.8,
+        "max_continuous_sustain_s": 0.23,
+        "register_pct": {
+          "chest_lt_Ab4": 91.9,
+          "mid_mix_Ab4_to_Db5": 8.1,
+          "high_belt_gt_Db5": 0.0
+        }
+      },
+      "breathiness_and_timbre": {
+        "hnr_comb_median_db": 21.12,
+        "h1_minus_h2_median_db": 2.42,
+        "hf_breath_noise_ratio_db": -23.09,
+        "singer_formant_ring_db": -18.72,
+        "spectral_tilt_db_per_oct": -2.97
+      },
+      "articulation": {
+        "hf_attack_slope_max_db_per_20ms": 23.19,
+        "hf_attack_slope_top3_mean_db_per_20ms": 21.65,
+        "hf_transient_crest_db": 12.86
+      },
+      "semantics": {
+        "category": "vulnerability_doubt",
+        "is_vulnerable_or_plea": true,
+        "rationale": "Not even knowing what I can do"
+      },
+      "exertion_index": {
+        "aei_score": -0.598,
+        "rank_of_42": 33,
+        "components_z": {
+          "z_pitch_p90": -0.81,
+          "z_center_loudness": -0.7,
+          "z_sustain_duration": -0.49,
+          "z_singer_formant_ring": -0.23
+        }
+      }
+    },
+    {
+      "line_id": 18,
+      "section_id": "S07",
+      "section_name": "Verse 2",
+      "jp_text": "少し張り付いた笑顔だった",
+      "is_non_lexical": false,
+      "mora_count": 14,
+      "phase1_window_s": [
+        112.0,
+        116.8
+      ],
+      "audited_window_s": [
+        112.0,
+        116.8
+      ],
+      "duration_s": 4.8,
+      "mora_per_sec": 2.92,
+      "texture_regime": "Moderate_Groove_or_Exposed_Build",
+      "accompaniment_contamination_risk": "Moderate",
+      "vocal_layering": "single_exposed_bare",
+      "confidence_grades": {
+        "pitch": "A",
+        "loudness_ratio": "A",
+        "breathiness_hnr": "B",
+        "consonant_attack": "B"
+      },
+      "dynamics_and_interplay": {
+        "mix_rms_db": -11.32,
+        "mid_rms_db": -11.6,
+        "side_rms_db": -23.23,
+        "mid_vocal_band_db": -18.91,
+        "center_vocal_band_db": -20.94,
+        "low_accomp_lt250hz_db": -13.14,
+        "vocal_to_accomp_ratio_db": -8.2,
+        "stereo_width_vocal_band": 0.502,
+        "lr_corr_vocal_band": 0.598,
+        "line_dynamic_range_db": 13.97
+      },
+      "pitch_and_register": {
+        "voiced_ratio": 0.212,
+        "f0_min_hz": 204.0,
+        "f0_p10_hz": 208.9,
+        "f0_median_hz": 242.7,
+        "f0_median_note": "B3-30",
+        "f0_p90_hz": 312.9,
+        "f0_max_hz": 312.9,
+        "f0_max_note": "D♯4+10",
+        "pitch_range_semitones": 7.41,
+        "max_continuous_sustain_s": 0.26,
+        "register_pct": {
+          "chest_lt_Ab4": 100.0,
+          "mid_mix_Ab4_to_Db5": 0.0,
+          "high_belt_gt_Db5": 0.0
+        }
+      },
+      "breathiness_and_timbre": {
+        "hnr_comb_median_db": 15.63,
+        "h1_minus_h2_median_db": 3.71,
+        "hf_breath_noise_ratio_db": -21.15,
+        "singer_formant_ring_db": -18.28,
+        "spectral_tilt_db_per_oct": -3.29
+      },
+      "articulation": {
+        "hf_attack_slope_max_db_per_20ms": 18.22,
+        "hf_attack_slope_top3_mean_db_per_20ms": 16.27,
+        "hf_transient_crest_db": 14.39
+      },
+      "semantics": {
+        "category": "vulnerability_doubt",
+        "is_vulnerable_or_plea": true,
+        "rationale": "Forced, plastered idol smile"
+      },
+      "exertion_index": {
+        "aei_score": -1.153,
+        "rank_of_42": 40,
+        "components_z": {
+          "z_pitch_p90": -1.72,
+          "z_center_loudness": -1.74,
+          "z_sustain_duration": -0.44,
+          "z_singer_formant_ring": -0.13
+        }
+      }
+    },
+    {
+      "line_id": 19,
+      "section_id": "S08",
+      "section_name": "Bridge",
+      "jp_text": "本当はわかってる わかってる",
+      "is_non_lexical": false,
+      "mora_count": 15,
+      "phase1_window_s": [
+        117.0,
+        121.0
+      ],
+      "audited_window_s": [
+        117.0,
+        121.0
+      ],
+      "duration_s": 4.0,
+      "mora_per_sec": 3.75,
+      "texture_regime": "Dense_FullBand_Wall",
+      "accompaniment_contamination_risk": "High",
+      "vocal_layering": "lead_plus_gritty_double_support",
+      "confidence_grades": {
+        "pitch": "A",
+        "loudness_ratio": "B",
+        "breathiness_hnr": "C",
+        "consonant_attack": "B"
+      },
+      "dynamics_and_interplay": {
+        "mix_rms_db": -7.47,
+        "mid_rms_db": -8.08,
+        "side_rms_db": -16.34,
+        "mid_vocal_band_db": -11.27,
+        "center_vocal_band_db": -13.0,
+        "low_accomp_lt250hz_db": -12.28,
+        "vocal_to_accomp_ratio_db": -2.16,
+        "stereo_width_vocal_band": 0.426,
+        "lr_corr_vocal_band": 0.693,
+        "line_dynamic_range_db": 4.66
+      },
+      "pitch_and_register": {
+        "voiced_ratio": 0.359,
+        "f0_min_hz": 304.0,
+        "f0_p10_hz": 314.7,
+        "f0_median_hz": 420.1,
+        "f0_median_note": "G♯4+20",
+        "f0_p90_hz": 474.3,
+        "f0_max_hz": 485.4,
+        "f0_max_note": "B4-30",
+        "pitch_range_semitones": 8.1,
+        "max_continuous_sustain_s": 0.46,
+        "register_pct": {
+          "chest_lt_Ab4": 19.8,
+          "mid_mix_Ab4_to_Db5": 80.2,
+          "high_belt_gt_Db5": 0.0
+        }
+      },
+      "breathiness_and_timbre": {
+        "hnr_comb_median_db": 21.34,
+        "h1_minus_h2_median_db": -9.11,
+        "hf_breath_noise_ratio_db": -21.31,
+        "singer_formant_ring_db": -13.89,
+        "spectral_tilt_db_per_oct": -2.98
+      },
+      "articulation": {
+        "hf_attack_slope_max_db_per_20ms": 10.38,
+        "hf_attack_slope_top3_mean_db_per_20ms": 9.21,
+        "hf_transient_crest_db": 7.96
+      },
+      "semantics": {
+        "category": "vulnerability_doubt",
+        "is_vulnerable_or_plea": true,
+        "rationale": "Painful self-confrontation: I really know"
+      },
+      "exertion_index": {
+        "aei_score": 0.315,
+        "rank_of_42": 19,
+        "components_z": {
+          "z_pitch_p90": -0.16,
+          "z_center_loudness": 0.7,
+          "z_sustain_duration": -0.11,
+          "z_singer_formant_ring": 0.87
+        }
+      }
+    },
+    {
+      "line_id": 20,
+      "section_id": "S08",
+      "section_name": "Bridge",
+      "jp_text": "綺麗な言葉じゃ足りないこと",
+      "is_non_lexical": false,
+      "mora_count": 14,
+      "phase1_window_s": [
+        121.2,
+        124.8
+      ],
+      "audited_window_s": [
+        121.2,
+        124.8
+      ],
+      "duration_s": 3.6,
+      "mora_per_sec": 3.89,
+      "texture_regime": "Dense_FullBand_Wall",
+      "accompaniment_contamination_risk": "High",
+      "vocal_layering": "lead_plus_double_support",
+      "confidence_grades": {
+        "pitch": "A",
+        "loudness_ratio": "B",
+        "breathiness_hnr": "C",
+        "consonant_attack": "B"
+      },
+      "dynamics_and_interplay": {
+        "mix_rms_db": -7.69,
+        "mid_rms_db": -8.48,
+        "side_rms_db": -15.49,
+        "mid_vocal_band_db": -11.33,
+        "center_vocal_band_db": -13.32,
+        "low_accomp_lt250hz_db": -12.8,
+        "vocal_to_accomp_ratio_db": -2.39,
+        "stereo_width_vocal_band": 0.5,
+        "lr_corr_vocal_band": 0.6,
+        "line_dynamic_range_db": 5.31
+      },
+      "pitch_and_register": {
+        "voiced_ratio": 0.32,
+        "f0_min_hz": 349.2,
+        "f0_p10_hz": 349.2,
+        "f0_median_hz": 538.6,
+        "f0_median_note": "C♯5-50",
+        "f0_p90_hz": 636.8,
+        "f0_max_hz": 644.2,
+        "f0_max_note": "E5-40",
+        "pitch_range_semitones": 10.6,
+        "max_continuous_sustain_s": 0.39,
+        "register_pct": {
+          "chest_lt_Ab4": 37.2,
+          "mid_mix_Ab4_to_Db5": 17.6,
+          "high_belt_gt_Db5": 45.2
+        }
+      },
+      "breathiness_and_timbre": {
+        "hnr_comb_median_db": 16.93,
+        "h1_minus_h2_median_db": 4.65,
+        "hf_breath_noise_ratio_db": -23.66,
+        "singer_formant_ring_db": -18.52,
+        "spectral_tilt_db_per_oct": -3.88
+      },
+      "articulation": {
+        "hf_attack_slope_max_db_per_20ms": 6.63,
+        "hf_attack_slope_top3_mean_db_per_20ms": 6.29,
+        "hf_transient_crest_db": 6.29
+      },
+      "semantics": {
+        "category": "vulnerability_doubt",
+        "is_vulnerable_or_plea": true,
+        "rationale": "Anti-platitude frustration: pretty words aren't enough"
+      },
+      "exertion_index": {
+        "aei_score": 0.383,
+        "rank_of_42": 18,
+        "components_z": {
+          "z_pitch_p90": 0.95,
+          "z_center_loudness": 0.61,
+          "z_sustain_duration": -0.23,
+          "z_singer_formant_ring": -0.19
+        }
+      }
+    },
+    {
+      "line_id": 21,
+      "section_id": "S08",
+      "section_name": "Bridge",
+      "jp_text": "だからいまもここにいる",
+      "is_non_lexical": false,
+      "mora_count": 11,
+      "phase1_window_s": [
+        125.0,
+        129.5
+      ],
+      "audited_window_s": [
+        125.0,
+        129.5
+      ],
+      "duration_s": 4.5,
+      "mora_per_sec": 2.44,
+      "texture_regime": "Dense_FullBand_Wall",
+      "accompaniment_contamination_risk": "High",
+      "vocal_layering": "lead_plus_harmony_accent",
+      "confidence_grades": {
+        "pitch": "A",
+        "loudness_ratio": "B",
+        "breathiness_hnr": "C",
+        "consonant_attack": "B"
+      },
+      "dynamics_and_interplay": {
+        "mix_rms_db": -7.55,
+        "mid_rms_db": -8.16,
+        "side_rms_db": -16.38,
+        "mid_vocal_band_db": -11.64,
+        "center_vocal_band_db": -13.41,
+        "low_accomp_lt250hz_db": -12.08,
+        "vocal_to_accomp_ratio_db": -2.7,
+        "stereo_width_vocal_band": 0.434,
+        "lr_corr_vocal_band": 0.683,
+        "line_dynamic_range_db": 4.4
+      },
+      "pitch_and_register": {
+        "voiced_ratio": 0.459,
+        "f0_min_hz": 309.5,
+        "f0_p10_hz": 312.9,
+        "f0_median_hz": 394.3,
+        "f0_median_note": "G4+10",
+        "f0_p90_hz": 468.9,
+        "f0_max_hz": 618.7,
+        "f0_max_note": "D♯5-10",
+        "pitch_range_semitones": 11.99,
+        "max_continuous_sustain_s": 0.4,
+        "register_pct": {
+          "chest_lt_Ab4": 69.9,
+          "mid_mix_Ab4_to_Db5": 27.0,
+          "high_belt_gt_Db5": 3.1
+        }
+      },
+      "breathiness_and_timbre": {
+        "hnr_comb_median_db": 21.84,
+        "h1_minus_h2_median_db": -11.65,
+        "hf_breath_noise_ratio_db": -23.9,
+        "singer_formant_ring_db": -15.6,
+        "spectral_tilt_db_per_oct": -2.51
+      },
+      "articulation": {
+        "hf_attack_slope_max_db_per_20ms": 8.41,
+        "hf_attack_slope_top3_mean_db_per_20ms": 6.92,
+        "hf_transient_crest_db": 8.5
+      },
+      "semantics": {
+        "category": "quest_persistence",
+        "is_vulnerable_or_plea": false,
+        "rationale": "Causal persistence: that's why I'm still here"
+      },
+      "exertion_index": {
+        "aei_score": 0.166,
+        "rank_of_42": 23,
+        "components_z": {
+          "z_pitch_p90": -0.2,
+          "z_center_loudness": 0.58,
+          "z_sustain_duration": -0.21,
+          "z_singer_formant_ring": 0.48
+        }
+      }
+    },
+    {
+      "line_id": 22,
+      "section_id": "S08",
+      "section_name": "Bridge",
+      "jp_text": "止まらない",
+      "is_non_lexical": false,
+      "mora_count": 5,
+      "phase1_window_s": [
+        129.7,
+        131.2
+      ],
+      "audited_window_s": [
+        129.7,
+        131.2
+      ],
+      "duration_s": 1.5,
+      "mora_per_sec": 3.33,
+      "texture_regime": "Dense_FullBand_Wall",
+      "accompaniment_contamination_risk": "High",
+      "vocal_layering": "lead_focused_punch",
+      "confidence_grades": {
+        "pitch": "B",
+        "loudness_ratio": "B",
+        "breathiness_hnr": "C",
+        "consonant_attack": "B"
+      },
+      "dynamics_and_interplay": {
+        "mix_rms_db": -7.55,
+        "mid_rms_db": -8.36,
+        "side_rms_db": -15.27,
+        "mid_vocal_band_db": -11.86,
+        "center_vocal_band_db": -13.93,
+        "low_accomp_lt250hz_db": -11.73,
+        "vocal_to_accomp_ratio_db": -3.79,
+        "stereo_width_vocal_band": 0.534,
+        "lr_corr_vocal_band": 0.557,
+        "line_dynamic_range_db": 4.68
+      },
+      "pitch_and_register": {
+        "voiced_ratio": 0.324,
+        "f0_min_hz": 206.5,
+        "f0_p10_hz": 207.7,
+        "f0_median_hz": 416.5,
+        "f0_median_note": "G♯4+5",
+        "f0_p90_hz": 468.9,
+        "f0_max_hz": 474.3,
+        "f0_max_note": "A♯4+30",
+        "pitch_range_semitones": 14.4,
+        "max_continuous_sustain_s": 0.15,
+        "register_pct": {
+          "chest_lt_Ab4": 42.9,
+          "mid_mix_Ab4_to_Db5": 57.1,
+          "high_belt_gt_Db5": 0.0
+        }
+      },
+      "breathiness_and_timbre": {
+        "hnr_comb_median_db": 18.0,
+        "h1_minus_h2_median_db": -11.84,
+        "hf_breath_noise_ratio_db": -20.63,
+        "singer_formant_ring_db": -17.33,
+        "spectral_tilt_db_per_oct": -3.25
+      },
+      "articulation": {
+        "hf_attack_slope_max_db_per_20ms": 9.68,
+        "hf_attack_slope_top3_mean_db_per_20ms": 8.15,
+        "hf_transient_crest_db": 7.22
+      },
+      "semantics": {
+        "category": "quest_persistence",
+        "is_vulnerable_or_plea": false,
+        "rationale": "Refusing to stop"
+      },
+      "exertion_index": {
+        "aei_score": -0.043,
+        "rank_of_42": 24,
+        "components_z": {
+          "z_pitch_p90": -0.2,
+          "z_center_loudness": 0.42,
+          "z_sustain_duration": -0.62,
+          "z_singer_formant_ring": 0.08
+        }
+      }
+    },
+    {
+      "line_id": 23,
+      "section_id": "S08",
+      "section_name": "Bridge",
+      "jp_text": "探してたい",
+      "is_non_lexical": false,
+      "mora_count": 6,
+      "phase1_window_s": [
+        131.3,
+        132.8
+      ],
+      "audited_window_s": [
+        131.3,
+        132.8
+      ],
+      "duration_s": 1.5,
+      "mora_per_sec": 4.0,
+      "texture_regime": "Dense_FullBand_Wall",
+      "accompaniment_contamination_risk": "High",
+      "vocal_layering": "lead_focused_punch",
+      "confidence_grades": {
+        "pitch": "B",
+        "loudness_ratio": "B",
+        "breathiness_hnr": "C",
+        "consonant_attack": "B"
+      },
+      "dynamics_and_interplay": {
+        "mix_rms_db": -7.75,
+        "mid_rms_db": -8.59,
+        "side_rms_db": -15.3,
+        "mid_vocal_band_db": -12.04,
+        "center_vocal_band_db": -14.29,
+        "low_accomp_lt250hz_db": -12.28,
+        "vocal_to_accomp_ratio_db": -3.77,
+        "stereo_width_vocal_band": 0.57,
+        "lr_corr_vocal_band": 0.51,
+        "line_dynamic_range_db": 4.97
+      },
+      "pitch_and_register": {
+        "voiced_ratio": 0.977,
+        "f0_min_hz": 268.7,
+        "f0_p10_hz": 315.8,
+        "f0_median_hz": 465.9,
+        "f0_median_note": "A♯4-1",
+        "f0_p90_hz": 619.2,
+        "f0_max_hz": 629.8,
+        "f0_max_note": "D♯5+21",
+        "pitch_range_semitones": 14.75,
+        "max_continuous_sustain_s": 0.21,
+        "register_pct": {
+          "chest_lt_Ab4": 25.7,
+          "mid_mix_Ab4_to_Db5": 46.6,
+          "high_belt_gt_Db5": 27.7
+        }
+      },
+      "breathiness_and_timbre": {
+        "hnr_comb_median_db": 13.12,
+        "h1_minus_h2_median_db": 0.54,
+        "hf_breath_noise_ratio_db": -16.88,
+        "singer_formant_ring_db": -11.74,
+        "spectral_tilt_db_per_oct": -2.92
+      },
+      "articulation": {
+        "hf_attack_slope_max_db_per_20ms": 7.48,
+        "hf_attack_slope_top3_mean_db_per_20ms": 6.49,
+        "hf_transient_crest_db": 8.67
+      },
+      "semantics": {
+        "category": "quest_persistence",
+        "is_vulnerable_or_plea": false,
+        "rationale": "Wanting to keep searching"
+      },
+      "exertion_index": {
+        "aei_score": 0.511,
+        "rank_of_42": 9,
+        "components_z": {
+          "z_pitch_p90": 0.84,
+          "z_center_loudness": 0.31,
+          "z_sustain_duration": -0.52,
+          "z_singer_formant_ring": 1.36
+        }
+      }
+    },
+    {
+      "line_id": 24,
+      "section_id": "S08",
+      "section_name": "Bridge",
+      "jp_text": "終わりをいつか迎えるなら",
+      "is_non_lexical": false,
+      "mora_count": 13,
+      "phase1_window_s": [
+        133.2,
+        136.0
+      ],
+      "audited_window_s": [
+        133.2,
+        135.45
+      ],
+      "duration_s": 2.25,
+      "mora_per_sec": 5.78,
+      "texture_regime": "Dense_FullBand_Wall",
+      "accompaniment_contamination_risk": "High",
+      "vocal_layering": "lead_plus_orchestral_unison",
+      "confidence_grades": {
+        "pitch": "A",
+        "loudness_ratio": "B",
+        "breathiness_hnr": "C",
+        "consonant_attack": "B"
+      },
+      "dynamics_and_interplay": {
+        "mix_rms_db": -7.32,
+        "mid_rms_db": -7.88,
+        "side_rms_db": -16.48,
+        "mid_vocal_band_db": -11.0,
+        "center_vocal_band_db": -12.64,
+        "low_accomp_lt250hz_db": -11.46,
+        "vocal_to_accomp_ratio_db": -2.37,
+        "stereo_width_vocal_band": 0.38,
+        "lr_corr_vocal_band": 0.749,
+        "line_dynamic_range_db": 5.76
+      },
+      "pitch_and_register": {
+        "voiced_ratio": 0.668,
+        "f0_min_hz": 412.9,
+        "f0_p10_hz": 420.1,
+        "f0_median_hz": 567.3,
+        "f0_median_note": "C♯5+40",
+        "f0_p90_hz": 633.1,
+        "f0_max_hz": 640.5,
+        "f0_max_note": "E5-50",
+        "pitch_range_semitones": 7.6,
+        "max_continuous_sustain_s": 0.24,
+        "register_pct": {
+          "chest_lt_Ab4": 3.9,
+          "mid_mix_Ab4_to_Db5": 34.7,
+          "high_belt_gt_Db5": 61.4
+        }
+      },
+      "breathiness_and_timbre": {
+        "hnr_comb_median_db": 17.66,
+        "h1_minus_h2_median_db": 6.07,
+        "hf_breath_noise_ratio_db": -19.67,
+        "singer_formant_ring_db": -18.25,
+        "spectral_tilt_db_per_oct": -3.22
+      },
+      "articulation": {
+        "hf_attack_slope_max_db_per_20ms": 8.33,
+        "hf_attack_slope_top3_mean_db_per_20ms": 6.84,
+        "hf_transient_crest_db": 5.42
+      },
+      "semantics": {
+        "category": "finitude_plea",
+        "is_vulnerable_or_plea": true,
+        "rationale": "Facing eventual career/life ending head-on"
+      },
+      "exertion_index": {
+        "aei_score": 0.402,
+        "rank_of_42": 17,
+        "components_z": {
+          "z_pitch_p90": 0.93,
+          "z_center_loudness": 0.81,
+          "z_sustain_duration": -0.47,
+          "z_singer_formant_ring": -0.13
+        }
+      }
+    },
+    {
+      "line_id": 25,
+      "section_id": "S08",
+      "section_name": "Bridge",
+      "jp_text": "月並みな正解よりも",
+      "is_non_lexical": false,
+      "mora_count": 12,
+      "phase1_window_s": [
+        136.3,
+        141.5
+      ],
+      "audited_window_s": [
+        136.3,
+        141.5
+      ],
+      "duration_s": 5.2,
+      "mora_per_sec": 2.31,
+      "texture_regime": "Dense_FullBand_Wall",
+      "accompaniment_contamination_risk": "High",
+      "vocal_layering": "lead_plus_wide_double",
+      "confidence_grades": {
+        "pitch": "A",
+        "loudness_ratio": "B",
+        "breathiness_hnr": "C",
+        "consonant_attack": "B"
+      },
+      "dynamics_and_interplay": {
+        "mix_rms_db": -7.52,
+        "mid_rms_db": -8.31,
+        "side_rms_db": -15.31,
+        "mid_vocal_band_db": -11.64,
+        "center_vocal_band_db": -13.84,
+        "low_accomp_lt250hz_db": -12.39,
+        "vocal_to_accomp_ratio_db": -3.24,
+        "stereo_width_vocal_band": 0.523,
+        "lr_corr_vocal_band": 0.571,
+        "line_dynamic_range_db": 5.24
+      },
+      "pitch_and_register": {
+        "voiced_ratio": 0.307,
+        "f0_min_hz": 302.3,
+        "f0_p10_hz": 309.3,
+        "f0_median_hz": 415.3,
+        "f0_median_note": "G♯4+0",
+        "f0_p90_hz": 586.0,
+        "f0_max_hz": 661.3,
+        "f0_max_note": "E5+5",
+        "pitch_range_semitones": 13.55,
+        "max_continuous_sustain_s": 0.35,
+        "register_pct": {
+          "chest_lt_Ab4": 48.7,
+          "mid_mix_Ab4_to_Db5": 41.1,
+          "high_belt_gt_Db5": 10.2
+        }
+      },
+      "breathiness_and_timbre": {
+        "hnr_comb_median_db": 18.75,
+        "h1_minus_h2_median_db": 0.85,
+        "hf_breath_noise_ratio_db": -20.08,
+        "singer_formant_ring_db": -18.1,
+        "spectral_tilt_db_per_oct": -2.48
+      },
+      "articulation": {
+        "hf_attack_slope_max_db_per_20ms": 9.23,
+        "hf_attack_slope_top3_mean_db_per_20ms": 8.27,
+        "hf_transient_crest_db": 7.87
+      },
+      "semantics": {
+        "category": "quest_persistence",
+        "is_vulnerable_or_plea": false,
+        "rationale": "Rejecting generic textbook answers"
+      },
+      "exertion_index": {
+        "aei_score": 0.247,
+        "rank_of_42": 20,
+        "components_z": {
+          "z_pitch_p90": 0.64,
+          "z_center_loudness": 0.44,
+          "z_sustain_duration": -0.29,
+          "z_singer_formant_ring": -0.09
+        }
+      }
+    },
+    {
+      "line_id": 26,
+      "section_id": "S08",
+      "section_name": "Bridge",
+      "jp_text": "僕だけの「らしい」答えを",
+      "is_non_lexical": false,
+      "mora_count": 12,
+      "phase1_window_s": [
+        141.8,
+        149.4
+      ],
+      "audited_window_s": [
+        141.8,
+        149.4
+      ],
+      "duration_s": 7.6,
+      "mora_per_sec": 1.58,
+      "texture_regime": "Dense_FullBand_Wall",
+      "accompaniment_contamination_risk": "High",
+      "vocal_layering": "lead_center_belt_plus_wide_harmony_bed",
+      "confidence_grades": {
+        "pitch": "A",
+        "loudness_ratio": "B",
+        "breathiness_hnr": "C",
+        "consonant_attack": "B"
+      },
+      "dynamics_and_interplay": {
+        "mix_rms_db": -8.14,
+        "mid_rms_db": -8.84,
+        "side_rms_db": -16.42,
+        "mid_vocal_band_db": -11.37,
+        "center_vocal_band_db": -13.13,
+        "low_accomp_lt250hz_db": -13.94,
+        "vocal_to_accomp_ratio_db": -1.13,
+        "stereo_width_vocal_band": 0.417,
+        "lr_corr_vocal_band": 0.705,
+        "line_dynamic_range_db": 4.85
+      },
+      "pitch_and_register": {
+        "voiced_ratio": 0.744,
+        "f0_min_hz": 318.4,
+        "f0_p10_hz": 410.5,
+        "f0_median_hz": 523.3,
+        "f0_median_note": "C5+0",
+        "f0_p90_hz": 625.9,
+        "f0_max_hz": 644.2,
+        "f0_max_note": "E5-40",
+        "pitch_range_semitones": 12.2,
+        "max_continuous_sustain_s": 1.24,
+        "register_pct": {
+          "chest_lt_Ab4": 15.3,
+          "mid_mix_Ab4_to_Db5": 41.1,
+          "high_belt_gt_Db5": 43.6
+        }
+      },
+      "breathiness_and_timbre": {
+        "hnr_comb_median_db": 21.09,
+        "h1_minus_h2_median_db": 3.46,
+        "hf_breath_noise_ratio_db": -26.24,
+        "singer_formant_ring_db": -13.9,
+        "spectral_tilt_db_per_oct": -1.34
+      },
+      "articulation": {
+        "hf_attack_slope_max_db_per_20ms": 11.64,
+        "hf_attack_slope_top3_mean_db_per_20ms": 7.78,
+        "hf_transient_crest_db": 10.23
+      },
+      "semantics": {
+        "category": "identity_declaration",
+        "is_vulnerable_or_plea": false,
+        "rationale": "Claiming my own authentic 'rashii' answer (1st '僕')"
+      },
+      "exertion_index": {
+        "aei_score": 0.871,
+        "rank_of_42": 4,
+        "components_z": {
+          "z_pitch_p90": 0.88,
+          "z_center_loudness": 0.66,
+          "z_sustain_duration": 1.17,
+          "z_singer_formant_ring": 0.86
+        }
+      }
+    },
+    {
+      "line_id": 27,
+      "section_id": "S09",
+      "section_name": "Chorus 2 (Ochikabi)",
+      "jp_text": "何千と光っていたって",
+      "is_non_lexical": false,
+      "mora_count": 13,
+      "phase1_window_s": [
+        151.0,
+        153.7
+      ],
+      "audited_window_s": [
+        151.0,
+        153.7
+      ],
+      "duration_s": 2.7,
+      "mora_per_sec": 4.81,
+      "texture_regime": "Sparse/Exposed",
+      "accompaniment_contamination_risk": "Low",
+      "vocal_layering": "single_exposed_bare",
+      "confidence_grades": {
+        "pitch": "A",
+        "loudness_ratio": "A",
+        "breathiness_hnr": "A",
+        "consonant_attack": "A"
+      },
+      "dynamics_and_interplay": {
+        "mix_rms_db": -15.0,
+        "mid_rms_db": -15.33,
+        "side_rms_db": -26.38,
+        "mid_vocal_band_db": -16.0,
+        "center_vocal_band_db": -16.88,
+        "low_accomp_lt250hz_db": -30.54,
+        "vocal_to_accomp_ratio_db": 8.09,
+        "stereo_width_vocal_band": 0.272,
+        "lr_corr_vocal_band": 0.862,
+        "line_dynamic_range_db": 13.63
+      },
+      "pitch_and_register": {
+        "voiced_ratio": 0.798,
+        "f0_min_hz": 383.0,
+        "f0_p10_hz": 399.8,
+        "f0_median_hz": 485.4,
+        "f0_median_note": "B4-30",
+        "f0_p90_hz": 625.9,
+        "f0_max_hz": 640.5,
+        "f0_max_note": "E5-50",
+        "pitch_range_semitones": 8.9,
+        "max_continuous_sustain_s": 0.23,
+        "register_pct": {
+          "chest_lt_Ab4": 13.2,
+          "mid_mix_Ab4_to_Db5": 58.6,
+          "high_belt_gt_Db5": 28.2
+        }
+      },
+      "breathiness_and_timbre": {
+        "hnr_comb_median_db": 23.18,
+        "h1_minus_h2_median_db": 5.73,
+        "hf_breath_noise_ratio_db": -23.0,
+        "singer_formant_ring_db": -28.24,
+        "spectral_tilt_db_per_oct": -2.26
+      },
+      "articulation": {
+        "hf_attack_slope_max_db_per_20ms": 20.94,
+        "hf_attack_slope_top3_mean_db_per_20ms": 18.87,
+        "hf_transient_crest_db": 14.43
+      },
+      "semantics": {
+        "category": "quest_persistence",
+        "is_vulnerable_or_plea": false,
+        "rationale": "Quiet chorus concessive resilience"
+      },
+      "exertion_index": {
+        "aei_score": -0.462,
+        "rank_of_42": 30,
+        "components_z": {
+          "z_pitch_p90": 0.88,
+          "z_center_loudness": -0.49,
+          "z_sustain_duration": -0.49,
+          "z_singer_formant_ring": -2.4
+        }
+      }
+    },
+    {
+      "line_id": 28,
+      "section_id": "S09",
+      "section_name": "Chorus 2 (Ochikabi)",
+      "jp_text": "たった一つを描いていた",
+      "is_non_lexical": false,
+      "mora_count": 13,
+      "phase1_window_s": [
+        153.7,
+        156.5
+      ],
+      "audited_window_s": [
+        153.7,
+        156.5
+      ],
+      "duration_s": 2.8,
+      "mora_per_sec": 4.64,
+      "texture_regime": "Sparse/Exposed",
+      "accompaniment_contamination_risk": "Low",
+      "vocal_layering": "single_exposed_bare",
+      "confidence_grades": {
+        "pitch": "A",
+        "loudness_ratio": "A",
+        "breathiness_hnr": "A",
+        "consonant_attack": "A"
+      },
+      "dynamics_and_interplay": {
+        "mix_rms_db": -15.1,
+        "mid_rms_db": -15.52,
+        "side_rms_db": -25.43,
+        "mid_vocal_band_db": -15.96,
+        "center_vocal_band_db": -17.13,
+        "low_accomp_lt250hz_db": -38.03,
+        "vocal_to_accomp_ratio_db": 8.07,
+        "stereo_width_vocal_band": 0.327,
+        "lr_corr_vocal_band": 0.807,
+        "line_dynamic_range_db": 14.31
+      },
+      "pitch_and_register": {
+        "voiced_ratio": 0.776,
+        "f0_min_hz": 207.7,
+        "f0_p10_hz": 208.9,
+        "f0_median_hz": 420.1,
+        "f0_median_note": "G♯4+20",
+        "f0_p90_hz": 615.1,
+        "f0_max_hz": 625.9,
+        "f0_max_note": "D♯5+10",
+        "pitch_range_semitones": 19.1,
+        "max_continuous_sustain_s": 0.3,
+        "register_pct": {
+          "chest_lt_Ab4": 40.8,
+          "mid_mix_Ab4_to_Db5": 42.7,
+          "high_belt_gt_Db5": 16.5
+        }
+      },
+      "breathiness_and_timbre": {
+        "hnr_comb_median_db": 21.88,
+        "h1_minus_h2_median_db": -1.36,
+        "hf_breath_noise_ratio_db": -21.19,
+        "singer_formant_ring_db": -27.19,
+        "spectral_tilt_db_per_oct": -1.98
+      },
+      "articulation": {
+        "hf_attack_slope_max_db_per_20ms": 30.04,
+        "hf_attack_slope_top3_mean_db_per_20ms": 27.31,
+        "hf_transient_crest_db": 15.92
+      },
+      "semantics": {
+        "category": "quest_persistence",
+        "is_vulnerable_or_plea": false,
+        "rationale": "Quiet chorus singular vision"
+      },
+      "exertion_index": {
+        "aei_score": -0.433,
+        "rank_of_42": 28,
+        "components_z": {
+          "z_pitch_p90": 0.82,
+          "z_center_loudness": -0.57,
+          "z_sustain_duration": -0.38,
+          "z_singer_formant_ring": -2.17
+        }
+      }
+    },
+    {
+      "line_id": 29,
+      "section_id": "S09",
+      "section_name": "Chorus 2 (Ochikabi)",
+      "jp_text": "その星の行方はどこ？",
+      "is_non_lexical": false,
+      "mora_count": 11,
+      "phase1_window_s": [
+        156.7,
+        161.2
+      ],
+      "audited_window_s": [
+        156.7,
+        161.2
+      ],
+      "duration_s": 4.5,
+      "mora_per_sec": 2.44,
+      "texture_regime": "Sparse/Exposed",
+      "accompaniment_contamination_risk": "Low",
+      "vocal_layering": "single_exposed_bare_headmix",
+      "confidence_grades": {
+        "pitch": "A",
+        "loudness_ratio": "A",
+        "breathiness_hnr": "A",
+        "consonant_attack": "A"
+      },
+      "dynamics_and_interplay": {
+        "mix_rms_db": -14.88,
+        "mid_rms_db": -15.54,
+        "side_rms_db": -23.37,
+        "mid_vocal_band_db": -17.46,
+        "center_vocal_band_db": -18.91,
+        "low_accomp_lt250hz_db": -30.5,
+        "vocal_to_accomp_ratio_db": 3.7,
+        "stereo_width_vocal_band": 0.479,
+        "lr_corr_vocal_band": 0.627,
+        "line_dynamic_range_db": 11.29
+      },
+      "pitch_and_register": {
+        "voiced_ratio": 0.793,
+        "f0_min_hz": 207.7,
+        "f0_p10_hz": 269.3,
+        "f0_median_hz": 312.9,
+        "f0_median_note": "D♯4+10",
+        "f0_p90_hz": 412.9,
+        "f0_max_hz": 422.6,
+        "f0_max_note": "G♯4+30",
+        "pitch_range_semitones": 12.3,
+        "max_continuous_sustain_s": 0.39,
+        "register_pct": {
+          "chest_lt_Ab4": 91.2,
+          "mid_mix_Ab4_to_Db5": 8.8,
+          "high_belt_gt_Db5": 0.0
+        }
+      },
+      "breathiness_and_timbre": {
+        "hnr_comb_median_db": 27.95,
+        "h1_minus_h2_median_db": 6.66,
+        "hf_breath_noise_ratio_db": -34.69,
+        "singer_formant_ring_db": -25.76,
+        "spectral_tilt_db_per_oct": -5.18
+      },
+      "articulation": {
+        "hf_attack_slope_max_db_per_20ms": 14.19,
+        "hf_attack_slope_top3_mean_db_per_20ms": 13.41,
+        "hf_transient_crest_db": 19.07
+      },
+      "semantics": {
+        "category": "interrogative_riddle",
+        "is_vulnerable_or_plea": true,
+        "rationale": "Vulnerable trajectory anxiety at broken rail: where is it headed?"
+      },
+      "exertion_index": {
+        "aei_score": -0.952,
+        "rank_of_42": 35,
+        "components_z": {
+          "z_pitch_p90": -0.68,
+          "z_center_loudness": -1.12,
+          "z_sustain_duration": -0.23,
+          "z_singer_formant_ring": -1.84
+        }
+      }
+    },
+    {
+      "line_id": 30,
+      "section_id": "S09",
+      "section_name": "Chorus 2 (Ochikabi)",
+      "jp_text": "ないまぜの感情が“大切なもの”なんだ",
+      "is_non_lexical": false,
+      "mora_count": 20,
+      "phase1_window_s": [
+        161.8,
+        167.0
+      ],
+      "audited_window_s": [
+        161.8,
+        167.0
+      ],
+      "duration_s": 5.2,
+      "mora_per_sec": 3.85,
+      "texture_regime": "Sparse/Exposed",
+      "accompaniment_contamination_risk": "Low",
+      "vocal_layering": "single_warming_bare",
+      "confidence_grades": {
+        "pitch": "A",
+        "loudness_ratio": "A",
+        "breathiness_hnr": "A",
+        "consonant_attack": "A"
+      },
+      "dynamics_and_interplay": {
+        "mix_rms_db": -9.27,
+        "mid_rms_db": -9.62,
+        "side_rms_db": -20.31,
+        "mid_vocal_band_db": -13.03,
+        "center_vocal_band_db": -14.38,
+        "low_accomp_lt250hz_db": -12.97,
+        "vocal_to_accomp_ratio_db": -2.14,
+        "stereo_width_vocal_band": 0.367,
+        "lr_corr_vocal_band": 0.763,
+        "line_dynamic_range_db": 10.65
+      },
+      "pitch_and_register": {
+        "voiced_ratio": 0.594,
+        "f0_min_hz": 210.1,
+        "f0_p10_hz": 231.7,
+        "f0_median_hz": 420.1,
+        "f0_median_note": "G♯4+20",
+        "f0_p90_hz": 618.7,
+        "f0_max_hz": 634.5,
+        "f0_max_note": "D♯5+34",
+        "pitch_range_semitones": 19.14,
+        "max_continuous_sustain_s": 0.33,
+        "register_pct": {
+          "chest_lt_Ab4": 44.4,
+          "mid_mix_Ab4_to_Db5": 40.8,
+          "high_belt_gt_Db5": 14.8
+        }
+      },
+      "breathiness_and_timbre": {
+        "hnr_comb_median_db": 21.16,
+        "h1_minus_h2_median_db": 1.33,
+        "hf_breath_noise_ratio_db": -26.16,
+        "singer_formant_ring_db": -18.97,
+        "spectral_tilt_db_per_oct": -3.25
+      },
+      "articulation": {
+        "hf_attack_slope_max_db_per_20ms": 19.09,
+        "hf_attack_slope_top3_mean_db_per_20ms": 17.8,
+        "hf_transient_crest_db": 8.51
+      },
+      "semantics": {
+        "category": "identity_declaration",
+        "is_vulnerable_or_plea": false,
+        "rationale": "Epiphany: tangled emotions ARE the 'precious thing'"
+      },
+      "exertion_index": {
+        "aei_score": 0.212,
+        "rank_of_42": 21,
+        "components_z": {
+          "z_pitch_p90": 0.84,
+          "z_center_loudness": 0.28,
+          "z_sustain_duration": -0.33,
+          "z_singer_formant_ring": -0.29
+        }
+      }
+    },
+    {
+      "line_id": 31,
+      "section_id": "S09",
+      "section_name": "Chorus 2 (Ochikabi)",
+      "jp_text": "ねえ",
+      "is_non_lexical": false,
+      "mora_count": 2,
+      "phase1_window_s": [
+        167.2,
+        168.5
+      ],
+      "audited_window_s": [
+        167.4,
+        168.55
+      ],
+      "duration_s": 1.15,
+      "mora_per_sec": 1.74,
+      "texture_regime": "Sparse/Exposed",
+      "accompaniment_contamination_risk": "Low",
+      "vocal_layering": "single_whisper_close_mic",
+      "confidence_grades": {
+        "pitch": "A",
+        "loudness_ratio": "A",
+        "breathiness_hnr": "A",
+        "consonant_attack": "A"
+      },
+      "dynamics_and_interplay": {
+        "mix_rms_db": -9.73,
+        "mid_rms_db": -10.23,
+        "side_rms_db": -19.34,
+        "mid_vocal_band_db": -16.7,
+        "center_vocal_band_db": -19.37,
+        "low_accomp_lt250hz_db": -11.79,
+        "vocal_to_accomp_ratio_db": -8.28,
+        "stereo_width_vocal_band": 0.586,
+        "lr_corr_vocal_band": 0.489,
+        "line_dynamic_range_db": 11.2
+      },
+      "pitch_and_register": {
+        "voiced_ratio": 0.291,
+        "f0_min_hz": 412.9,
+        "f0_p10_hz": 415.3,
+        "f0_median_hz": 437.5,
+        "f0_median_note": "A4-10",
+        "f0_p90_hz": 469.7,
+        "f0_max_hz": 471.6,
+        "f0_max_note": "A♯4+20",
+        "pitch_range_semitones": 2.3,
+        "max_continuous_sustain_s": 0.1,
+        "register_pct": {
+          "chest_lt_Ab4": 8.6,
+          "mid_mix_Ab4_to_Db5": 91.4,
+          "high_belt_gt_Db5": 0.0
+        }
+      },
+      "breathiness_and_timbre": {
+        "hnr_comb_median_db": 18.89,
+        "h1_minus_h2_median_db": 1.39,
+        "hf_breath_noise_ratio_db": -15.42,
+        "singer_formant_ring_db": -15.84,
+        "spectral_tilt_db_per_oct": 0.21
+      },
+      "articulation": {
+        "hf_attack_slope_max_db_per_20ms": 19.96,
+        "hf_attack_slope_top3_mean_db_per_20ms": 15.7,
+        "hf_transient_crest_db": 11.2
+      },
+      "semantics": {
+        "category": "finitude_plea",
+        "is_vulnerable_or_plea": true,
+        "rationale": "Whispered vocative plea: 'Hey...'"
+      },
+      "exertion_index": {
+        "aei_score": -0.492,
+        "rank_of_42": 31,
+        "components_z": {
+          "z_pitch_p90": -0.19,
+          "z_center_loudness": -1.26,
+          "z_sustain_duration": -0.7,
+          "z_singer_formant_ring": 0.42
+        }
+      }
+    },
+    {
+      "line_id": 32,
+      "section_id": "S09",
+      "section_name": "Chorus 2 (Ochikabi)",
+      "jp_text": "聞いてよ",
+      "is_non_lexical": false,
+      "mora_count": 4,
+      "phase1_window_s": [
+        170.5,
+        172.6
+      ],
+      "audited_window_s": [
+        170.4,
+        172.7
+      ],
+      "duration_s": 2.3,
+      "mora_per_sec": 1.74,
+      "texture_regime": "Moderate_Groove_or_Exposed_Build",
+      "accompaniment_contamination_risk": "Moderate",
+      "vocal_layering": "single_raw_cry_belt_exposed",
+      "confidence_grades": {
+        "pitch": "A",
+        "loudness_ratio": "A",
+        "breathiness_hnr": "B",
+        "consonant_attack": "B"
+      },
+      "dynamics_and_interplay": {
+        "mix_rms_db": -7.05,
+        "mid_rms_db": -7.41,
+        "side_rms_db": -18.05,
+        "mid_vocal_band_db": -9.43,
+        "center_vocal_band_db": -10.72,
+        "low_accomp_lt250hz_db": -12.93,
+        "vocal_to_accomp_ratio_db": 1.05,
+        "stereo_width_vocal_band": 0.317,
+        "lr_corr_vocal_band": 0.817,
+        "line_dynamic_range_db": 5.71
+      },
+      "pitch_and_register": {
+        "voiced_ratio": 0.73,
+        "f0_min_hz": 414.8,
+        "f0_p10_hz": 468.6,
+        "f0_median_hz": 526.3,
+        "f0_median_note": "C5+10",
+        "f0_p90_hz": 532.4,
+        "f0_max_hz": 611.6,
+        "f0_max_note": "D♯5-30",
+        "pitch_range_semitones": 6.72,
+        "max_continuous_sustain_s": 1.21,
+        "register_pct": {
+          "chest_lt_Ab4": 2.1,
+          "mid_mix_Ab4_to_Db5": 95.5,
+          "high_belt_gt_Db5": 2.4
+        }
+      },
+      "breathiness_and_timbre": {
+        "hnr_comb_median_db": 25.71,
+        "h1_minus_h2_median_db": -13.22,
+        "hf_breath_noise_ratio_db": -22.42,
+        "singer_formant_ring_db": -5.41,
+        "spectral_tilt_db_per_oct": -2.59
+      },
+      "articulation": {
+        "hf_attack_slope_max_db_per_20ms": 4.84,
+        "hf_attack_slope_top3_mean_db_per_20ms": 4.58,
+        "hf_transient_crest_db": 8.16
+      },
+      "semantics": {
+        "category": "finitude_plea",
+        "is_vulnerable_or_plea": true,
+        "rationale": "Desperate belted plea to be heard: 'Listen to me!'"
+      },
+      "exertion_index": {
+        "aei_score": 1.289,
+        "rank_of_42": 3,
+        "components_z": {
+          "z_pitch_p90": 0.28,
+          "z_center_loudness": 1.41,
+          "z_sustain_duration": 1.12,
+          "z_singer_formant_ring": 2.8
+        }
+      }
+    },
+    {
+      "line_id": 33,
+      "section_id": "S10",
+      "section_name": "Final Chorus",
+      "jp_text": "何千と光っていたって",
+      "is_non_lexical": false,
+      "mora_count": 13,
+      "phase1_window_s": [
+        173.6,
+        176.3
+      ],
+      "audited_window_s": [
+        173.6,
+        176.3
+      ],
+      "duration_s": 2.7,
+      "mora_per_sec": 4.81,
+      "texture_regime": "Dense_FullBand_Wall",
+      "accompaniment_contamination_risk": "High",
+      "vocal_layering": "lead_plus_thick_stereo_harmony_stack",
+      "confidence_grades": {
+        "pitch": "A",
+        "loudness_ratio": "B",
+        "breathiness_hnr": "C",
+        "consonant_attack": "B"
+      },
+      "dynamics_and_interplay": {
+        "mix_rms_db": -7.89,
+        "mid_rms_db": -8.65,
+        "side_rms_db": -15.79,
+        "mid_vocal_band_db": -11.03,
+        "center_vocal_band_db": -12.84,
+        "low_accomp_lt250hz_db": -13.84,
+        "vocal_to_accomp_ratio_db": -1.14,
+        "stereo_width_vocal_band": 0.469,
+        "lr_corr_vocal_band": 0.641,
+        "line_dynamic_range_db": 5.54
+      },
+      "pitch_and_register": {
+        "voiced_ratio": 0.318,
+        "f0_min_hz": 341.1,
+        "f0_p10_hz": 392.0,
+        "f0_median_hz": 474.3,
+        "f0_median_note": "A♯4+30",
+        "f0_p90_hz": 637.9,
+        "f0_max_hz": 647.9,
+        "f0_max_note": "E5-30",
+        "pitch_range_semitones": 11.11,
+        "max_continuous_sustain_s": 0.2,
+        "register_pct": {
+          "chest_lt_Ab4": 23.6,
+          "mid_mix_Ab4_to_Db5": 58.8,
+          "high_belt_gt_Db5": 17.6
+        }
+      },
+      "breathiness_and_timbre": {
+        "hnr_comb_median_db": 22.11,
+        "h1_minus_h2_median_db": -11.41,
+        "hf_breath_noise_ratio_db": -14.97,
+        "singer_formant_ring_db": -14.84,
+        "spectral_tilt_db_per_oct": -2.53
+      },
+      "articulation": {
+        "hf_attack_slope_max_db_per_20ms": 11.31,
+        "hf_attack_slope_top3_mean_db_per_20ms": 9.91,
+        "hf_transient_crest_db": 8.69
+      },
+      "semantics": {
+        "category": "quest_persistence",
+        "is_vulnerable_or_plea": false,
+        "rationale": "Final chorus concessive resilience"
+      },
+      "exertion_index": {
+        "aei_score": 0.534,
+        "rank_of_42": 6,
+        "components_z": {
+          "z_pitch_p90": 0.95,
+          "z_center_loudness": 0.75,
+          "z_sustain_duration": -0.54,
+          "z_singer_formant_ring": 0.65
+        }
+      }
+    },
+    {
+      "line_id": 34,
+      "section_id": "S10",
+      "section_name": "Final Chorus",
+      "jp_text": "たった一つを描いていた",
+      "is_non_lexical": false,
+      "mora_count": 13,
+      "phase1_window_s": [
+        176.3,
+        179.0
+      ],
+      "audited_window_s": [
+        176.3,
+        179.0
+      ],
+      "duration_s": 2.7,
+      "mora_per_sec": 4.81,
+      "texture_regime": "Dense_FullBand_Wall",
+      "accompaniment_contamination_risk": "High",
+      "vocal_layering": "lead_plus_thick_stereo_harmony_stack",
+      "confidence_grades": {
+        "pitch": "A",
+        "loudness_ratio": "B",
+        "breathiness_hnr": "C",
+        "consonant_attack": "B"
+      },
+      "dynamics_and_interplay": {
+        "mix_rms_db": -7.32,
+        "mid_rms_db": -7.98,
+        "side_rms_db": -15.81,
+        "mid_vocal_band_db": -10.7,
+        "center_vocal_band_db": -12.5,
+        "low_accomp_lt250hz_db": -12.37,
+        "vocal_to_accomp_ratio_db": -1.75,
+        "stereo_width_vocal_band": 0.459,
+        "lr_corr_vocal_band": 0.652,
+        "line_dynamic_range_db": 4.49
+      },
+      "pitch_and_register": {
+        "voiced_ratio": 0.401,
+        "f0_min_hz": 407.5,
+        "f0_p10_hz": 410.5,
+        "f0_median_hz": 427.5,
+        "f0_median_note": "A4-50",
+        "f0_p90_hz": 633.1,
+        "f0_max_hz": 646.3,
+        "f0_max_note": "E5-34",
+        "pitch_range_semitones": 7.98,
+        "max_continuous_sustain_s": 0.39,
+        "register_pct": {
+          "chest_lt_Ab4": 15.0,
+          "mid_mix_Ab4_to_Db5": 47.6,
+          "high_belt_gt_Db5": 37.4
+        }
+      },
+      "breathiness_and_timbre": {
+        "hnr_comb_median_db": 17.86,
+        "h1_minus_h2_median_db": -11.26,
+        "hf_breath_noise_ratio_db": -20.44,
+        "singer_formant_ring_db": -18.38,
+        "spectral_tilt_db_per_oct": -3.29
+      },
+      "articulation": {
+        "hf_attack_slope_max_db_per_20ms": 14.97,
+        "hf_attack_slope_top3_mean_db_per_20ms": 9.92,
+        "hf_transient_crest_db": 9.8
+      },
+      "semantics": {
+        "category": "quest_persistence",
+        "is_vulnerable_or_plea": false,
+        "rationale": "Final chorus singular vision"
+      },
+      "exertion_index": {
+        "aei_score": 0.458,
+        "rank_of_42": 13,
+        "components_z": {
+          "z_pitch_p90": 0.93,
+          "z_center_loudness": 0.86,
+          "z_sustain_duration": -0.23,
+          "z_singer_formant_ring": -0.16
+        }
+      }
+    },
+    {
+      "line_id": 35,
+      "section_id": "S10",
+      "section_name": "Final Chorus",
+      "jp_text": "その星の名前は何？",
+      "is_non_lexical": false,
+      "mora_count": 11,
+      "phase1_window_s": [
+        179.1,
+        183.6
+      ],
+      "audited_window_s": [
+        179.1,
+        183.6
+      ],
+      "duration_s": 4.5,
+      "mora_per_sec": 2.44,
+      "texture_regime": "Dense_FullBand_Wall",
+      "accompaniment_contamination_risk": "High",
+      "vocal_layering": "lead_spotlight_with_stop",
+      "confidence_grades": {
+        "pitch": "A",
+        "loudness_ratio": "B",
+        "breathiness_hnr": "C",
+        "consonant_attack": "B"
+      },
+      "dynamics_and_interplay": {
+        "mix_rms_db": -7.79,
+        "mid_rms_db": -8.43,
+        "side_rms_db": -16.4,
+        "mid_vocal_band_db": -11.77,
+        "center_vocal_band_db": -13.84,
+        "low_accomp_lt250hz_db": -12.85,
+        "vocal_to_accomp_ratio_db": -2.58,
+        "stereo_width_vocal_band": 0.474,
+        "lr_corr_vocal_band": 0.634,
+        "line_dynamic_range_db": 5.55
+      },
+      "pitch_and_register": {
+        "voiced_ratio": 0.347,
+        "f0_min_hz": 288.6,
+        "f0_p10_hz": 311.1,
+        "f0_median_hz": 548.0,
+        "f0_median_note": "C♯5-20",
+        "f0_p90_hz": 666.9,
+        "f0_max_hz": 689.0,
+        "f0_max_note": "F5-24",
+        "pitch_range_semitones": 15.06,
+        "max_continuous_sustain_s": 0.28,
+        "register_pct": {
+          "chest_lt_Ab4": 34.2,
+          "mid_mix_Ab4_to_Db5": 16.0,
+          "high_belt_gt_Db5": 49.8
+        }
+      },
+      "breathiness_and_timbre": {
+        "hnr_comb_median_db": 16.87,
+        "h1_minus_h2_median_db": 13.81,
+        "hf_breath_noise_ratio_db": -20.35,
+        "singer_formant_ring_db": -14.89,
+        "spectral_tilt_db_per_oct": -2.2
+      },
+      "articulation": {
+        "hf_attack_slope_max_db_per_20ms": 8.57,
+        "hf_attack_slope_top3_mean_db_per_20ms": 7.44,
+        "hf_transient_crest_db": 8.01
+      },
+      "semantics": {
+        "category": "interrogative_riddle",
+        "is_vulnerable_or_plea": false,
+        "rationale": "Final chorus identity riddle"
+      },
+      "exertion_index": {
+        "aei_score": 0.516,
+        "rank_of_42": 8,
+        "components_z": {
+          "z_pitch_p90": 1.12,
+          "z_center_loudness": 0.44,
+          "z_sustain_duration": -0.41,
+          "z_singer_formant_ring": 0.64
+        }
+      }
+    },
+    {
+      "line_id": 36,
+      "section_id": "S10",
+      "section_name": "Final Chorus",
+      "jp_text": "ないまぜの感情で 何かを掴もうとして",
+      "is_non_lexical": false,
+      "mora_count": 21,
+      "phase1_window_s": [
+        184.2,
+        189.2
+      ],
+      "audited_window_s": [
+        184.2,
+        189.2
+      ],
+      "duration_s": 5.0,
+      "mora_per_sec": 4.2,
+      "texture_regime": "Dense_FullBand_Wall",
+      "accompaniment_contamination_risk": "High",
+      "vocal_layering": "lead_plus_thick_stereo_harmony_stack",
+      "confidence_grades": {
+        "pitch": "A",
+        "loudness_ratio": "B",
+        "breathiness_hnr": "C",
+        "consonant_attack": "B"
+      },
+      "dynamics_and_interplay": {
+        "mix_rms_db": -7.55,
+        "mid_rms_db": -8.29,
+        "side_rms_db": -15.64,
+        "mid_vocal_band_db": -10.79,
+        "center_vocal_band_db": -12.61,
+        "low_accomp_lt250hz_db": -13.34,
+        "vocal_to_accomp_ratio_db": -1.28,
+        "stereo_width_vocal_band": 0.474,
+        "lr_corr_vocal_band": 0.633,
+        "line_dynamic_range_db": 5.13
+      },
+      "pitch_and_register": {
+        "voiced_ratio": 0.433,
+        "f0_min_hz": 388.5,
+        "f0_p10_hz": 399.3,
+        "f0_median_hz": 471.6,
+        "f0_median_note": "A♯4+20",
+        "f0_p90_hz": 647.9,
+        "f0_max_hz": 710.7,
+        "f0_max_note": "F5+30",
+        "pitch_range_semitones": 10.46,
+        "max_continuous_sustain_s": 0.28,
+        "register_pct": {
+          "chest_lt_Ab4": 21.4,
+          "mid_mix_Ab4_to_Db5": 44.0,
+          "high_belt_gt_Db5": 34.6
+        }
+      },
+      "breathiness_and_timbre": {
+        "hnr_comb_median_db": 18.28,
+        "h1_minus_h2_median_db": -12.33,
+        "hf_breath_noise_ratio_db": -18.36,
+        "singer_formant_ring_db": -16.49,
+        "spectral_tilt_db_per_oct": -2.54
+      },
+      "articulation": {
+        "hf_attack_slope_max_db_per_20ms": 10.75,
+        "hf_attack_slope_top3_mean_db_per_20ms": 9.26,
+        "hf_transient_crest_db": 7.19
+      },
+      "semantics": {
+        "category": "quest_persistence",
+        "is_vulnerable_or_plea": false,
+        "rationale": "Reclaimed mixed emotions after L30 epiphany"
+      },
+      "exertion_index": {
+        "aei_score": 0.524,
+        "rank_of_42": 7,
+        "components_z": {
+          "z_pitch_p90": 1.01,
+          "z_center_loudness": 0.82,
+          "z_sustain_duration": -0.41,
+          "z_singer_formant_ring": 0.27
+        }
+      }
+    },
+    {
+      "line_id": 37,
+      "section_id": "S10",
+      "section_name": "Final Chorus",
+      "jp_text": "幾度も転んだけど",
+      "is_non_lexical": false,
+      "mora_count": 10,
+      "phase1_window_s": [
+        189.4,
+        193.2
+      ],
+      "audited_window_s": [
+        189.4,
+        193.2
+      ],
+      "duration_s": 3.8,
+      "mora_per_sec": 2.63,
+      "texture_regime": "Dense_FullBand_Wall",
+      "accompaniment_contamination_risk": "High",
+      "vocal_layering": "lead_plus_thick_stereo_harmony_stack",
+      "confidence_grades": {
+        "pitch": "A",
+        "loudness_ratio": "B",
+        "breathiness_hnr": "C",
+        "consonant_attack": "B"
+      },
+      "dynamics_and_interplay": {
+        "mix_rms_db": -7.77,
+        "mid_rms_db": -8.48,
+        "side_rms_db": -16.02,
+        "mid_vocal_band_db": -11.33,
+        "center_vocal_band_db": -13.21,
+        "low_accomp_lt250hz_db": -12.88,
+        "vocal_to_accomp_ratio_db": -2.05,
+        "stereo_width_vocal_band": 0.477,
+        "lr_corr_vocal_band": 0.629,
+        "line_dynamic_range_db": 5.89
+      },
+      "pitch_and_register": {
+        "voiced_ratio": 0.702,
+        "f0_min_hz": 455.5,
+        "f0_p10_hz": 485.4,
+        "f0_median_hz": 554.4,
+        "f0_median_note": "C♯5+0",
+        "f0_p90_hz": 622.3,
+        "f0_max_hz": 633.1,
+        "f0_max_note": "D♯5+30",
+        "pitch_range_semitones": 5.7,
+        "max_continuous_sustain_s": 0.35,
+        "register_pct": {
+          "chest_lt_Ab4": 0.0,
+          "mid_mix_Ab4_to_Db5": 49.3,
+          "high_belt_gt_Db5": 50.7
+        }
+      },
+      "breathiness_and_timbre": {
+        "hnr_comb_median_db": 18.59,
+        "h1_minus_h2_median_db": -0.48,
+        "hf_breath_noise_ratio_db": -20.18,
+        "singer_formant_ring_db": -16.07,
+        "spectral_tilt_db_per_oct": -2.67
+      },
+      "articulation": {
+        "hf_attack_slope_max_db_per_20ms": 7.62,
+        "hf_attack_slope_top3_mean_db_per_20ms": 7.03,
+        "hf_transient_crest_db": 7.43
+      },
+      "semantics": {
+        "category": "quest_persistence",
+        "is_vulnerable_or_plea": false,
+        "rationale": "Forgiving resilience: fell countless times, yet (けど)"
+      },
+      "exertion_index": {
+        "aei_score": 0.465,
+        "rank_of_42": 11,
+        "components_z": {
+          "z_pitch_p90": 0.86,
+          "z_center_loudness": 0.64,
+          "z_sustain_duration": -0.29,
+          "z_singer_formant_ring": 0.37
+        }
+      }
+    },
+    {
+      "line_id": 38,
+      "section_id": "S10",
+      "section_name": "Final Chorus",
+      "jp_text": "まだここで歌ってる",
+      "is_non_lexical": false,
+      "mora_count": 10,
+      "phase1_window_s": [
+        194.8,
+        198.4
+      ],
+      "audited_window_s": [
+        194.8,
+        198.4
+      ],
+      "duration_s": 3.6,
+      "mora_per_sec": 2.78,
+      "texture_regime": "Dense_FullBand_Wall",
+      "accompaniment_contamination_risk": "High",
+      "vocal_layering": "lead_plus_thick_stereo_harmony_stack",
+      "confidence_grades": {
+        "pitch": "A",
+        "loudness_ratio": "B",
+        "breathiness_hnr": "C",
+        "consonant_attack": "B"
+      },
+      "dynamics_and_interplay": {
+        "mix_rms_db": -7.72,
+        "mid_rms_db": -8.45,
+        "side_rms_db": -15.78,
+        "mid_vocal_band_db": -11.87,
+        "center_vocal_band_db": -14.01,
+        "low_accomp_lt250hz_db": -12.49,
+        "vocal_to_accomp_ratio_db": -3.19,
+        "stereo_width_vocal_band": 0.509,
+        "lr_corr_vocal_band": 0.589,
+        "line_dynamic_range_db": 6.66
+      },
+      "pitch_and_register": {
+        "voiced_ratio": 0.29,
+        "f0_min_hz": 291.3,
+        "f0_p10_hz": 311.0,
+        "f0_median_hz": 412.9,
+        "f0_median_note": "G♯4-10",
+        "f0_p90_hz": 425.0,
+        "f0_max_hz": 432.4,
+        "f0_max_note": "A4-30",
+        "pitch_range_semitones": 6.84,
+        "max_continuous_sustain_s": 0.39,
+        "register_pct": {
+          "chest_lt_Ab4": 58.9,
+          "mid_mix_Ab4_to_Db5": 41.1,
+          "high_belt_gt_Db5": 0.0
+        }
+      },
+      "breathiness_and_timbre": {
+        "hnr_comb_median_db": 14.87,
+        "h1_minus_h2_median_db": -3.55,
+        "hf_breath_noise_ratio_db": -21.46,
+        "singer_formant_ring_db": -18.01,
+        "spectral_tilt_db_per_oct": -3.29
+      },
+      "articulation": {
+        "hf_attack_slope_max_db_per_20ms": 8.5,
+        "hf_attack_slope_top3_mean_db_per_20ms": 8.36,
+        "hf_transient_crest_db": 4.52
+      },
+      "semantics": {
+        "category": "quest_persistence",
+        "is_vulnerable_or_plea": false,
+        "rationale": "Triumphant persistence: still singing here"
+      },
+      "exertion_index": {
+        "aei_score": -0.113,
+        "rank_of_42": 26,
+        "components_z": {
+          "z_pitch_p90": -0.57,
+          "z_center_loudness": 0.39,
+          "z_sustain_duration": -0.23,
+          "z_singer_formant_ring": -0.07
+        }
+      }
+    },
+    {
+      "line_id": 39,
+      "section_id": "S11",
+      "section_name": "Outro / Coda",
+      "jp_text": "（ああー）",
+      "is_non_lexical": true,
+      "mora_count": 3,
+      "phase1_window_s": [
+        198.5,
+        199.8
+      ],
+      "audited_window_s": [
+        198.5,
+        199.8
+      ],
+      "duration_s": 1.3,
+      "mora_per_sec": 2.31,
+      "texture_regime": "Dense_FullBand_Wall",
+      "accompaniment_contamination_risk": "High",
+      "vocal_layering": "lead_plus_soaring_harmony_choir",
+      "confidence_grades": {
+        "pitch": "A",
+        "loudness_ratio": "B",
+        "breathiness_hnr": "C",
+        "consonant_attack": "B"
+      },
+      "dynamics_and_interplay": {
+        "mix_rms_db": -7.45,
+        "mid_rms_db": -8.12,
+        "side_rms_db": -15.92,
+        "mid_vocal_band_db": -10.62,
+        "center_vocal_band_db": -12.44,
+        "low_accomp_lt250hz_db": -12.7,
+        "vocal_to_accomp_ratio_db": -1.44,
+        "stereo_width_vocal_band": 0.443,
+        "lr_corr_vocal_band": 0.672,
+        "line_dynamic_range_db": 5.05
+      },
+      "pitch_and_register": {
+        "voiced_ratio": 0.429,
+        "f0_min_hz": 412.9,
+        "f0_p10_hz": 415.3,
+        "f0_median_hz": 436.3,
+        "f0_median_note": "A4-15",
+        "f0_p90_hz": 577.2,
+        "f0_max_hz": 584.0,
+        "f0_max_note": "D5-10",
+        "pitch_range_semitones": 6.0,
+        "max_continuous_sustain_s": 0.26,
+        "register_pct": {
+          "chest_lt_Ab4": 9.4,
+          "mid_mix_Ab4_to_Db5": 78.1,
+          "high_belt_gt_Db5": 12.5
+        }
+      },
+      "breathiness_and_timbre": {
+        "hnr_comb_median_db": 17.93,
+        "h1_minus_h2_median_db": -20.43,
+        "hf_breath_noise_ratio_db": -22.24,
+        "singer_formant_ring_db": -15.16,
+        "spectral_tilt_db_per_oct": -3.86
+      },
+      "articulation": {
+        "hf_attack_slope_max_db_per_20ms": 3.04,
+        "hf_attack_slope_top3_mean_db_per_20ms": 2.44,
+        "hf_transient_crest_db": 3.74
+      },
+      "semantics": {
+        "category": "non_lexical_release",
+        "is_vulnerable_or_plea": false,
+        "rationale": "Ecstatic non-lexical launch cry"
+      },
+      "exertion_index": {
+        "aei_score": 0.464,
+        "rank_of_42": 12,
+        "components_z": {
+          "z_pitch_p90": 0.58,
+          "z_center_loudness": 0.88,
+          "z_sustain_duration": -0.44,
+          "z_singer_formant_ring": 0.58
+        }
+      }
+    },
+    {
+      "line_id": 40,
+      "section_id": "S11",
+      "section_name": "Outro / Coda",
+      "jp_text": "だって僕は星だから",
+      "is_non_lexical": false,
+      "mora_count": 11,
+      "phase1_window_s": [
+        200.2,
+        207.4
+      ],
+      "audited_window_s": [
+        200.2,
+        207.25
+      ],
+      "duration_s": 7.05,
+      "mora_per_sec": 1.56,
+      "texture_regime": "Dense_FullBand_Wall",
+      "accompaniment_contamination_risk": "High",
+      "vocal_layering": "lead_center_heroic_plus_wide_harmony_stack",
+      "confidence_grades": {
+        "pitch": "A",
+        "loudness_ratio": "B",
+        "breathiness_hnr": "C",
+        "consonant_attack": "B"
+      },
+      "dynamics_and_interplay": {
+        "mix_rms_db": -7.6,
+        "mid_rms_db": -8.07,
+        "side_rms_db": -17.53,
+        "mid_vocal_band_db": -10.02,
+        "center_vocal_band_db": -11.48,
+        "low_accomp_lt250hz_db": -14.43,
+        "vocal_to_accomp_ratio_db": 1.22,
+        "stereo_width_vocal_band": 0.333,
+        "lr_corr_vocal_band": 0.801,
+        "line_dynamic_range_db": 4.74
+      },
+      "pitch_and_register": {
+        "voiced_ratio": 0.793,
+        "f0_min_hz": 300.5,
+        "f0_p10_hz": 412.9,
+        "f0_median_hz": 520.2,
+        "f0_median_note": "C5-10",
+        "f0_p90_hz": 532.4,
+        "f0_max_hz": 538.6,
+        "f0_max_note": "C♯5-50",
+        "pitch_range_semitones": 10.1,
+        "max_continuous_sustain_s": 3.27,
+        "register_pct": {
+          "chest_lt_Ab4": 10.7,
+          "mid_mix_Ab4_to_Db5": 89.3,
+          "high_belt_gt_Db5": 0.0
+        }
+      },
+      "breathiness_and_timbre": {
+        "hnr_comb_median_db": 19.62,
+        "h1_minus_h2_median_db": -14.59,
+        "hf_breath_noise_ratio_db": -21.92,
+        "singer_formant_ring_db": -9.23,
+        "spectral_tilt_db_per_oct": -2.3
+      },
+      "articulation": {
+        "hf_attack_slope_max_db_per_20ms": 9.0,
+        "hf_attack_slope_top3_mean_db_per_20ms": 8.43,
+        "hf_transient_crest_db": 6.57
+      },
+      "semantics": {
+        "category": "identity_declaration",
+        "is_vulnerable_or_plea": false,
+        "rationale": "Grand title resolution: 'Because I am a star' (2nd '僕')"
+      },
+      "exertion_index": {
+        "aei_score": 1.722,
+        "rank_of_42": 1,
+        "components_z": {
+          "z_pitch_p90": 0.28,
+          "z_center_loudness": 1.17,
+          "z_sustain_duration": 4.51,
+          "z_singer_formant_ring": 1.93
+        }
+      }
+    },
+    {
+      "line_id": 41,
+      "section_id": "S11",
+      "section_name": "Outro / Coda",
+      "jp_text": "まだここで歌ってる",
+      "is_non_lexical": false,
+      "mora_count": 10,
+      "phase1_window_s": [
+        211.0,
+        215.8
+      ],
+      "audited_window_s": [
+        211.0,
+        216.1
+      ],
+      "duration_s": 5.1,
+      "mora_per_sec": 1.96,
+      "texture_regime": "Dense_FullBand_Wall",
+      "accompaniment_contamination_risk": "High",
+      "vocal_layering": "lead_plus_wide_harmony_stack",
+      "confidence_grades": {
+        "pitch": "A",
+        "loudness_ratio": "B",
+        "breathiness_hnr": "C",
+        "consonant_attack": "B"
+      },
+      "dynamics_and_interplay": {
+        "mix_rms_db": -7.77,
+        "mid_rms_db": -8.28,
+        "side_rms_db": -17.3,
+        "mid_vocal_band_db": -11.2,
+        "center_vocal_band_db": -13.21,
+        "low_accomp_lt250hz_db": -13.16,
+        "vocal_to_accomp_ratio_db": -1.47,
+        "stereo_width_vocal_band": 0.402,
+        "lr_corr_vocal_band": 0.721,
+        "line_dynamic_range_db": 4.72
+      },
+      "pitch_and_register": {
+        "voiced_ratio": 0.662,
+        "f0_min_hz": 261.1,
+        "f0_p10_hz": 280.6,
+        "f0_median_hz": 417.7,
+        "f0_median_note": "G♯4+10",
+        "f0_p90_hz": 422.6,
+        "f0_max_hz": 629.5,
+        "f0_max_note": "D♯5+20",
+        "pitch_range_semitones": 15.24,
+        "max_continuous_sustain_s": 1.47,
+        "register_pct": {
+          "chest_lt_Ab4": 36.4,
+          "mid_mix_Ab4_to_Db5": 60.1,
+          "high_belt_gt_Db5": 3.4
+        }
+      },
+      "breathiness_and_timbre": {
+        "hnr_comb_median_db": 15.16,
+        "h1_minus_h2_median_db": -2.66,
+        "hf_breath_noise_ratio_db": -24.36,
+        "singer_formant_ring_db": -14.87,
+        "spectral_tilt_db_per_oct": -2.95
+      },
+      "articulation": {
+        "hf_attack_slope_max_db_per_20ms": 10.39,
+        "hf_attack_slope_top3_mean_db_per_20ms": 8.43,
+        "hf_transient_crest_db": 4.81
+      },
+      "semantics": {
+        "category": "quest_persistence",
+        "is_vulnerable_or_plea": false,
+        "rationale": "Final lexical thesis: still singing here"
+      },
+      "exertion_index": {
+        "aei_score": 0.453,
+        "rank_of_42": 14,
+        "components_z": {
+          "z_pitch_p90": -0.59,
+          "z_center_loudness": 0.64,
+          "z_sustain_duration": 1.55,
+          "z_singer_formant_ring": 0.64
+        }
+      }
+    },
+    {
+      "line_id": 42,
+      "section_id": "S11",
+      "section_name": "Outro / Coda",
+      "jp_text": "（はぁーーー）",
+      "is_non_lexical": true,
+      "mora_count": 4,
+      "phase1_window_s": [
+        216.2,
+        219.5
+      ],
+      "audited_window_s": [
+        216.3,
+        219.55
+      ],
+      "duration_s": 3.25,
+      "mora_per_sec": 1.23,
+      "texture_regime": "Dense_FullBand_Wall",
+      "accompaniment_contamination_risk": "High",
+      "vocal_layering": "lead_plus_lush_harmony_choir",
+      "confidence_grades": {
+        "pitch": "A",
+        "loudness_ratio": "B",
+        "breathiness_hnr": "C",
+        "consonant_attack": "B"
+      },
+      "dynamics_and_interplay": {
+        "mix_rms_db": -7.21,
+        "mid_rms_db": -7.64,
+        "side_rms_db": -17.47,
+        "mid_vocal_band_db": -9.47,
+        "center_vocal_band_db": -11.11,
+        "low_accomp_lt250hz_db": -13.78,
+        "vocal_to_accomp_ratio_db": 1.13,
+        "stereo_width_vocal_band": 0.331,
+        "lr_corr_vocal_band": 0.803,
+        "line_dynamic_range_db": 2.36
+      },
+      "pitch_and_register": {
+        "voiced_ratio": 0.92,
+        "f0_min_hz": 440.7,
+        "f0_p10_hz": 463.5,
+        "f0_median_hz": 468.9,
+        "f0_median_note": "A♯4+10",
+        "f0_p90_hz": 474.3,
+        "f0_max_hz": 479.8,
+        "f0_max_note": "B4-50",
+        "pitch_range_semitones": 1.47,
+        "max_continuous_sustain_s": 2.62,
+        "register_pct": {
+          "chest_lt_Ab4": 0.0,
+          "mid_mix_Ab4_to_Db5": 100.0,
+          "high_belt_gt_Db5": 0.0
+        }
+      },
+      "breathiness_and_timbre": {
+        "hnr_comb_median_db": 19.2,
+        "h1_minus_h2_median_db": -13.7,
+        "hf_breath_noise_ratio_db": -22.92,
+        "singer_formant_ring_db": -11.41,
+        "spectral_tilt_db_per_oct": -2.47
+      },
+      "articulation": {
+        "hf_attack_slope_max_db_per_20ms": 4.79,
+        "hf_attack_slope_top3_mean_db_per_20ms": 3.75,
+        "hf_transient_crest_db": 3.17
+      },
+      "semantics": {
+        "category": "non_lexical_release",
+        "is_vulnerable_or_plea": false,
+        "rationale": "Soaring non-lexical vocalise finale"
+      },
+      "exertion_index": {
+        "aei_score": 1.313,
+        "rank_of_42": 2,
+        "components_z": {
+          "z_pitch_p90": -0.16,
+          "z_center_loudness": 1.29,
+          "z_sustain_duration": 3.44,
+          "z_singer_formant_ring": 1.43
+        }
+      }
+    }
+  ],
+  "sustained_notes_vibrato": [
+    {
+      "id": "SN01",
+      "label": "Pre-Ch 1 Break Low Anchor 'Yoru (ru---)'",
+      "line_id": 8,
+      "section_id": "S04",
+      "lyric_syllable": "夜（るーーー）",
+      "nominal_note": "Ab3 (with brief G3 dip)",
+      "nominal_hz": 207.65,
+      "start_s": 58.6,
+      "end_s": 59.35,
+      "duration_s": 0.75,
+      "tracked_harmonic": "H1",
+      "median_hz": 206.13,
+      "dev_from_a440_cents": -12.7,
+      "dev_from_track_441p27_cents": -17.7,
+      "onset_scoop_cents": 45.8,
+      "straight_tone_rms_cents": null,
+      "vibrato_detected": true,
+      "vibrato_onset_delay_s": 0.143,
+      "vibrato_rate_hz": 5.77,
+      "vibrato_extent_pm_cents": 27.9,
+      "vibrato_p2p_cents": 98.0,
+      "harmonic_balance_core": {
+        "H2_minus_H1_Mid_median_db": -6.66,
+        "H2_minus_H1_Mid_iqr_db": [
+          -7.96,
+          -5.29
+        ],
+        "H2_minus_H1_CenterSub_median_db": -11.13,
+        "H3_minus_H1_Mid_median_db": -16.9,
+        "Side_minus_Mid_H1_db": -24.61,
+        "Side_minus_Mid_H2_db": -5.59,
+        "Side_minus_Mid_H3_db": -3.44
+      },
+      "vibrato_coherence": {
+        "r_H1_vs_H2": 0.969,
+        "r_H2_vs_H3": -0.414
+      },
+      "confidence": "A",
+      "notes": "Follows 'よ' on Bb3 (58.2-58.55s); dips briefly to G3 (193.8-199.2 Hz, ~0.25s @ 58.70-58.90s) before resolving onto true sustained chest floor Ab3 (207-210 Hz, 59.00-59.35s). Confirms Phase I G3 lowest touch as brief lower-neighbor inflection."
+    },
+    {
+      "id": "SN02",
+      "label": "Chorus 1 Peak 'Ikudomo' (Eb5->F5->Eb5)",
+      "line_id": 13,
+      "section_id": "S05",
+      "lyric_syllable": "幾度も（い-く-ど-も）",
+      "nominal_note": "Eb5 (brief F5 apex @ 77.85s)",
+      "nominal_hz": 622.25,
+      "start_s": 77.6,
+      "end_s": 78.12,
+      "duration_s": 0.52,
+      "tracked_harmonic": "H1",
+      "median_hz": 626.68,
+      "dev_from_a440_cents": 12.3,
+      "dev_from_track_441p27_cents": 7.3,
+      "onset_scoop_cents": -90.9,
+      "straight_tone_rms_cents": 82.0,
+      "vibrato_detected": false,
+      "vibrato_onset_delay_s": null,
+      "vibrato_rate_hz": null,
+      "vibrato_extent_pm_cents": null,
+      "vibrato_p2p_cents": null,
+      "harmonic_balance_core": {
+        "H2_minus_H1_Mid_median_db": -10.06,
+        "H2_minus_H1_Mid_iqr_db": [
+          -14.96,
+          -8.19
+        ],
+        "H2_minus_H1_CenterSub_median_db": -10.47,
+        "H3_minus_H1_Mid_median_db": -9.23,
+        "Side_minus_Mid_H1_db": -20.41,
+        "Side_minus_Mid_H2_db": -11.74,
+        "Side_minus_Mid_H3_db": -11.11
+      },
+      "vibrato_coherence": {
+        "r_H1_vs_H2": 0.317,
+        "r_H2_vs_H3": 0.255
+      },
+      "confidence": "A",
+      "notes": "Melodic apex of Chorus 1: Db5 -> Eb5 -> brief F5 (696 Hz @ 77.85s on 'ど') -> Eb5. Corrects Phase I: NOT a sustained note on 'のに' — 'のに' lands on Db5->C5 (79.8-80.5s)."
+    },
+    {
+      "id": "SN03",
+      "label": "Chorus 1 Tail 'Noni---'",
+      "line_id": 13,
+      "section_id": "S05",
+      "lyric_syllable": "のに（のーにー）",
+      "nominal_note": "Db5 -> C5",
+      "nominal_hz": 554.37,
+      "start_s": 79.8,
+      "end_s": 80.55,
+      "duration_s": 0.75,
+      "tracked_harmonic": "H2",
+      "median_hz": 553.5,
+      "dev_from_a440_cents": -2.7,
+      "dev_from_track_441p27_cents": -7.7,
+      "onset_scoop_cents": -86.8,
+      "straight_tone_rms_cents": null,
+      "vibrato_detected": true,
+      "vibrato_onset_delay_s": 0.143,
+      "vibrato_rate_hz": 5.73,
+      "vibrato_extent_pm_cents": 39.7,
+      "vibrato_p2p_cents": 271.5,
+      "harmonic_balance_core": {
+        "H2_minus_H1_Mid_median_db": -10.13,
+        "H2_minus_H1_Mid_iqr_db": [
+          -13.25,
+          1.42
+        ],
+        "H2_minus_H1_CenterSub_median_db": -12.48,
+        "H3_minus_H1_Mid_median_db": -14.14,
+        "Side_minus_Mid_H1_db": -15.37,
+        "Side_minus_Mid_H2_db": -10.61,
+        "Side_minus_Mid_H3_db": -8.89
+      },
+      "vibrato_coherence": {
+        "r_H1_vs_H2": 0.722,
+        "r_H2_vs_H3": 0.357
+      },
+      "confidence": "B",
+      "notes": "Adversative particle sustain 'のに' gliding from Db5 (556 Hz) down to C5 (523 Hz) before guitar/drum turn."
+    },
+    {
+      "id": "SN04",
+      "label": "Bridge Peak 'Owari wo itsuka'",
+      "line_id": 24,
+      "section_id": "S08",
+      "lyric_syllable": "終わりをいつか",
+      "nominal_note": "Eb5",
+      "nominal_hz": 622.25,
+      "start_s": 133.5,
+      "end_s": 134.08,
+      "duration_s": 0.58,
+      "tracked_harmonic": "H1",
+      "median_hz": 619.23,
+      "dev_from_a440_cents": -8.4,
+      "dev_from_track_441p27_cents": -13.4,
+      "onset_scoop_cents": -75.2,
+      "straight_tone_rms_cents": null,
+      "vibrato_detected": true,
+      "vibrato_onset_delay_s": 0.143,
+      "vibrato_rate_hz": 5.87,
+      "vibrato_extent_pm_cents": 72.7,
+      "vibrato_p2p_cents": 198.8,
+      "harmonic_balance_core": {
+        "H2_minus_H1_Mid_median_db": -8.79,
+        "H2_minus_H1_Mid_iqr_db": [
+          -11.04,
+          -4.99
+        ],
+        "H2_minus_H1_CenterSub_median_db": -8.87,
+        "H3_minus_H1_Mid_median_db": -5.68,
+        "Side_minus_Mid_H1_db": -10.75,
+        "Side_minus_Mid_H2_db": -9.01,
+        "Side_minus_Mid_H3_db": -15.19
+      },
+      "vibrato_coherence": {
+        "r_H1_vs_H2": 0.88,
+        "r_H2_vs_H3": 0.672
+      },
+      "confidence": "A",
+      "notes": "Dramatic high Eb5 declamation (~0.55s). Refutes Phase I 'F5 @ 135.85s': 135.6-136.0s is a vocal rest filled by a flat orchestral F5 (699.8 Hz)."
+    },
+    {
+      "id": "SN05",
+      "label": "Bridge Climactic Belt 'Kotae wo---' (pure vowel sustain)",
+      "line_id": 26,
+      "section_id": "S08",
+      "lyric_syllable": "答えを（をーーーーー）",
+      "nominal_note": "Eb5",
+      "nominal_hz": 622.25,
+      "start_s": 147.6,
+      "end_s": 149.36,
+      "duration_s": 1.76,
+      "tracked_harmonic": "H1",
+      "median_hz": 620.56,
+      "dev_from_a440_cents": -4.7,
+      "dev_from_track_441p27_cents": -9.7,
+      "onset_scoop_cents": 0.2,
+      "straight_tone_rms_cents": 9.1,
+      "vibrato_detected": true,
+      "vibrato_onset_delay_s": 0.612,
+      "vibrato_rate_hz": 5.53,
+      "vibrato_extent_pm_cents": 37.0,
+      "vibrato_p2p_cents": 87.3,
+      "harmonic_balance_core": {
+        "H2_minus_H1_Mid_median_db": -2.95,
+        "H2_minus_H1_Mid_iqr_db": [
+          -4.44,
+          -1.6
+        ],
+        "H2_minus_H1_CenterSub_median_db": -2.76,
+        "H3_minus_H1_Mid_median_db": -18.22,
+        "Side_minus_Mid_H1_db": -16.47,
+        "Side_minus_Mid_H2_db": -17.04,
+        "Side_minus_Mid_H3_db": -7.11
+      },
+      "vibrato_coherence": {
+        "r_H1_vs_H2": 0.989,
+        "r_H2_vs_H3": 0.495
+      },
+      "confidence": "S",
+      "notes": "1.76s pure sustained Eb5 vowel (full '答えを' phrase 147.00-149.45s = 2.45s, scooping from D5/Db5 on 'こたえ' before locking Eb5 at 147.60s; r(H1,H2/2)=0.995). Holds laser-straight for ~0.58s, then blooms into wide expressive vibrato (5.19 Hz, +-29.6c), ending with a raw 70ms upward cry-flip (716->759 Hz @ 149.42-149.45s) directly into the cliff-drop."
+    },
+    {
+      "id": "SN06",
+      "label": "Ochabi Fragile Question 'Doko?' ('ko' tail)",
+      "line_id": 29,
+      "section_id": "S09",
+      "lyric_syllable": "どこ？（こー）",
+      "nominal_note": "Eb4 (after F4 touch)",
+      "nominal_hz": 311.13,
+      "start_s": 160.75,
+      "end_s": 161.14,
+      "duration_s": 0.39,
+      "tracked_harmonic": "H1",
+      "median_hz": 310.77,
+      "dev_from_a440_cents": -2.0,
+      "dev_from_track_441p27_cents": -7.0,
+      "onset_scoop_cents": 9.0,
+      "straight_tone_rms_cents": 43.0,
+      "vibrato_detected": false,
+      "vibrato_onset_delay_s": null,
+      "vibrato_rate_hz": null,
+      "vibrato_extent_pm_cents": null,
+      "vibrato_p2p_cents": null,
+      "harmonic_balance_core": {
+        "H2_minus_H1_Mid_median_db": -6.72,
+        "H2_minus_H1_Mid_iqr_db": [
+          -7.39,
+          -5.24
+        ],
+        "H2_minus_H1_CenterSub_median_db": -6.28,
+        "H3_minus_H1_Mid_median_db": -7.6,
+        "Side_minus_Mid_H1_db": -17.75,
+        "Side_minus_Mid_H2_db": -26.29,
+        "Side_minus_Mid_H3_db": -10.17
+      },
+      "vibrato_coherence": {
+        "r_H1_vs_H2": 0.432,
+        "r_H2_vs_H3": -0.47
+      },
+      "confidence": "A",
+      "notes": "Ultra-exposed airy fragile questioning cadence: 'ど' (Eb4 160.31s) lifts gently to F4/F#4 (358-361 Hz @ 160.47-160.71s) and resolves delicately on Eb4 (307-315 Hz @ 160.75-161.14s) suspended over bare solo piano resonance."
+    },
+    {
+      "id": "SN07",
+      "label": "Ochabi Cry-Belt 'Kiite yo---!'",
+      "line_id": 32,
+      "section_id": "S09",
+      "lyric_syllable": "聞いてよーーー！",
+      "nominal_note": "C5",
+      "nominal_hz": 523.25,
+      "start_s": 171.05,
+      "end_s": 172.45,
+      "duration_s": 1.4,
+      "tracked_harmonic": "H2",
+      "median_hz": 526.89,
+      "dev_from_a440_cents": 12.0,
+      "dev_from_track_441p27_cents": 7.0,
+      "onset_scoop_cents": -110.8,
+      "straight_tone_rms_cents": 8.6,
+      "vibrato_detected": true,
+      "vibrato_onset_delay_s": 0.831,
+      "vibrato_rate_hz": 5.29,
+      "vibrato_extent_pm_cents": 22.7,
+      "vibrato_p2p_cents": 71.7,
+      "harmonic_balance_core": {
+        "H2_minus_H1_Mid_median_db": 9.0,
+        "H2_minus_H1_Mid_iqr_db": [
+          7.51,
+          11.04
+        ],
+        "H2_minus_H1_CenterSub_median_db": 13.89,
+        "H3_minus_H1_Mid_median_db": 17.33,
+        "Side_minus_Mid_H1_db": -4.46,
+        "Side_minus_Mid_H2_db": -16.1,
+        "Side_minus_Mid_H3_db": -17.06
+      },
+      "vibrato_coherence": {
+        "r_H1_vs_H2": 0.171,
+        "r_H2_vs_H3": 0.599
+      },
+      "confidence": "S",
+      "notes": "1.40s raw cry-belt C5 (r(H2/2,H3/3)=0.989) over rising snare roll; sparse brass control proves Suisei's genuine C5 F1:2f0 (+9.0 dB Mid / +14.4 dB CenterSub) and F2:3f0 (+17.3 dB) belt resonance!"
+    },
+    {
+      "id": "SN08",
+      "label": "Final Chorus Peak 'Ikudomo' (Eb5->F5->Eb5)",
+      "line_id": 37,
+      "section_id": "S10",
+      "lyric_syllable": "幾度も（い-く-ど-も）",
+      "nominal_note": "Eb5 (brief F5 apex @ 189.65s)",
+      "nominal_hz": 622.25,
+      "start_s": 189.4,
+      "end_s": 189.9,
+      "duration_s": 0.5,
+      "tracked_harmonic": "H1",
+      "median_hz": 640.81,
+      "dev_from_a440_cents": 50.9,
+      "dev_from_track_441p27_cents": 45.9,
+      "onset_scoop_cents": -184.4,
+      "straight_tone_rms_cents": 98.7,
+      "vibrato_detected": false,
+      "vibrato_onset_delay_s": null,
+      "vibrato_rate_hz": null,
+      "vibrato_extent_pm_cents": null,
+      "vibrato_p2p_cents": null,
+      "harmonic_balance_core": {
+        "H2_minus_H1_Mid_median_db": -10.23,
+        "H2_minus_H1_Mid_iqr_db": [
+          -15.34,
+          -7.26
+        ],
+        "H2_minus_H1_CenterSub_median_db": -13.47,
+        "H3_minus_H1_Mid_median_db": -9.19,
+        "Side_minus_Mid_H1_db": -21.6,
+        "Side_minus_Mid_H2_db": -9.57,
+        "Side_minus_Mid_H3_db": -9.47
+      },
+      "vibrato_coherence": {
+        "r_H1_vs_H2": 0.558,
+        "r_H2_vs_H3": 0.317
+      },
+      "confidence": "A",
+      "notes": "Second verified melodic F5 (698.0 Hz @ 189.65s on 'ど') in the entire song; warmer open vowel shift follows on 'けど' (191.6-192.4s, Db5->C5)."
+    },
+    {
+      "id": "SN09",
+      "label": "Coda Heroic Belt 'Hoshi dakara---'",
+      "line_id": 40,
+      "section_id": "S11",
+      "lyric_syllable": "星だから（らーーーーー）",
+      "nominal_note": "C5",
+      "nominal_hz": 523.25,
+      "start_s": 204.4,
+      "end_s": 207.15,
+      "duration_s": 2.75,
+      "tracked_harmonic": "H2",
+      "median_hz": 526.03,
+      "dev_from_a440_cents": 9.2,
+      "dev_from_track_441p27_cents": 4.2,
+      "onset_scoop_cents": -6.6,
+      "straight_tone_rms_cents": 6.7,
+      "vibrato_detected": true,
+      "vibrato_onset_delay_s": 1.375,
+      "vibrato_rate_hz": 4.89,
+      "vibrato_extent_pm_cents": 38.2,
+      "vibrato_p2p_cents": 89.1,
+      "harmonic_balance_core": {
+        "H2_minus_H1_Mid_median_db": 10.8,
+        "H2_minus_H1_Mid_iqr_db": [
+          6.92,
+          13.26
+        ],
+        "H2_minus_H1_CenterSub_median_db": 13.17,
+        "H3_minus_H1_Mid_median_db": 13.39,
+        "Side_minus_Mid_H1_db": -9.33,
+        "Side_minus_Mid_H2_db": -17.17,
+        "Side_minus_Mid_H3_db": -16.95
+      },
+      "vibrato_coherence": {
+        "r_H1_vs_H2": 0.075,
+        "r_H2_vs_H3": 0.996
+      },
+      "confidence": "S",
+      "notes": "2.75s monumental C5 sustain (longest single-pitch vocal hold in track; r(H2/2,H3/3)=0.996). Straight-tone onset for ~1.1s before blooming into lush wide vibrato. Re-verifies Phase I +16.04 dB snapshot: true band-integrated median H2-H1 is +11.40 dB (IQR +7.63 to +13.64 dB)."
+    },
+    {
+      "id": "SN10",
+      "label": "Coda Sustain 'Utatteru---'",
+      "line_id": 41,
+      "section_id": "S11",
+      "lyric_syllable": "歌ってるーーー",
+      "nominal_note": "Ab4",
+      "nominal_hz": 415.3,
+      "start_s": 214.0,
+      "end_s": 216.05,
+      "duration_s": 2.05,
+      "tracked_harmonic": "H2",
+      "median_hz": 417.33,
+      "dev_from_a440_cents": 8.4,
+      "dev_from_track_441p27_cents": 3.4,
+      "onset_scoop_cents": -17.2,
+      "straight_tone_rms_cents": 9.6,
+      "vibrato_detected": false,
+      "vibrato_onset_delay_s": null,
+      "vibrato_rate_hz": null,
+      "vibrato_extent_pm_cents": null,
+      "vibrato_p2p_cents": null,
+      "harmonic_balance_core": {
+        "H2_minus_H1_Mid_median_db": 4.09,
+        "H2_minus_H1_Mid_iqr_db": [
+          1.15,
+          6.6
+        ],
+        "H2_minus_H1_CenterSub_median_db": 5.62,
+        "H3_minus_H1_Mid_median_db": 0.68,
+        "Side_minus_Mid_H1_db": -9.61,
+        "Side_minus_Mid_H2_db": -13.18,
+        "Side_minus_Mid_H3_db": -13.6
+      },
+      "vibrato_coherence": {
+        "r_H1_vs_H2": 0.423,
+        "r_H2_vs_H3": 0.948
+      },
+      "confidence": "A",
+      "notes": "2.05s radiant Ab4 sustain anchoring the final lexical thesis before the soaring vocalise."
+    },
+    {
+      "id": "SN11",
+      "label": "Coda Vocalise Finale '(Haaa---)'",
+      "line_id": 42,
+      "section_id": "S11",
+      "lyric_syllable": "（はぁーーー）",
+      "nominal_note": "Bb4 (scoop A4->Bb4)",
+      "nominal_hz": 466.16,
+      "start_s": 216.9,
+      "end_s": 219.5,
+      "duration_s": 2.6,
+      "tracked_harmonic": "H2",
+      "median_hz": 468.12,
+      "dev_from_a440_cents": 7.3,
+      "dev_from_track_441p27_cents": 2.3,
+      "onset_scoop_cents": -49.4,
+      "straight_tone_rms_cents": 5.8,
+      "vibrato_detected": true,
+      "vibrato_onset_delay_s": 1.66,
+      "vibrato_rate_hz": 4.94,
+      "vibrato_extent_pm_cents": 25.8,
+      "vibrato_p2p_cents": 60.0,
+      "harmonic_balance_core": {
+        "H2_minus_H1_Mid_median_db": 9.66,
+        "H2_minus_H1_Mid_iqr_db": [
+          4.38,
+          12.27
+        ],
+        "H2_minus_H1_CenterSub_median_db": 10.95,
+        "H3_minus_H1_Mid_median_db": 9.97,
+        "Side_minus_Mid_H1_db": -9.06,
+        "Side_minus_Mid_H2_db": -13.8,
+        "Side_minus_Mid_H3_db": -17.64
+      },
+      "vibrato_coherence": {
+        "r_H1_vs_H2": 0.247,
+        "r_H2_vs_H3": 0.985
+      },
+      "confidence": "S",
+      "notes": "2.60s soaring Bb4 vocalise (r(H2/2,H3/3)=0.942) following an expressive C5->A4->Bb4 opening turn (216.4-216.9s); holds rock-steady for ~1.4s before late expressive vibrato."
+    }
+  ],
+  "keyword_articulation_comparisons": [
+    {
+      "keyword": "たった (Chorus 1)",
+      "line_id": 10,
+      "section": "Chorus 1",
+      "window_s": [
+        63.75,
+        64.45
+      ],
+      "mix_rms_db": -8.73,
+      "hf_2_8k_max_rise_db_per_20ms": 8.51,
+      "vocal_band_max_rise_db_per_20ms": 12.83,
+      "hf_transient_peak_above_med_db": 7.49,
+      "internal_occlusion_dip_db": 11.69,
+      "occlusion_dip_time_s": 64.105,
+      "texture_regime": "Dense_FullBand_Wall",
+      "phonetic_target": "geminate /t-tt/ plosive"
+    },
+    {
+      "keyword": "たった (Ochabi)",
+      "line_id": 28,
+      "section": "Quiet Chorus",
+      "window_s": [
+        153.65,
+        154.35
+      ],
+      "mix_rms_db": -17.94,
+      "hf_2_8k_max_rise_db_per_20ms": 26.25,
+      "vocal_band_max_rise_db_per_20ms": 18.54,
+      "hf_transient_peak_above_med_db": 9.68,
+      "internal_occlusion_dip_db": 14.37,
+      "occlusion_dip_time_s": 154.1,
+      "texture_regime": "Sparse/Exposed",
+      "phonetic_target": "geminate /t-tt/ plosive"
+    },
+    {
+      "keyword": "たった (Final Chorus)",
+      "line_id": 34,
+      "section": "Final Chorus",
+      "window_s": [
+        176.25,
+        176.95
+      ],
+      "mix_rms_db": -7.72,
+      "hf_2_8k_max_rise_db_per_20ms": 7.25,
+      "vocal_band_max_rise_db_per_20ms": 10.45,
+      "hf_transient_peak_above_med_db": 7.61,
+      "internal_occlusion_dip_db": 9.14,
+      "occlusion_dip_time_s": 176.59,
+      "texture_regime": "Dense_FullBand_Wall",
+      "phonetic_target": "geminate /t-tt/ plosive"
+    },
+    {
+      "keyword": "光っていたって (Chorus 1)",
+      "line_id": 9,
+      "section": "Chorus 1",
+      "window_s": [
+        61.95,
+        63.65
+      ],
+      "mix_rms_db": -8.5,
+      "hf_2_8k_max_rise_db_per_20ms": 13.12,
+      "vocal_band_max_rise_db_per_20ms": 13.41,
+      "hf_transient_peak_above_med_db": 6.6,
+      "internal_occlusion_dip_db": 15.94,
+      "occlusion_dip_time_s": 62.755,
+      "texture_regime": "Dense_FullBand_Wall",
+      "phonetic_target": "fricative /h/ + velar /k/ + double geminate /tt/"
+    },
+    {
+      "keyword": "光っていたって (Ochabi)",
+      "line_id": 27,
+      "section": "Quiet Chorus",
+      "window_s": [
+        151.85,
+        153.55
+      ],
+      "mix_rms_db": -15.25,
+      "hf_2_8k_max_rise_db_per_20ms": 20.55,
+      "vocal_band_max_rise_db_per_20ms": 19.71,
+      "hf_transient_peak_above_med_db": 15.35,
+      "internal_occlusion_dip_db": 27.22,
+      "occlusion_dip_time_s": 152.77,
+      "texture_regime": "Sparse/Exposed",
+      "phonetic_target": "fricative /h/ + velar /k/ + double geminate /tt/"
+    },
+    {
+      "keyword": "光っていたって (Final Chorus)",
+      "line_id": 33,
+      "section": "Final Chorus",
+      "window_s": [
+        174.45,
+        176.15
+      ],
+      "mix_rms_db": -8.52,
+      "hf_2_8k_max_rise_db_per_20ms": 10.66,
+      "vocal_band_max_rise_db_per_20ms": 12.92,
+      "hf_transient_peak_above_med_db": 8.06,
+      "internal_occlusion_dip_db": 15.41,
+      "occlusion_dip_time_s": 174.595,
+      "texture_regime": "Dense_FullBand_Wall",
+      "phonetic_target": "fricative /h/ + velar /k/ + double geminate /tt/"
+    },
+    {
+      "keyword": "空回って (Verse 1)",
+      "line_id": 3,
+      "section": "Verse 1",
+      "window_s": [
+        31.3,
+        32.85
+      ],
+      "mix_rms_db": -11.93,
+      "hf_2_8k_max_rise_db_per_20ms": 12.68,
+      "vocal_band_max_rise_db_per_20ms": 11.82,
+      "hf_transient_peak_above_med_db": 10.38,
+      "internal_occlusion_dip_db": 12.25,
+      "occlusion_dip_time_s": 31.405,
+      "texture_regime": "Moderate_Groove",
+      "phonetic_target": "velar /k/ + tap /r/ + geminate /tt/"
+    },
+    {
+      "keyword": "だって (Verse 2 vulnerable)",
+      "line_id": 17,
+      "section": "Verse 2",
+      "window_s": [
+        108.5,
+        109.5
+      ],
+      "mix_rms_db": -11.59,
+      "hf_2_8k_max_rise_db_per_20ms": 12.72,
+      "vocal_band_max_rise_db_per_20ms": 16.99,
+      "hf_transient_peak_above_med_db": 7.91,
+      "internal_occlusion_dip_db": 11.87,
+      "occlusion_dip_time_s": 108.61,
+      "texture_regime": "Moderate_Groove",
+      "phonetic_target": "voiced dental /d/ + geminate /tt/ (concessive doubt)"
+    },
+    {
+      "keyword": "わかってる ×2 (Bridge)",
+      "line_id": 19,
+      "section": "Bridge",
+      "window_s": [
+        118.4,
+        120.9
+      ],
+      "mix_rms_db": -8.44,
+      "hf_2_8k_max_rise_db_per_20ms": 10.53,
+      "vocal_band_max_rise_db_per_20ms": 12.16,
+      "hf_transient_peak_above_med_db": 8.45,
+      "internal_occlusion_dip_db": 12.83,
+      "occlusion_dip_time_s": 119.0,
+      "texture_regime": "Dense_FullBand_Wall",
+      "phonetic_target": "repeated velar /k/ + geminate /tt/"
+    },
+    {
+      "keyword": "聞いてよ (Ochabi climax)",
+      "line_id": 32,
+      "section": "Quiet Chorus Climax",
+      "window_s": [
+        170.35,
+        171.6
+      ],
+      "mix_rms_db": -7.34,
+      "hf_2_8k_max_rise_db_per_20ms": 4.76,
+      "vocal_band_max_rise_db_per_20ms": 17.05,
+      "hf_transient_peak_above_med_db": 7.46,
+      "internal_occlusion_dip_db": 12.88,
+      "occlusion_dip_time_s": 170.655,
+      "texture_regime": "Exposed_DrumBuild",
+      "phonetic_target": "voiceless velar /k/ + dental /t/ cry launch"
+    },
+    {
+      "keyword": "だって (Coda title climax)",
+      "line_id": 40,
+      "section": "Climax Coda",
+      "window_s": [
+        200.15,
+        201.35
+      ],
+      "mix_rms_db": -8.42,
+      "hf_2_8k_max_rise_db_per_20ms": 9.57,
+      "vocal_band_max_rise_db_per_20ms": 10.71,
+      "hf_transient_peak_above_med_db": 8.26,
+      "internal_occlusion_dip_db": 5.32,
+      "occlusion_dip_time_s": 201.205,
+      "texture_regime": "Dense_FullBand_Wall",
+      "phonetic_target": "voiced dental /d/ + monumental geminate /tt/ (declaration)"
+    }
+  ],
+  "breath_intake_inventory": [
+    {
+      "id": "B01",
+      "transition": "L01 -> L02",
+      "window_s": [
+        22.25,
+        22.65
+      ],
+      "section": "S03 Verse 1",
+      "dramatic_role": "Conversational pause between afternoon origin and cold memory",
+      "audibility": "Moderate (subtle natural intake)",
+      "confidence": "B",
+      "peak_aspiration_time_s": 22.265,
+      "beat_index_176bpm": 65.03,
+      "aspiration_1p5_7p5khz_peak_db": -26.53,
+      "window_mix_rms_db": -17.1,
+      "window_side_minus_mid_db": -5.45
+    },
+    {
+      "id": "B02",
+      "transition": "L02 intra-line (寒かったな | 震えていたんだっけ)",
+      "window_s": [
+        25.05,
+        25.42
+      ],
+      "section": "S03 Verse 1",
+      "dramatic_role": "Micro-hesitation before recalling past trembling",
+      "audibility": "High (clear pocket drop -10.3 dB)",
+      "confidence": "A",
+      "peak_aspiration_time_s": 25.325,
+      "beat_index_176bpm": 74.0,
+      "aspiration_1p5_7p5khz_peak_db": -38.31,
+      "window_mix_rms_db": -17.4,
+      "window_side_minus_mid_db": -6.64
+    },
+    {
+      "id": "B03",
+      "transition": "L02 -> L03",
+      "window_s": [
+        27.55,
+        27.95
+      ],
+      "section": "S03 Verse 1",
+      "dramatic_role": "Quick deep intake fueling dense 20-mora '訳もなく信じてた...'",
+      "audibility": "High (crisp audible inhale)",
+      "confidence": "A",
+      "peak_aspiration_time_s": 27.71,
+      "beat_index_176bpm": 81.0,
+      "aspiration_1p5_7p5khz_peak_db": -25.89,
+      "window_mix_rms_db": -14.26,
+      "window_side_minus_mid_db": -7.63
+    },
+    {
+      "id": "B04",
+      "transition": "L03 -> L04",
+      "window_s": [
+        33.0,
+        33.4
+      ],
+      "section": "S03 Verse 1",
+      "dramatic_role": "Reset breath before descending confession '塞ぎこんで...'",
+      "audibility": "Moderate-High",
+      "confidence": "B",
+      "peak_aspiration_time_s": 33.165,
+      "beat_index_176bpm": 97.0,
+      "aspiration_1p5_7p5khz_peak_db": -26.43,
+      "window_mix_rms_db": -14.63,
+      "window_side_minus_mid_db": -8.09
+    },
+    {
+      "id": "B05",
+      "transition": "L04 -> L05 (Verse 1 -> Pre-Chorus 1)",
+      "window_s": [
+        39.35,
+        39.85
+      ],
+      "section": "S03->S04",
+      "dramatic_role": "Transition intake opening into half-time twilight",
+      "audibility": "High",
+      "confidence": "B",
+      "peak_aspiration_time_s": 39.64,
+      "beat_index_176bpm": 115.99,
+      "aspiration_1p5_7p5khz_peak_db": -29.03,
+      "window_mix_rms_db": -8.64,
+      "window_side_minus_mid_db": -12.99
+    },
+    {
+      "id": "B06",
+      "transition": "L06 -> L07",
+      "window_s": [
+        49.35,
+        49.75
+      ],
+      "section": "S04 Pre-Chorus 1",
+      "dramatic_role": "Emotional intake before rising tear-star metaphor '星がひとつ'",
+      "audibility": "High (distinct close inhale)",
+      "confidence": "A",
+      "peak_aspiration_time_s": 49.365,
+      "beat_index_176bpm": 144.52,
+      "aspiration_1p5_7p5khz_peak_db": -34.14,
+      "window_mix_rms_db": -14.48,
+      "window_side_minus_mid_db": -8.64
+    },
+    {
+      "id": "B07",
+      "transition": "L07 -> L08 (Drum dropout -> 'もう少しで夜')",
+      "window_s": [
+        55.15,
+        55.6
+      ],
+      "section": "S04 Break",
+      "dramatic_role": "Intimate ear-close sigh-inhale right after drums vanish",
+      "audibility": "Very High (bare piano/strings)",
+      "confidence": "S",
+      "peak_aspiration_time_s": 55.525,
+      "beat_index_176bpm": 162.59,
+      "aspiration_1p5_7p5khz_peak_db": -27.53,
+      "window_mix_rms_db": -8.99,
+      "window_side_minus_mid_db": -10.46
+    },
+    {
+      "id": "B08",
+      "transition": "L08 -> L09 (Pre-Chorus break -> Chorus 1 launch)",
+      "window_s": [
+        60.65,
+        61.05
+      ],
+      "section": "S04->S05",
+      "dramatic_role": "Sharp preparatory gasp powering full-belt Chorus 1 downbeat",
+      "audibility": "Moderate (partially masked by drum fill)",
+      "confidence": "B",
+      "peak_aspiration_time_s": 60.87,
+      "beat_index_176bpm": 178.27,
+      "aspiration_1p5_7p5khz_peak_db": -32.48,
+      "window_mix_rms_db": -21.82,
+      "window_side_minus_mid_db": -1.5
+    },
+    {
+      "id": "B09",
+      "transition": "L11 -> L12 (after '何？' stop)",
+      "window_s": [
+        71.35,
+        71.75
+      ],
+      "section": "S05 Chorus 1",
+      "dramatic_role": "Rapid rescue breath powering 21-mora 'ないまぜの感情で...'",
+      "audibility": "Moderate (band stab overlap)",
+      "confidence": "C",
+      "peak_aspiration_time_s": 71.685,
+      "beat_index_176bpm": 209.99,
+      "aspiration_1p5_7p5khz_peak_db": -31.63,
+      "window_mix_rms_db": -8.72,
+      "window_side_minus_mid_db": -7.83
+    },
+    {
+      "id": "B10",
+      "transition": "L16 intra-line (宛てのない夜も | 星を探してる)",
+      "window_s": [
+        104.12,
+        104.45
+      ],
+      "section": "S07 Verse 2",
+      "dramatic_role": "Micro-breath inside funky 1-beat pocket drop (-15.7 dB)",
+      "audibility": "High (clean rhythmic pocket)",
+      "confidence": "A",
+      "peak_aspiration_time_s": 104.415,
+      "beat_index_176bpm": 306.0,
+      "aspiration_1p5_7p5khz_peak_db": -29.12,
+      "window_mix_rms_db": -17.95,
+      "window_side_minus_mid_db": -7.52
+    },
+    {
+      "id": "B11",
+      "transition": "L17 -> L18 ('分からなくて' -> '少し張り付いた笑顔だった')",
+      "window_s": [
+        111.65,
+        112.0
+      ],
+      "section": "S07 Verse 2",
+      "dramatic_role": "Vulnerable intake before unmasking the forced idol smile",
+      "audibility": "Very High (exposed piano fill)",
+      "confidence": "A",
+      "peak_aspiration_time_s": 111.745,
+      "beat_index_176bpm": 327.5,
+      "aspiration_1p5_7p5khz_peak_db": -24.07,
+      "window_mix_rms_db": -18.27,
+      "window_side_minus_mid_db": -4.84
+    },
+    {
+      "id": "B12",
+      "transition": "L18 -> L19 (Verse 2 hush -> Bridge rock slam)",
+      "window_s": [
+        116.4,
+        116.85
+      ],
+      "section": "S07->S08",
+      "dramatic_role": "Sharp defiant intake launching rock Bridge '本当はわかってる'",
+      "audibility": "High (right before crash slam)",
+      "confidence": "A",
+      "peak_aspiration_time_s": 116.415,
+      "beat_index_176bpm": 341.2,
+      "aspiration_1p5_7p5khz_peak_db": -37.07,
+      "window_mix_rms_db": -12.78,
+      "window_side_minus_mid_db": -7.24
+    },
+    {
+      "id": "B13",
+      "transition": "L20 -> L21 ('足りないこと' [BREATH] 'だからいまもここにいる')",
+      "window_s": [
+        124.55,
+        124.98
+      ],
+      "section": "S08 Bridge",
+      "dramatic_role": "Philological breath boundary separating L20 from L21's causal 'だから'",
+      "audibility": "High (confirms MV enjambment)",
+      "confidence": "A",
+      "peak_aspiration_time_s": 124.67,
+      "beat_index_176bpm": 365.41,
+      "aspiration_1p5_7p5khz_peak_db": -30.23,
+      "window_mix_rms_db": -10.06,
+      "window_side_minus_mid_db": -6.19
+    },
+    {
+      "id": "B14",
+      "transition": "L24 -> L25 (instrumental F5 rest)",
+      "window_s": [
+        135.45,
+        136.05
+      ],
+      "section": "S08 Bridge",
+      "dramatic_role": "Extended 0.6s breath reset after facing finitude '迎えるなら'",
+      "audibility": "Moderate (orchestral F5 fills rest)",
+      "confidence": "B",
+      "peak_aspiration_time_s": 135.765,
+      "beat_index_176bpm": 397.96,
+      "aspiration_1p5_7p5khz_peak_db": -32.02,
+      "window_mix_rms_db": -9.92,
+      "window_side_minus_mid_db": -5.07
+    },
+    {
+      "id": "B15",
+      "transition": "L26 intra-line ('らしい' [GASP] '答えを——')",
+      "window_s": [
+        146.25,
+        146.65
+      ],
+      "section": "S08 Bridge",
+      "dramatic_role": "Dramatic full-lung gasp launching the 2.36s Eb5 climactic belt",
+      "audibility": "Very High (pierces full band)",
+      "confidence": "A",
+      "peak_aspiration_time_s": 146.41,
+      "beat_index_176bpm": 429.18,
+      "aspiration_1p5_7p5khz_peak_db": -22.69,
+      "window_mix_rms_db": -7.48,
+      "window_side_minus_mid_db": -9.44
+    },
+    {
+      "id": "B16",
+      "transition": "L27 -> L28 (Ochabi intimate pair)",
+      "window_s": [
+        153.45,
+        153.75
+      ],
+      "section": "S09 Ochabi",
+      "dramatic_role": "Feather-light ear-close breath in bare piano texture",
+      "audibility": "Very High",
+      "confidence": "S",
+      "peak_aspiration_time_s": 153.635,
+      "beat_index_176bpm": 450.38,
+      "aspiration_1p5_7p5khz_peak_db": -34.46,
+      "window_mix_rms_db": -21.42,
+      "window_side_minus_mid_db": -2.91
+    },
+    {
+      "id": "B17",
+      "transition": "L29 -> L30 (after fragile 'どこ？' rest)",
+      "window_s": [
+        161.3,
+        161.75
+      ],
+      "section": "S09 Ochabi",
+      "dramatic_role": "Poignant recovery breath launching the song's epiphany '“大切なもの”なんだ'",
+      "audibility": "Very High (bare -11.2 dB pocket)",
+      "confidence": "S",
+      "peak_aspiration_time_s": 161.725,
+      "beat_index_176bpm": 474.11,
+      "aspiration_1p5_7p5khz_peak_db": -32.2,
+      "window_mix_rms_db": -21.03,
+      "window_side_minus_mid_db": -2.06
+    },
+    {
+      "id": "B18",
+      "transition": "L30 -> L31 (before whispered 'ねえ')",
+      "window_s": [
+        167.05,
+        167.42
+      ],
+      "section": "S09 Ochabi",
+      "dramatic_role": "Signature ear-close intimate breath creating direct 1-on-1 confession",
+      "audibility": "Extreme (unmasked close-mic)",
+      "confidence": "S",
+      "peak_aspiration_time_s": 167.14,
+      "beat_index_176bpm": 489.99,
+      "aspiration_1p5_7p5khz_peak_db": -23.6,
+      "window_mix_rms_db": -11.27,
+      "window_side_minus_mid_db": -8.53
+    },
+    {
+      "id": "B19",
+      "transition": "L31 -> L32 (snare crescendo -> '聞いてよ！')",
+      "window_s": [
+        170.0,
+        170.4
+      ],
+      "section": "S09 Ochabi",
+      "dramatic_role": "Raw gasping intake powering the desperate C5 cry-belt",
+      "audibility": "Very High (cuts through snare roll)",
+      "confidence": "S",
+      "peak_aspiration_time_s": 170.19,
+      "beat_index_176bpm": 498.94,
+      "aspiration_1p5_7p5khz_peak_db": -21.35,
+      "window_mix_rms_db": -9.51,
+      "window_side_minus_mid_db": -8.27
+    },
+    {
+      "id": "B20",
+      "transition": "L38 -> L39 ('歌ってる' -> 'ああー')",
+      "window_s": [
+        198.15,
+        198.48
+      ],
+      "section": "S10->S11",
+      "dramatic_role": "Split-second ecstatic catch breath launching non-lexical cry",
+      "audibility": "Moderate (dense band)",
+      "confidence": "B",
+      "peak_aspiration_time_s": 198.36,
+      "beat_index_176bpm": 581.57,
+      "aspiration_1p5_7p5khz_peak_db": -33.45,
+      "window_mix_rms_db": -9.73,
+      "window_side_minus_mid_db": -6.83
+    },
+    {
+      "id": "B21",
+      "transition": "L39 -> L40 ('ああー' -> 'だって僕は星だから')",
+      "window_s": [
+        199.8,
+        200.18
+      ],
+      "section": "S11 Coda",
+      "dramatic_role": "Monumental preparatory intake before 200s-delayed title completion",
+      "audibility": "High (audible vocal gap)",
+      "confidence": "A",
+      "peak_aspiration_time_s": 200.115,
+      "beat_index_176bpm": 586.72,
+      "aspiration_1p5_7p5khz_peak_db": -31.1,
+      "window_mix_rms_db": -9.81,
+      "window_side_minus_mid_db": -6.71
+    },
+    {
+      "id": "B22",
+      "transition": "L40 -> L41 (after instrumental fanfare)",
+      "window_s": [
+        210.55,
+        210.98
+      ],
+      "section": "S11 Coda",
+      "dramatic_role": "Grounded breath before final 'まだここで歌ってる'",
+      "audibility": "Moderate (full band)",
+      "confidence": "C",
+      "peak_aspiration_time_s": 210.805,
+      "beat_index_176bpm": 618.08,
+      "aspiration_1p5_7p5khz_peak_db": -33.28,
+      "window_mix_rms_db": -10.27,
+      "window_side_minus_mid_db": -6.47
+    },
+    {
+      "id": "B23",
+      "transition": "L41 -> L42 ('歌ってる' -> 'はぁーーー')",
+      "window_s": [
+        215.95,
+        216.3
+      ],
+      "section": "S11 Coda",
+      "dramatic_role": "Aspirated /h/ launch merging breath intake directly into final vocalise",
+      "audibility": "High",
+      "confidence": "B",
+      "peak_aspiration_time_s": 216.12,
+      "beat_index_176bpm": 633.67,
+      "aspiration_1p5_7p5khz_peak_db": -28.31,
+      "window_mix_rms_db": -9.19,
+      "window_side_minus_mid_db": -8.44
+    }
+  ],
+  "micro_silences_and_stops": [
+    {
+      "id": "MS01",
+      "name": "Pre-roll Digital Silence",
+      "window_s": [
+        0.0,
+        1.28
+      ],
+      "type": "digital_silence",
+      "context": "Absolute -inf dBFS lead-in before Intro A piano",
+      "duration_s": 1.28,
+      "duration_beats_176bpm": 3.75,
+      "preceding_1s_median_db": -200.0,
+      "window_median_db": -200.0,
+      "window_min_db": -200.0,
+      "min_time_s": 0.0,
+      "drop_depth_db": 0.0
+    },
+    {
+      "id": "MS02",
+      "name": "Intro B -> Verse 1 Cadence Cut",
+      "window_s": [
+        17.6,
+        18.5
+      ],
+      "type": "metric_stop_pickup",
+      "context": "Full band cuts cleanly into drum pickup launching bare Verse 1",
+      "duration_s": 0.9,
+      "duration_beats_176bpm": 2.64,
+      "preceding_1s_median_db": -10.71,
+      "window_median_db": -10.89,
+      "window_min_db": -15.05,
+      "min_time_s": 18.32,
+      "drop_depth_db": 4.34
+    },
+    {
+      "id": "MS03",
+      "name": "Verse 1 L02 Micro-Pocket Rest",
+      "window_s": [
+        25.05,
+        25.35
+      ],
+      "type": "rhythmic_micro_pocket",
+      "context": "Subtle band breath between '少し寒かったな' and '震えていたんだっけ'",
+      "duration_s": 0.3,
+      "duration_beats_176bpm": 0.88,
+      "preceding_1s_median_db": -13.09,
+      "window_median_db": -21.3,
+      "window_min_db": -23.55,
+      "min_time_s": 25.27,
+      "drop_depth_db": 10.46
+    },
+    {
+      "id": "MS04",
+      "name": "Pre-Chorus 1 Drum Dropout & Exposed Break",
+      "window_s": [
+        55.0,
+        60.5
+      ],
+      "type": "textural_stripback",
+      "context": "Drums & bass exit completely leaving bare piano/strings + low 'もう少しで夜'",
+      "duration_s": 5.5,
+      "duration_beats_176bpm": 16.13,
+      "preceding_1s_median_db": -9.61,
+      "window_median_db": -16.92,
+      "window_min_db": -25.11,
+      "min_time_s": 60.07,
+      "drop_depth_db": 15.51
+    },
+    {
+      "id": "MS05",
+      "name": "Chorus 1 '何？' Metric Stop",
+      "window_s": [
+        69.65,
+        70.35
+      ],
+      "type": "metric_stop",
+      "context": "Signature TAKU INOUE band halt isolating the identity question '何？'",
+      "duration_s": 0.7,
+      "duration_beats_176bpm": 2.05,
+      "preceding_1s_median_db": -7.92,
+      "window_median_db": -11.17,
+      "window_min_db": -14.92,
+      "min_time_s": 69.95,
+      "drop_depth_db": 7.0
+    },
+    {
+      "id": "MS06",
+      "name": "Interlude -> Verse 2 Band Cut",
+      "window_s": [
+        96.25,
+        97.6
+      ],
+      "type": "metric_stop_pickup",
+      "context": "Symmetric 8.5-bar reprise stops cleanly into bass/drum Verse 2 pickup",
+      "duration_s": 1.35,
+      "duration_beats_176bpm": 3.96,
+      "preceding_1s_median_db": -10.33,
+      "window_median_db": -10.43,
+      "window_min_db": -18.8,
+      "min_time_s": 97.2,
+      "drop_depth_db": 8.47
+    },
+    {
+      "id": "MS07",
+      "name": "Verse 2 L16 Funky 1-Beat Pocket Stop",
+      "window_s": [
+        104.12,
+        104.45
+      ],
+      "type": "rhythmic_micro_pocket",
+      "context": "Sharp -15.7 dB band mute between '宛てのない夜も' and '星を探してる'",
+      "duration_s": 0.33,
+      "duration_beats_176bpm": 0.97,
+      "preceding_1s_median_db": -13.73,
+      "window_median_db": -25.47,
+      "window_min_db": -29.21,
+      "min_time_s": 104.34,
+      "drop_depth_db": 15.48
+    },
+    {
+      "id": "MS08",
+      "name": "Bridge L24 -> L25 Vocal Rest (Orchestral F5)",
+      "window_s": [
+        135.45,
+        136.12
+      ],
+      "type": "vocal_rest_orchestral_bridge",
+      "context": "Suisei stops completely (0.67s) while flat orchestral F5 bridges into L25",
+      "duration_s": 0.67,
+      "duration_beats_176bpm": 1.97,
+      "preceding_1s_median_db": -7.98,
+      "window_median_db": -11.1,
+      "window_min_db": -13.61,
+      "min_time_s": 135.74,
+      "drop_depth_db": 5.63
+    },
+    {
+      "id": "MS09",
+      "name": "Bridge -> Ochabi Cliff-Drop",
+      "window_s": [
+        149.45,
+        151.0
+      ],
+      "type": "dramatic_cliff_drop",
+      "context": "Full-band -4.6 LUFS wall shears off instantly after 2.36s Eb5 belt into bare reverb/piano",
+      "duration_s": 1.55,
+      "duration_beats_176bpm": 4.55,
+      "preceding_1s_median_db": -10.19,
+      "window_median_db": -18.61,
+      "window_min_db": -20.62,
+      "min_time_s": 150.74,
+      "drop_depth_db": 10.43
+    },
+    {
+      "id": "MS10",
+      "name": "Ochabi 'どこ？' Suspended Breath Silence",
+      "window_s": [
+        159.45,
+        160.25
+      ],
+      "type": "suspended_vocal_rest",
+      "context": "Exposed piano tail suspends the melody before fragile 'どこ？'",
+      "duration_s": 0.8,
+      "duration_beats_176bpm": 2.35,
+      "preceding_1s_median_db": -15.93,
+      "window_median_db": -21.22,
+      "window_min_db": -23.62,
+      "min_time_s": 160.09,
+      "drop_depth_db": 7.69
+    },
+    {
+      "id": "MS11",
+      "name": "Ochabi Post-'どこ？' Recovery Pocket",
+      "window_s": [
+        161.25,
+        161.75
+      ],
+      "type": "suspended_vocal_rest",
+      "context": "0.5s hushed piano breath pocket before the song's epiphany L30",
+      "duration_s": 0.5,
+      "duration_beats_176bpm": 1.47,
+      "preceding_1s_median_db": -15.4,
+      "window_median_db": -23.17,
+      "window_min_db": -26.38,
+      "min_time_s": 161.52,
+      "drop_depth_db": 10.98
+    },
+    {
+      "id": "MS12",
+      "name": "Ochabi 'ねえ' -> '聞いてよ' Snare Build Gap",
+      "window_s": [
+        168.55,
+        170.35
+      ],
+      "type": "vocal_silence_crescendo",
+      "context": "1.8s vocal silence while live snare/tom roll swells from whisper to explosion",
+      "duration_s": 1.8,
+      "duration_beats_176bpm": 5.28,
+      "preceding_1s_median_db": -12.14,
+      "window_median_db": -11.78,
+      "window_min_db": -17.87,
+      "min_time_s": 169.39,
+      "drop_depth_db": 5.73
+    },
+    {
+      "id": "MS13",
+      "name": "Pre-Final Chorus Razor Vacuum Micro-Silence",
+      "window_s": [
+        172.8,
+        173.6
+      ],
+      "type": "total_metric_vacuum",
+      "context": "Sharpest active silence in track (-30.3 dB drop to -38.8 dBFS @ 173.50-173.59s) launching Final Chorus",
+      "duration_s": 0.8,
+      "duration_beats_176bpm": 2.35,
+      "preceding_1s_median_db": -7.44,
+      "window_median_db": -8.78,
+      "window_min_db": -38.83,
+      "min_time_s": 173.56,
+      "drop_depth_db": 31.39
+    },
+    {
+      "id": "MS14",
+      "name": "Final Chorus '何？' Metric Stop",
+      "window_s": [
+        181.6,
+        182.25
+      ],
+      "type": "metric_stop",
+      "context": "Symmetric band halt isolating '何？' one final time before title resolution",
+      "duration_s": 0.65,
+      "duration_beats_176bpm": 1.91,
+      "preceding_1s_median_db": -8.06,
+      "window_median_db": -9.5,
+      "window_min_db": -12.07,
+      "min_time_s": 181.73,
+      "drop_depth_db": 4.01
+    },
+    {
+      "id": "MS15",
+      "name": "Outro A -> Outro B Total Band Strip-Back",
+      "window_s": [
+        224.85,
+        225.45
+      ],
+      "type": "dramatic_cliff_drop",
+      "context": "Full band cuts instantly into solo unresolved Dbmaj7 acoustic piano",
+      "duration_s": 0.6,
+      "duration_beats_176bpm": 1.76,
+      "preceding_1s_median_db": -10.6,
+      "window_median_db": -9.82,
+      "window_min_db": -15.3,
+      "min_time_s": 225.33,
+      "drop_depth_db": 4.7
+    },
+    {
+      "id": "MS16",
+      "name": "Post-roll Digital Silence (Finale Corkboard)",
+      "window_s": [
+        233.28,
+        240.44
+      ],
+      "type": "digital_silence",
+      "context": "7.16s digital silence after Dbmaj7 decay mirroring unfinished title & corkboard tableau",
+      "duration_s": 7.16,
+      "duration_beats_176bpm": 21.0,
+      "preceding_1s_median_db": -48.31,
+      "window_median_db": -200.0,
+      "window_min_db": -200.0,
+      "min_time_s": 233.33,
+      "drop_depth_db": 151.69
+    }
+  ],
+  "instrumentation_score_map": [
+    {
+      "section_id": "S00",
+      "time_s": [
+        0.0,
+        1.28
+      ],
+      "piano": "off",
+      "drums_bobo": "off",
+      "bass": "off",
+      "elec_guitar": "off",
+      "strings": "off",
+      "flute_piccolo": "off",
+      "brass_sax": "off",
+      "vocal_layering": "none"
+    },
+    {
+      "section_id": "S01",
+      "time_s": [
+        1.28,
+        6.9
+      ],
+      "piano": "ON (1.28s solo open chords Ab->Fm)",
+      "drums_bobo": "pickup fill only (6.2-6.9s)",
+      "bass": "off (enters 6.9s)",
+      "elec_guitar": "subtle ambient shimmer",
+      "strings": "ON (1.4s lush stereo swell pad)",
+      "flute_piccolo": "off",
+      "brass_sax": "off",
+      "vocal_layering": "none"
+    },
+    {
+      "section_id": "S02",
+      "time_s": [
+        6.9,
+        18.5
+      ],
+      "piano": "ON (driving rhythmic chords)",
+      "drums_bobo": "ON (full rock kit 176 BPM; cut 17.6s + pickup 18.0-18.5s)",
+      "bass": "ON (driving 8th/syncopated)",
+      "elec_guitar": "ON (wide distorted rhythm L/R)",
+      "strings": "ON (soaring high violin hook melody)",
+      "flute_piccolo": "ON (7.0-17.5s Flute [Junichiro Taku] upper ornamental doubling)",
+      "brass_sax": "ON (6.9-17.6s 4-piece horn section: Dual Trumpets [Yoshizawa & Saito] + Trombone [Takai] + Alto Sax [Hashimoto])",
+      "vocal_layering": "none"
+    },
+    {
+      "section_id": "S03",
+      "time_s": [
+        18.5,
+        40.0
+      ],
+      "piano": "ON (sparse playful comping & 28-33s bright fills)",
+      "drums_bobo": "ON (tight dry pocket: kick/rim-snare/closed hat; brief tighten 37.5-38.5s; fill 39.4s)",
+      "bass": "ON (nimble melodic city-pop bassline)",
+      "elec_guitar": "ON (clean staccato muted chanks L/R)",
+      "strings": "OFF (18.5-30.5s) -> subtle warm sneak-in (31.0-39.5s)",
+      "flute_piccolo": "off",
+      "brass_sax": "off",
+      "vocal_layering": "SINGLE DRY INTIMATE LEAD (L01-L04)"
+    },
+    {
+      "section_id": "S04a",
+      "time_s": [
+        40.0,
+        55.0
+      ],
+      "piano": "ON (wide blooming half-time chords)",
+      "drums_bobo": "ON (half-time 88 BPM feel, spacious cymbals; EXITS completely at 55.0s)",
+      "bass": "ON (warm sustained root anchors; exits 55.0s)",
+      "elec_guitar": "ON (clean arpeggiated texture)",
+      "strings": "ON (40.0s full legato cello/viola/violin swell)",
+      "flute_piccolo": "ON (41.5-48.5s delicate high countermelody/shimmer)",
+      "brass_sax": "subtle warm horn pad swell (51.0-54.8s)",
+      "vocal_layering": "SINGLE WARM LEAD (L05-L07, subtle ambient bloom on L07 tail)"
+    },
+    {
+      "section_id": "S04b",
+      "time_s": [
+        55.0,
+        61.1
+      ],
+      "piano": "ON (bare intimate arpeggiated chords)",
+      "drums_bobo": "OFF (55.0-60.4s) -> sharp snare/tom fill (60.5-61.05s)",
+      "bass": "OFF",
+      "elec_guitar": "OFF (re-enters 60.8s)",
+      "strings": "ON (whisper-thin sustained pad -> rising crescendo 59.3-61.0s)",
+      "flute_piccolo": "subtle shimmer on 59.5-61.0s swell",
+      "brass_sax": "OFF (swells in 60.8s)",
+      "vocal_layering": "SINGLE BARE EXPOSED LEAD (L08 'もう少しで夜')"
+    },
+    {
+      "section_id": "S05",
+      "time_s": [
+        61.1,
+        86.0
+      ],
+      "piano": "ON (dense rhythmic bed)",
+      "drums_bobo": "ON (full driving 176 BPM; STOP 69.7-70.3s; fill 81.2-82.3s)",
+      "bass": "ON (full driving rock bass)",
+      "elec_guitar": "ON (wide distorted rock guitars + 81.2s fill)",
+      "strings": "ON (high soaring counter-melodies)",
+      "flute_piccolo": "ON (upper register accents)",
+      "brass_sax": "ON (punchy stabs; explosive hit on '何？' 70.8s)",
+      "vocal_layering": "LEAD + tight ambient support (L09-L11) -> subtle double/harmonies (L12-L14)"
+    },
+    {
+      "section_id": "S06",
+      "time_s": [
+        86.0,
+        97.6
+      ],
+      "piano": "ON",
+      "drums_bobo": "ON (full 176 BPM; cut 96.3s + pickup 96.9-97.5s)",
+      "bass": "ON (grooving pickup 96.9s)",
+      "elec_guitar": "ON (distorted rock)",
+      "strings": "ON (soaring theme reprise)",
+      "flute_piccolo": "ON (high flourish)",
+      "brass_sax": "ON (full horn fanfare hook)",
+      "vocal_layering": "none"
+    },
+    {
+      "section_id": "S07",
+      "time_s": [
+        97.6,
+        117.0
+      ],
+      "piano": "ON (crisp staccato funky comping + poignant descending twinkle 111.2-116.3s)",
+      "drums_bobo": "ON (tight syncopated groove; 1-beat pocket stop 104.12-104.45s; thins 114-116s; slam fill 116.4-116.95s)",
+      "bass": "ON (syncopated funky groove)",
+      "elec_guitar": "ON (clean muted funk chanks)",
+      "strings": "OFF (97.6-111.5s) -> delicate soft pad sneak-in (112.0-116.5s)",
+      "flute_piccolo": "off",
+      "brass_sax": "off",
+      "vocal_layering": "SINGLE DRY INTIMATE LEAD (L15-L18; bare confession on L18)"
+    },
+    {
+      "section_id": "S08",
+      "time_s": [
+        117.0,
+        149.45
+      ],
+      "piano": "ON (heavy chordal drive)",
+      "drums_bobo": "ON (relentless rock crash/snare assault -> Eb pedal build 142-149.3s -> CLIFF CUT 149.45s)",
+      "bass": "ON (chromatic descent Fm->Eb->Dø7->Cm -> Eb pedal 142-149.4s)",
+      "elec_guitar": "ON (heavy wall of distorted rock guitars)",
+      "strings": "ON (urgent tremolo/soaring lines; F5 bridge rest 135.6-136.0s)",
+      "flute_piccolo": "ON (high accents on climax build)",
+      "brass_sax": "ON (powerful rhythmic accents & Eb pedal swell 136-149.4s)",
+      "vocal_layering": "GRITTY LEAD + doubled urgency (L19-L25) -> center belt + wide harmony bed (L26)"
+    },
+    {
+      "section_id": "S09a",
+      "time_s": [
+        149.45,
+        168.0
+      ],
+      "piano": "ON (SOLO intimate acoustic grand piano chords/arpeggios; nearly solo accompaniment 151.0-157.5s)",
+      "drums_bobo": "OFF completely",
+      "bass": "OFF completely",
+      "elec_guitar": "OFF completely",
+      "strings": "OFF/ghost-level (151.0-157.5s) -> delicate pad sneak-in (157.5-161.5s) -> warm cello/viola/violin swell (161.8-167.5s)",
+      "flute_piccolo": "off",
+      "brass_sax": "off",
+      "vocal_layering": "SINGLE ULTRA-EXPOSED BARE LEAD (L27-L31; whisper close-mic L31 'ねえ')"
+    },
+    {
+      "section_id": "S09b",
+      "time_s": [
+        168.0,
+        173.6
+      ],
+      "piano": "ON (swelling chords)",
+      "drums_bobo": "ON (168.0s snare/floor-tom crescendo roll -> huge hit 172.7s -> TOTAL VACUUM STOP 173.50s)",
+      "bass": "enters on swell ~169.5s",
+      "elec_guitar": "distorted swell 169.0-172.8s",
+      "strings": "rising tremolo swell 168.5-172.8s",
+      "flute_piccolo": "off",
+      "brass_sax": "accent stab ~172.5s",
+      "vocal_layering": "SINGLE RAW EXPOSED CRY-BELT (L32 '聞いてよ！')"
+    },
+    {
+      "section_id": "S10",
+      "time_s": [
+        173.6,
+        198.5
+      ],
+      "piano": "ON (full energetic bed)",
+      "drums_bobo": "ON (maximum intensity 176 BPM; STOP 181.6-182.2s; huge tom fill 193-194.6s)",
+      "bass": "ON (driving rock)",
+      "elec_guitar": "ON (wide saturated rock walls)",
+      "strings": "ON (lush soaring counter-melodies)",
+      "flute_piccolo": "ON (bright upper sparkles)",
+      "brass_sax": "ON (THICKER counter-melodies & fanfare fills than S05!)",
+      "vocal_layering": "LEAD + THICK STEREO HARMONY STACKS (L33-L38; noticeably wider than Chorus 1)"
+    },
+    {
+      "section_id": "S11",
+      "time_s": [
+        198.5,
+        219.6
+      ],
+      "piano": "ON (anthemic full chords)",
+      "drums_bobo": "ON (anthemic crash-heavy peak drive)",
+      "bass": "ON (anthemic sustained roots)",
+      "elec_guitar": "ON (maximum wide wall)",
+      "strings": "ON (sweeping full-orchestra high legato)",
+      "flute_piccolo": "ON (climactic high trills/doubling)",
+      "brass_sax": "ON (blazing heroic fanfare, especially 204-211s & 216-219.5s)",
+      "vocal_layering": "LEAD + FULL HARMONY CHOIR STACKS (L39-L42)"
+    },
+    {
+      "section_id": "S12",
+      "time_s": [
+        219.6,
+        225.4
+      ],
+      "piano": "ON",
+      "drums_bobo": "ON (triumphant 4-bar reprise -> abrupt cutoff 225.3s)",
+      "bass": "ON",
+      "elec_guitar": "ON (distorted)",
+      "strings": "ON (theme reprise)",
+      "flute_piccolo": "ON (bright farewell flourish)",
+      "brass_sax": "ON (full horn reprise -> cutoff 225.3s)",
+      "vocal_layering": "none"
+    },
+    {
+      "section_id": "S13",
+      "time_s": [
+        225.4,
+        233.28
+      ],
+      "piano": "SOLO ACOUSTIC GRAND PIANO ONLY (twinkling high arpeggio -> unresolved Dbmaj7 pedal decay)",
+      "drums_bobo": "OFF",
+      "bass": "OFF",
+      "elec_guitar": "OFF",
+      "strings": "OFF",
+      "flute_piccolo": "OFF",
+      "brass_sax": "OFF",
+      "vocal_layering": "none"
+    },
+    {
+      "section_id": "S14",
+      "time_s": [
+        233.28,
+        240.44
+      ],
+      "piano": "off",
+      "drums_bobo": "off",
+      "bass": "off",
+      "elec_guitar": "off",
+      "strings": "off",
+      "flute_piccolo": "off",
+      "brass_sax": "off",
+      "vocal_layering": "none (7.16s digital silence)"
+    }
+  ],
+  "outro_b_piano_spectral_check": {
+    "window_s": [
+      225.5,
+      231.0
+    ],
+    "energy_share_100_1000hz_pct": 50.7,
+    "energy_share_1000_4000hz_pct": 40.7,
+    "energy_share_4000_12000hz_pct": 8.6,
+    "conclusion": "Pure acoustic YAMAHA C7 grand piano upper-register decay (91.4% energy in 100-4000 Hz, 8.6% natural hammer/string overtone shimmer in 4-12 kHz; no glockenspiel/metallic synth spike)."
+  },
+  "hypothesis_1_power_of_restraint": {
+    "group_restrained_exposed_14lines": {
+      "n_lines": 14,
+      "mix_rms_mean_db": -12.37,
+      "center_vb_mean_db": -19.02,
+      "vocal_to_accomp_ratio_mean_db": -2.82,
+      "h1_minus_h2_median_db": 5.29,
+      "hnr_comb_median_db": 21.46,
+      "hf_breath_noise_median_db": -24.31,
+      "chest_register_mean_pct": 76.5,
+      "aei_mean": -0.76
+    },
+    "group_ochabi_early_5lines": {
+      "n_lines": 5,
+      "mix_rms_mean_db": -12.8,
+      "center_vb_mean_db": -17.33,
+      "vocal_to_accomp_ratio_mean_db": 1.89,
+      "h1_minus_h2_median_db": 1.39,
+      "hnr_comb_median_db": 21.88,
+      "hf_breath_noise_median_db": -23.0,
+      "chest_register_mean_pct": 39.6,
+      "aei_mean": -0.425
+    },
+    "group_full_belt_25lines": {
+      "n_lines": 25,
+      "mix_rms_mean_db": -7.62,
+      "center_vb_mean_db": -12.92,
+      "vocal_to_accomp_ratio_mean_db": -1.67,
+      "h1_minus_h2_median_db": -6.74,
+      "hnr_comb_median_db": 18.48,
+      "hf_breath_noise_median_db": -21.31,
+      "chest_register_mean_pct": 26.0,
+      "aei_mean": 0.498
+    },
+    "paired_identical_lyric_chorus_comparison": [
+      {
+        "phrase": "何千と光っていたって",
+        "chorus1_mix_db": -7.7,
+        "ochabi_mix_db": -15.0,
+        "final_chorus_mix_db": -7.89,
+        "delta_mix_och_vs_c1_db": -7.3,
+        "chorus1_var_db": -1.24,
+        "ochabi_var_db": 8.09,
+        "final_chorus_var_db": -1.14,
+        "delta_var_och_vs_c1_db": 9.33,
+        "ochabi_h1_h2_db": 5.73,
+        "chorus1_h1_h2_db": -7.15,
+        "ochabi_aei": -0.462,
+        "chorus1_aei": 0.471,
+        "final_chorus_aei": 0.534
+      },
+      {
+        "phrase": "たった一つを描いていた",
+        "chorus1_mix_db": -7.7,
+        "ochabi_mix_db": -15.1,
+        "final_chorus_mix_db": -7.32,
+        "delta_mix_och_vs_c1_db": -7.4,
+        "chorus1_var_db": -1.17,
+        "ochabi_var_db": 8.07,
+        "final_chorus_var_db": -1.75,
+        "delta_var_och_vs_c1_db": 9.24,
+        "ochabi_h1_h2_db": -1.36,
+        "chorus1_h1_h2_db": -14.58,
+        "ochabi_aei": -0.433,
+        "chorus1_aei": 0.428,
+        "final_chorus_aei": 0.458
+      },
+      {
+        "phrase": "その星の名前/行方は何/どこ？",
+        "chorus1_mix_db": -7.65,
+        "ochabi_mix_db": -14.88,
+        "final_chorus_mix_db": -7.79,
+        "delta_mix_och_vs_c1_db": -7.23,
+        "chorus1_var_db": -1.77,
+        "ochabi_var_db": 3.7,
+        "final_chorus_var_db": -2.58,
+        "delta_var_och_vs_c1_db": 5.47,
+        "ochabi_h1_h2_db": 6.66,
+        "chorus1_h1_h2_db": 1.88,
+        "ochabi_aei": -0.952,
+        "chorus1_aei": -0.118,
+        "final_chorus_aei": 0.516
+      },
+      {
+        "phrase": "ないまぜの感情...",
+        "chorus1_mix_db": -7.58,
+        "ochabi_mix_db": -9.27,
+        "final_chorus_mix_db": -7.55,
+        "delta_mix_och_vs_c1_db": -1.69,
+        "chorus1_var_db": -1.14,
+        "ochabi_var_db": -2.14,
+        "final_chorus_var_db": -1.28,
+        "delta_var_och_vs_c1_db": -1.0,
+        "ochabi_h1_h2_db": 1.33,
+        "chorus1_h1_h2_db": -6.74,
+        "ochabi_aei": 0.212,
+        "chorus1_aei": 0.589,
+        "final_chorus_aei": 0.524
+      }
+    ]
+  },
+  "hypothesis_2_exertion_vs_vulnerability": {
+    "top_12_most_exertive_lines": [
+      {
+        "rank": 1,
+        "line_id": 40,
+        "section": "Outro / Coda",
+        "jp_text": "だって僕は星だから",
+        "aei_score": 1.722,
+        "f0_max_note": "C♯5-50",
+        "max_sustain_s": 3.27,
+        "center_vb_db": -11.48,
+        "semantic_category": "identity_declaration",
+        "is_vulnerable_or_plea": false
+      },
+      {
+        "rank": 2,
+        "line_id": 42,
+        "section": "Outro / Coda",
+        "jp_text": "（はぁーーー）",
+        "aei_score": 1.313,
+        "f0_max_note": "B4-50",
+        "max_sustain_s": 2.62,
+        "center_vb_db": -11.11,
+        "semantic_category": "non_lexical_release",
+        "is_vulnerable_or_plea": false
+      },
+      {
+        "rank": 3,
+        "line_id": 32,
+        "section": "Chorus 2 (Ochikabi)",
+        "jp_text": "聞いてよ",
+        "aei_score": 1.289,
+        "f0_max_note": "D♯5-30",
+        "max_sustain_s": 1.21,
+        "center_vb_db": -10.72,
+        "semantic_category": "finitude_plea",
+        "is_vulnerable_or_plea": true
+      },
+      {
+        "rank": 4,
+        "line_id": 26,
+        "section": "Bridge",
+        "jp_text": "僕だけの「らしい」答えを",
+        "aei_score": 0.871,
+        "f0_max_note": "E5-40",
+        "max_sustain_s": 1.24,
+        "center_vb_db": -13.13,
+        "semantic_category": "identity_declaration",
+        "is_vulnerable_or_plea": false
+      },
+      {
+        "rank": 5,
+        "line_id": 12,
+        "section": "Chorus 1",
+        "jp_text": "ないまぜの感情で 何かを掴もうとして",
+        "aei_score": 0.589,
+        "f0_max_note": "F5+0",
+        "max_sustain_s": 0.43,
+        "center_vb_db": -12.52,
+        "semantic_category": "vulnerability_doubt",
+        "is_vulnerable_or_plea": true
+      },
+      {
+        "rank": 6,
+        "line_id": 33,
+        "section": "Final Chorus",
+        "jp_text": "何千と光っていたって",
+        "aei_score": 0.534,
+        "f0_max_note": "E5-30",
+        "max_sustain_s": 0.2,
+        "center_vb_db": -12.84,
+        "semantic_category": "quest_persistence",
+        "is_vulnerable_or_plea": false
+      },
+      {
+        "rank": 7,
+        "line_id": 36,
+        "section": "Final Chorus",
+        "jp_text": "ないまぜの感情で 何かを掴もうとして",
+        "aei_score": 0.524,
+        "f0_max_note": "F5+30",
+        "max_sustain_s": 0.28,
+        "center_vb_db": -12.61,
+        "semantic_category": "quest_persistence",
+        "is_vulnerable_or_plea": false
+      },
+      {
+        "rank": 8,
+        "line_id": 35,
+        "section": "Final Chorus",
+        "jp_text": "その星の名前は何？",
+        "aei_score": 0.516,
+        "f0_max_note": "F5-24",
+        "max_sustain_s": 0.28,
+        "center_vb_db": -13.84,
+        "semantic_category": "interrogative_riddle",
+        "is_vulnerable_or_plea": false
+      },
+      {
+        "rank": 9,
+        "line_id": 23,
+        "section": "Bridge",
+        "jp_text": "探してたい",
+        "aei_score": 0.511,
+        "f0_max_note": "D♯5+21",
+        "max_sustain_s": 0.21,
+        "center_vb_db": -14.29,
+        "semantic_category": "quest_persistence",
+        "is_vulnerable_or_plea": false
+      },
+      {
+        "rank": 10,
+        "line_id": 9,
+        "section": "Chorus 1",
+        "jp_text": "何千と光っていたって",
+        "aei_score": 0.471,
+        "f0_max_note": "D♯5+40",
+        "max_sustain_s": 0.24,
+        "center_vb_db": -12.62,
+        "semantic_category": "quest_persistence",
+        "is_vulnerable_or_plea": false
+      },
+      {
+        "rank": 11,
+        "line_id": 37,
+        "section": "Final Chorus",
+        "jp_text": "幾度も転んだけど",
+        "aei_score": 0.465,
+        "f0_max_note": "D♯5+30",
+        "max_sustain_s": 0.35,
+        "center_vb_db": -13.21,
+        "semantic_category": "quest_persistence",
+        "is_vulnerable_or_plea": false
+      },
+      {
+        "rank": 12,
+        "line_id": 39,
+        "section": "Outro / Coda",
+        "jp_text": "（ああー）",
+        "aei_score": 0.464,
+        "f0_max_note": "D5-10",
+        "max_sustain_s": 0.26,
+        "center_vb_db": -12.44,
+        "semantic_category": "non_lexical_release",
+        "is_vulnerable_or_plea": false
+      }
+    ],
+    "summary_by_semantic_category": {
+      "scene_framing": {
+        "n_lines": 3,
+        "aei_mean": -0.841,
+        "aei_median": -0.979,
+        "aei_max": -0.444,
+        "top10_count": 0,
+        "top15_count": 0,
+        "line_ids": [
+          1,
+          5,
+          8
+        ]
+      },
+      "vulnerability_doubt": {
+        "n_lines": 13,
+        "aei_mean": -0.469,
+        "aei_median": -0.598,
+        "aei_max": 0.589,
+        "top10_count": 1,
+        "top15_count": 1,
+        "line_ids": [
+          2,
+          3,
+          4,
+          6,
+          7,
+          12,
+          13,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ]
+      },
+      "quest_persistence": {
+        "n_lines": 15,
+        "aei_mean": 0.227,
+        "aei_median": 0.428,
+        "aei_max": 0.534,
+        "top10_count": 4,
+        "top15_count": 8,
+        "line_ids": [
+          9,
+          10,
+          14,
+          21,
+          22,
+          23,
+          25,
+          27,
+          28,
+          33,
+          34,
+          36,
+          37,
+          38,
+          41
+        ]
+      },
+      "interrogative_riddle": {
+        "n_lines": 3,
+        "aei_mean": -0.185,
+        "aei_median": -0.118,
+        "aei_max": 0.516,
+        "top10_count": 1,
+        "top15_count": 1,
+        "line_ids": [
+          11,
+          29,
+          35
+        ]
+      },
+      "finitude_plea": {
+        "n_lines": 3,
+        "aei_mean": 0.4,
+        "aei_median": 0.402,
+        "aei_max": 1.289,
+        "top10_count": 1,
+        "top15_count": 1,
+        "line_ids": [
+          24,
+          31,
+          32
+        ]
+      },
+      "identity_declaration": {
+        "n_lines": 3,
+        "aei_mean": 0.935,
+        "aei_median": 0.871,
+        "aei_max": 1.722,
+        "top10_count": 2,
+        "top15_count": 2,
+        "line_ids": [
+          26,
+          30,
+          40
+        ]
+      },
+      "non_lexical_release": {
+        "n_lines": 2,
+        "aei_mean": 0.888,
+        "aei_median": 0.888,
+        "aei_max": 1.313,
+        "top10_count": 1,
+        "top15_count": 2,
+        "line_ids": [
+          39,
+          42
+        ]
+      }
+    },
+    "statistical_tests": {
+      "all_40_lexical_lines_vuln_vs_nonvuln": {
+        "n_vulnerable_or_plea": 17,
+        "mean_aei_vulnerable": -0.344,
+        "median_aei_vulnerable": -0.503,
+        "n_non_vulnerable": 23,
+        "mean_aei_non_vulnerable": 0.177,
+        "median_aei_non_vulnerable": 0.247,
+        "mann_whitney_U": 109.0,
+        "p_value_two_sided": 0.0186
+      },
+      "within_climax_belt_sections_vuln_vs_nonvuln": {
+        "n_vulnerable_or_plea": 6,
+        "mean_aei_vulnerable": 0.565,
+        "n_non_vulnerable": 17,
+        "mean_aei_non_vulnerable": 0.428,
+        "mann_whitney_U": 55.0,
+        "p_value_two_sided": 0.8115
+      }
+    }
+  }
+}

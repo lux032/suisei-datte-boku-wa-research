@@ -1,0 +1,1222 @@
+{
+  "metadata": {
+    "project": "Hoshimachi Suisei — 《だって僕は》 (YouTube ID: vPuFd6XJcM4) Phase II Deep Research",
+    "group": "Group J — Independent Adversarial Skeptic Auditor (Part 2 Cross-Group Final Review)",
+    "audit_date": "2026-12-24",
+    "auditor_mandate": "Maximum scientific skepticism, raw primary-media re-verification (4K MP4, 24-bit WAV, official YouTube commentary WAV, YouTube official metadata), zero sentiment retention, explicit self-correction of Part 1 where warranted.",
+    "groups_audited": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "X", "K", "J_Part1_SelfAudit"],
+    "verdict_taxonomy": [
+      "Upheld (维持成立)",
+      "Revised/Adopted (修订采纳)",
+      "Downgraded (降级限缩)",
+      "Insufficient (证据不足)",
+      "Refuted (证伪推翻)"
+    ],
+    "grade_scale": {
+      "S": "Primary creator/official testimony, official release metadata, or independently replicated raw pixel/waveform/mathematical proof.",
+      "A": "Multi-source authoritative primary corroboration or unambiguous visual/literal-text/DSP proof with bounded caveats.",
+      "B": "High-plausibility inference supported by multiple converging cues or structural correspondences, without explicit creator confirmation.",
+      "C": "Reasonable interpretive hypothesis, aesthetic parallel, or single-source community conjecture; not established fact.",
+      "D": "Unverified, unsupported, anachronistic, or falsified."
+    }
+  },
+  "audit_summary_statistics": {
+    "phase1_to_phase2_errata_count": 21,
+    "inter_group_adjudications_count": 12,
+    "canonical_photos_count": 17,
+    "authorship_matrix_entries": 16,
+    "downgraded_or_contested_claims_count": 18,
+    "certified_bedrock_facts_count": 24,
+    "group_J_part1_self_corrections": 3
+  },
+  "group_by_group_scorecard": [
+    {
+      "group": "A",
+      "report": "research/phase2/reports/group_A_visual_archaeology.md",
+      "strengths": [
+        "Decoded P04 desk paper as genuine English stock cursive letter texture (refuting Phase I unreadable-strokes claim and Japanese lyric myths).",
+        "Independently identified 02:07 golden prop as planar Astrolabe (confirmed S-grade by Group K).",
+        "Uncovered 02:20 5-frame subliminal ghost flashes and proved 00:25 phone countdown (-2:39) is hand-keyframed non-real-time animation.",
+        "Traced cross-scene private props (winged cat plushie, dark-blue star book) anchoring fantasy realms to bedroom."
+      ],
+      "required_corrections": [
+        "P17 LED vertical screen count is 10 (5L+5R), not 8; zodiac glyphs include Gemini ♊ alongside ♋ ♌ ♍ plus mirror crescents ☾/☽ (Group B wins).",
+        "03:55 corkboard contains 5 newly added non-P sheets (N01-N05), not 2 (Group B wins).",
+        "00:20 Pajama Party merch claim over-stated ('精确对应'); official merch is navy satin button-up set (SSZS-79179), only cursive logo was transplanted onto MV white hoodie.",
+        "Mild grade inflation in JSON (34/40 graded S); legacy 'pocket_watch' (5x) and '12.5:1' (1x) references remain in JSON context."
+      ],
+      "overall_verdict": "Revised/Adopted (修订采纳)"
+    },
+    {
+      "group": "B",
+      "report": "research/phase2/reports/group_B_corkboard_study.md",
+      "strengths": [
+        "Highest quantitative/geometric rigor in Phase II: 33-object exact sub-pixel 4K layout, 0.00 px finale camera lock.",
+        "Sub-pixel P16 Budokan registration beneath P17 (-8.19 deg, L-strip RGB NCC=0.7658, Gray r=0.7827; outer 85.93% / inner 93.47% occluded).",
+        "19/19 occlusion DAG zero-inversion (p<1e-5), centripetal convergence (Spearman rho=-0.9471, p=3e-8), 14/14 quadrant null tests (all p>0.23).",
+        "Discovered P14 HUD-free wolf-tail Polaroid reformatting, P15-P17-P11 non-verticality (-21.1 deg, 459 px offset), 10 P17 LEDs + ♊♋♌♍, and N01-N05."
+      ],
+      "required_corrections": [
+        "Downgrade S-grade identification of 03:49/P17 crystal star-cage mic as 2018 '友情マイク' (紫月るぴ/久遠藍) to C grade — 4K morphology (frosted globe + 6 heart arches + gothic fluted stem) is unverified as 1:1 match to classic 友情マイク/ホロなり model.",
+        "Explicitly label era_year fields on P06 (2019), P11 (2022), P15 (2020 vs 2023 TFT #284) in JSON as tentative placeholders rather than established historical dates."
+      ],
+      "overall_verdict": "Upheld with 1 Downgrade (主体维持成立，1 项降级)"
+    },
+    {
+      "group": "C",
+      "report": "research/phase2/reports/group_C_japanese_internet_archaeology.md",
+      "strengths": [
+        "39 verified Japanese primary quotes with exact URLs and dates; zero fabricated citations.",
+        "6 major Phase I errata: V01 TFT #736 guitar NOT TAKU INOUE, V02 2018 'アイドルVTuber' vs 2024 'バーチャルアイドル', V03 SSZS-79179 navy satin pajama verification, V04 2019-07-23 Project Winter origin, V05 Bibideba 2.5B cross-platform vs 1.8B YouTube, V06 dual catalog numbers & Studio STELLAR new default outfit name."
+      ],
+      "required_corrections": [
+        "Refuted zombie error in Chapter 5 title & mapping table: L24 ('終わりをいつか迎えるなら') is NOT the song's F5 highest note (135.85s F5 is instrumental; L24 peaks at Eb5).",
+        "GAP-01 (no primary Suisei/staff statements on MV storyboard/16 photos) was honest at web-search time, now superseded by Group K (official commentary) and Group X (staff tweets)."
+      ],
+      "overall_verdict": "Revised/Adopted (修订采纳)"
+    },
+    {
+      "group": "D",
+      "report": "research/phase2/reports/group_D_eight_year_intertextuality.md",
+      "strengths": [
+        "Comprehensive 32-song x 23-motif corpus with verified Japanese lyric texts and MV credits.",
+        "Key self-corrections: 2021 Stellar Stellar MV is OFUTONE 3DCG (not Shibuya live-action), AWAKE spelling/credits, Orbital Period non-album single status, GUM & DROP candy jar properly kept at C grade."
+      ],
+      "required_corrections": [
+        "Zombie anachronism (Section 5.2): repeats Phase I error attributing 'バーチャルアイドル' to 2018-03-22 (real tagline was 'アイドルVTuber' until 2024-08-02).",
+        "Selection/circularity bias: '23/23 motif coverage' is partly by construction (motifs derived from Datte Boku wa and back-projected onto 31 songs); downgrade from S statistical uniqueness to A descriptive taxonomy.",
+        "Minor factual slips: B06 calls 00:20 hoodie '2026 FC PAJAMA PARTY 睡衣' without navy-satin merch distinction; CB02 says 3 armillary chandeliers (3 complete + 1 partial upper stem); Zombie x3 46-day mirror is B-grade thematic contrast."
+      ],
+      "overall_verdict": "Revised/Adopted (修订采纳)"
+    },
+    {
+      "group": "E",
+      "report": "research/phase2/reports/group_E_japanese_literary_reading.md",
+      "strengths": [
+        "Gold-standard literary-canon discipline: strictly isolates Tier 1 S/A (Stellar Stellar, Little Prince, Kireigoto) from Tier 2 B/C (BUMP, Miyazawa Kenji) and Tier 3 D (Nakajima Miyuki, YOASOBI).",
+        "Precise linguistic analysis of 0.00% loanwords, 141.8s first-person '僕' deferral, zero '君', 'で->が->で' particle pivot, 'のに->けど' shift (independently confirmed S-grade by Group K!), and unreduced L15 'まよっている'."
+      ],
+      "required_corrections": [
+        "Retains Phase I inaccurate L08 window (56.3-58.6s instead of Group G audited 55.60-59.35s) and L24 end (136.0s instead of 135.45s) in JSON.",
+        "00:28 English-deletion 'discarding loanwords' reading remains C grade (now further bounded by Group A's P04 stock-English texture finding favoring B-grade anime background convention)."
+      ],
+      "overall_verdict": "Upheld with Minor Timing Fix (主体维持成立)"
+    },
+    {
+      "group": "F",
+      "report": "research/phase2/reports/group_F_creators_and_studio_study.md",
+      "strengths": [
+        "Exhaustive staff filmography (Wakumoto, syo5, Studio Harutonari, Kazuhiro Niwa, Koyama Yuika, Studio Atmos, BOBO, Nagayama) plus S-grade YouTube metadata errata (Alto Sax, Rintaro Saito, 11 musicians, Aobadai studio, NERD)."
+      ],
+      "required_corrections": [
+        "Zombie error: JSON (3x) and report (1x) still call 02:07 prop '怀表/pocket watch' instead of Astrolabe (アストロラーベ).",
+        "Superseded authorship claims: bedroom=train attributed solely to Wakumoto and lyric split estimated as '约半数' — superseded by Group K S-grade commentary (co-created by Suisei & Wakumoto; ~1/3 Suisei / ~2/3 TAKU INOUE; Suisei drew opening/room storyboard parts & all 16 roughs).",
+        "Integrate Group X shot-level attributions (@Sakoh0511, @Hoshino_263F, @tonio_the_dog, @goffstager, @_cherrychocooo_) and 2 uncredited staff (@nemutai_rara, @tatuki_mine)."
+      ],
+      "overall_verdict": "Revised/Adopted (修订采纳)"
+    },
+    {
+      "group": "G",
+      "report": "research/phase2/reports/group_G_vocal_production_deepdive.md",
+      "strengths": [
+        "Decisive acoustic breakthrough: refuted 135.85s vocal F5 (proved 0.67s vocal breath rest with instrumental F5) and accurately relocated true melodic F5 to 77.85s & 189.65s ('幾度も') + 149.42s 70ms cry-flip to F#5 — independently replicated by Group J!",
+        "Refuted Group J Part 1's accompaniment-bleed critique of 204.9s C5 H2 via pure-instrumental control (207.6-210.4s), vibrato coherence (r=0.996; Group J replicated r=0.9941), and sparse C5 control (171.15s).",
+        "Quantitatively verified Hypothesis 1 ('Power of Restraint') and falsified naive Hypothesis 2 (MWU p=0.0186), uncovering bipartite vocal-exertion topology."
+      ],
+      "required_corrections": [
+        "Zombie error in Section 5 Table Row 5: repeats Phase I false claim that TAKU INOUE played guitar on Dec 23 TFT #736 (actual #736 guitarist was tour band member Natsuki Sakamoto; TAKU INOUE played on Dec 11 #734 Bibideba).",
+        "Preserve 3 non-removable studio vocal-chain caveats on 204.9s C5 H2-H1 (+12.5 dB, CI +9.0 to +15.5 dB): vocal EQ/HPF, center-panned unison doubling / 2nd-harmonic saturation, and -4.4 LUFS multiband limiting."
+      ],
+      "overall_verdict": "Revised/Adopted (主体高度成立，修正 1 处僵尸错误并保留混音边界)"
+    },
+    {
+      "group": "H",
+      "report": "research/phase2/reports/group_H_psychological_temporality.md",
+      "strengths": [
+        "Strong conceptual frameworks (Spiral Palimpsest Temporality, Photographerless Impossible Photographs, Calibrated Opacity) with exemplary built-in counter-evidence/boundary paragraphs for all 8 models.",
+        "Model M08 (Meta-Poetic Songwriting Autopoiesis) receives unexpected S-grade corroboration for 01:43-01:57 X-crossed lyric papers via Group K!"
+      ],
+      "required_corrections": [
+        "Five concrete zombie/factual errors must be purged: (1) r=0.969 (2x MD, 2x JSON) -> true value r=0.9620; (2) F5 peak @ 135.8s in JSON -> refuted instrumental rest; (3) '黄金星盘怀表' (4x MD, 7x JSON) -> Astrolabe; (4) P15-P17-P11 '垂直中轴' -> refuted by Group B (-21.1 deg, 459 px offset); (5) P14 '裁剪去除 HUD' -> refined by Group B (re-composited full-tail Polaroid).",
+        "Calibrate Model M01 (Post-Budokan Goal Vacuum) against Group K S-grade disclaimer ('限界というわけではないんだけど、壊れてしまって')."
+      ],
+      "overall_verdict": "Downgraded & Purified (保留理论框架，清理 5 处事实残错并校准 M01)"
+    },
+    {
+      "group": "I",
+      "report": "research/phase2/reports/group_I_community_archaeology.md",
+      "strengths": [
+        "Major discovery G-02: surfaced YouTube hidden official commentary track (triggering Group K S-grade transcription).",
+        "Major errata G-03/D-04 (TFT #736 TAKU INOUE guitar refutation) and strong myth-busting (D-01 zero synths, D-02 zero modulation, D-03 Tomino Gundam title myth).",
+        "Surfaced key fan leads (03:22.000 timestamp, P15=TFT#284, G-06 Takoyaki plushie, Echoes Baa subculture context)."
+      ],
+      "required_corrections": [
+        "Systemic grade inflation: 5 of 11 'S'-graded items (G-01 intentionality, G-04 P15=TFT#284, G-05 P10=Startend, G-06 Takoyaki, G-07 P05=vocal surgery) lack explicit creator confirmation and must be split/downgraded to A or B.",
+        "I-01 (P06 = Moonlight recording restroom episode) downgraded from A to C (single-source fan conjecture)."
+      ],
+      "overall_verdict": "Downgraded (情报价值高，但对 6 项虚高评级执行硬降级)"
+    },
+    {
+      "group": "X",
+      "report": "research/phase2/reports/group_X_grok_twitter_archaeology.md",
+      "strengths": [
+        "Exemplary epistemic hygiene: zero fabricated tweet IDs, strict separation of verified media from unverified rumors.",
+        "Direct visual proof of official navy satin PAJAMA SET vs MV white hoodie; shot-level staff attribution for @Sakoh0511, @Hoshino_263F, @tonio_the_dog, @goffstager, @_cherrychocooo_, plus 2 uncredited staff (@nemutai_rara, @tatuki_mine)."
+      ],
+      "required_corrections": [
+        "One status upgrade (not an error): namuwiki's 'Suisei drew all 16 memory roughs' (rightly held at D grade pending primary evidence) is now upgraded to S grade via Group K official commentary audio."
+      ],
+      "overall_verdict": "Upheld (维持成立；1 项外部待证线索已由 K 组升格至 S)"
+    },
+    {
+      "group": "K",
+      "report": "research/phase2/reports/group_K_official_audio_commentary.md",
+      "strengths": [
+        "Crown-jewel S-grade primary source: 36-segment verbatim Japanese transcription of official YouTube 251-0 [ja-desc] commentary.",
+        "Independently spot-checked via direct listening by Group J across 3 core windows (00:20-00:52, 01:55-02:20, 02:32-03:28): 100% verbatim accuracy, zero hallucination.",
+        "Explicitly documents 6 boundary items NOT mentioned in commentary, preventing aura-bleed over-citation."
+      ],
+      "required_corrections": [
+        "None — preserve strict epistemic boundary that commentary ends at 03:54.0 and does not individually identify P01-P16, Budokan, sunrise, 03:22, or 03:55 finale corkboard."
+      ],
+      "overall_verdict": "Upheld (S 级基石真源，100% 听审核验通过)"
+    }
+  ],
+  "phase1_to_phase2_errata": [
+    {
+      "id": "ERR-01",
+      "source_affected": ["Phase I (all reports & JSONs)", "Group J Part 1 (SELF-CORRECTION)", "Group C (Ch. 5 & Table)", "Group H (JSON)"],
+      "original_claim": "Song's highest vocal note is F5 (698.5 Hz) at 135.85s in Bridge B ('終わりをいつか迎えるなら'), 0.9s after P16 Budokan.",
+      "verdict": "Refuted (证伪推翻)",
+      "corrected_truth": "At 135.45-136.12s Suisei is completely silent (0.67s vocal breath rest between L24 '迎えるなら' ending 135.45s and L25 '月並みな' starting 136.12s); the flat 699.8 Hz F5 peak is an instrumental sustain (VB_MS drops from +10.8 dB to 0.0..+4.4 dB). True melodic vocal F5 occurs twice on '幾度も' ('ど') at 77.80-77.85s (697 Hz, M-S=+22.6 dB) and 189.65s (708 Hz, M-S=+23.4 dB), plus a 70ms vocal cry-flip to F#5 (745.6 Hz, M-S=+51.0 dB) at 149.40-149.45s ('答えを'). L24 peaks at Eb5 (627-640 Hz).",
+      "verified_by": ["Group G", "Group J Part 2 direct audio & 50ms STFT replication"],
+      "new_grade": "S"
+    },
+    {
+      "id": "ERR-02",
+      "source_affected": ["Phase I (02_music_acoustics)", "Group J Part 1 (SELF-CORRECTION on bleed direction)"],
+      "original_claim": "Phase I: 204.9s C5 ('星だから') H2 is +16.04 dB above H1 due to pure physiological formant tuning. Group J Part 1: accompaniment bleed at 1047 Hz likely inflated H2.",
+      "verdict": "Revised/Adopted (修订采纳)",
+      "corrected_truth": "Independent replication of Group G's 207.6-210.4s pure-instrumental control proves accompaniment at H2 (1046 Hz) is -26.7 dB peak / -18.1 dB RMS below vocal (<2% linear power), whereas H1 (523 Hz) has ~35% band bleed (compressing, not inflating, H2-H1). Vibrato lock r(H2/2, H3/3)=0.9941 (Group G 0.996) and sparse C5 at 171.15s (+9.16/+9.48 dB Mid) prove genuine vocal F1:2f0 belting. Full-sustain H2-H1 is +11.40 dB (band-corrected +12.5 dB, 95% CI [+9.0, +15.5] dB), while retaining 3 non-removable studio vocal-chain caveats (vocal EQ/HPF, center doubling/2nd-harmonic saturation, -4.4 LUFS limiting).",
+      "verified_by": ["Group G", "Group J Part 2 independent 24-bit WAV replication"],
+      "new_grade": "A"
+    },
+    {
+      "id": "ERR-03",
+      "source_affected": ["Phase I (all music/credit tables)", "Phase I web_site"],
+      "original_claim": "Saxophone credited as 'Tenor Saxophone: Kazuya Hashimoto'; 2nd trumpeter excluded (10 musicians / 3 brass total).",
+      "verdict": "Refuted (证伪推翻)",
+      "corrected_truth": "Official YouTube description (youtube_official_meta.json) proves 'Alto Saxophone: Kazuya Hashimoto' and confirms 2nd trumpeter 'Trumpet: Rintaro Saito' (alongside Tatsuhiko Yoshizawa), yielding 11 live musicians and a 4-piece brass section.",
+      "verified_by": ["YouTube official metadata", "Group J Part 1", "Group F", "Group G"],
+      "new_grade": "S"
+    },
+    {
+      "id": "ERR-04",
+      "source_affected": ["Phase I (suisei_career_timeline.json M26)", "Group G (Section 5 Table Row 5)"],
+      "original_claim": "TAKU INOUE played guitar on Dec 23, 2026 THE FIRST TAKE #736 ('だって僕は').",
+      "verdict": "Refuted (证伪推翻)",
+      "corrected_truth": "TAKU INOUE played guitar on Dec 11, 2026 TFT #734 ('ビビデバ') with creator band (真部脩一/ツミキ/春野). Dec 23, 2026 TFT #736 ('だって僕は') was performed with Suisei's tour band: Natsuki Sakamoto (Gt), Kei Nakamura (Ba), Akihiko Ito (Dr), Hiroshi Fujii (Key).",
+      "verified_by": ["Group C (V01, THE FIRST TIMES 2026-12-23)", "Group I (G-03/D-04)"],
+      "new_grade": "S"
+    },
+    {
+      "id": "ERR-05",
+      "source_affected": ["Phase I (04_crossmodal_synthesis)", "Group A JSON (legacy quote)"],
+      "original_claim": "Visual cuts anticipate musical beats at a 12.5:1 ratio (25 before vs 2 after, p=5.65e-6) as deliberate directorial anticipation.",
+      "verdict": "Refuted (证伪推翻)",
+      "corrected_truth": "MP4 container has elst media_time=0 / initial_padding=0 (Lavf60.16.100). Compensating standard 2,112-sample (47.89 ms = 1.15 frames) YouTube/Apple AAC-LC encoder priming collapses 12.5:1 to 1.21:1 (17 vs 14, binom p=0.720 n.s.), drops median offset to -11.3 ms, doubles +/-1f hit rate (23.5% -> 51.0%), and makes all-70-cuts vs 801 onsets statistically significant (p=0.0070). Visual anticipation was an uncompensated codec-priming artifact.",
+      "verified_by": ["Group J Part 1 bitstream & DSP audit"],
+      "new_grade": "S"
+    },
+    {
+      "id": "ERR-06",
+      "source_affected": ["Phase I (04_crossmodal_synthesis, 00_MASTER)"],
+      "original_claim": "232.792s visual dissolve aligns to piano fadeout (232.786s) with '6 ms' precision.",
+      "verdict": "Refuted (证伪推翻)",
+      "corrected_truth": "Piano decay crosses -40/-50/-60/-70 dBFS at 231.625 / 232.855 / 233.285 / 233.305 s; '6 ms' is an arbitrary threshold artifact (only ~0.5 s coarse alignment is physically meaningful).",
+      "verified_by": ["Group J Part 1"],
+      "new_grade": "S"
+    },
+    {
+      "id": "ERR-07",
+      "source_affected": ["Phase I (03_visual_narrative, 00_MASTER)", "Group F (MD & JSON)", "Group H (MD & JSON)", "Group A JSON (legacy)"],
+      "original_claim": "02:07 golden prop held across the split screen is a 'pocket watch (怀表)'.",
+      "verdict": "Refuted (证伪推翻)",
+      "corrected_truth": "Confirmed S-grade by Suisei in official commentary (02:06-02:10) and Group A 4K zoom: it is a planar celestial 'Astrolabe (アストロラーベ)' with zero clock hands or watch dial.",
+      "verified_by": ["Group K (02:06-02:10)", "Group A (WS8)"],
+      "new_grade": "S"
+    },
+    {
+      "id": "ERR-08",
+      "source_affected": ["Phase I (05_career_context, web_site/index.html)", "Group A (WS2)", "Group D (Section 6.2)"],
+      "original_claim": "00:20 white fuzzy zip hoodie is a 'Confirmed' replica of July 2026 FC Pajama Party official merch.",
+      "verdict": "Downgraded (降级限缩)",
+      "corrected_truth": "Triple-verified (FC store SSZS-79179, official store photos, Group X/C/J): official July 2026 PAJAMA SET is a navy satin button-up shirt & pants set with gold piping. MV 00:20 transplants the official cursive double-P 'PAJAMA PARTY' logo onto a non-merch white fuzzy zip hoodie with star zipper.",
+      "verified_by": ["Group J Part 1", "Group C (V03)", "Group X (Section 2.3)"],
+      "new_grade": "S"
+    },
+    {
+      "id": "ERR-09",
+      "source_affected": ["Phase I (suisei_career_timeline.json M01)", "Group D (Section 5.2)"],
+      "original_claim": "On 2018-03-22 debut, Suisei introduced herself as 'バーチャルアイドルの星街すいせい'.",
+      "verdict": "Refuted (证伪推翻)",
+      "corrected_truth": "Anachronism. From 2018-03-22 through mid-2024 her tagline was 'アイドルVTuberの星街すいせい'. She officially changed it to 'バーチャルアイドル' on 2024-08-02.",
+      "verified_by": ["Group C (V02, INSIDE / AppBank / Natalie)"],
+      "new_grade": "A"
+    },
+    {
+      "id": "ERR-10",
+      "source_affected": ["Phase I (05_career_context, web_site/index.html)"],
+      "original_claim": "Subscriber milestones: 2018.11 = 8k, 2019.05 = ~15k.",
+      "verdict": "Refuted (证伪推翻)",
+      "corrected_truth": "Suisei reached 10,000 subscribers on 2019-06-05 (17 days AFTER joining INNK Music on 2019-05-19; Jan 2019 was ~5k). Both 8k (2018.11) and 15k (2019.05) are fabricated interpolations.",
+      "verified_by": ["Group J Part 1"],
+      "new_grade": "A"
+    },
+    {
+      "id": "ERR-11",
+      "source_affected": ["Phase I (02_music_acoustics)"],
+      "original_claim": "162.8s is lowest note G3; post-2022 vocal surgery expanded Suisei's range by +1 semitone over Stellar Stellar (G#3-E5).",
+      "verdict": "Refuted (证伪推翻)",
+      "corrected_truth": "162.8s is G4 (393 Hz), not G3. True G3 is a brief 0.25s lower-neighbor dip at 58.70-58.90s ('夜') before sustained Ab3 floor (Group G & J Part 1). Pre-2022 songs (2018 comet, 2019 Tenkyuu, 2021 GHOST, 2020 NCP) already reached F#3 and higher falsetto, refuting the post-surgery range-expansion causal claim.",
+      "verified_by": ["Group J Part 1", "Group G (Audit 3)"],
+      "new_grade": "S"
+    },
+    {
+      "id": "ERR-12",
+      "source_affected": ["Phase I (01_lyrics_intertextuality, 06_creators)", "Group F"],
+      "original_claim": "Suisei wrote 'about half (约半数)' of the lyrics; Wakumoto solely conceived the 'room inside train' spatial metaphor.",
+      "verdict": "Refuted (证伪推翻)",
+      "corrected_truth": "Official commentary (Group K 00:39-01:24, spot-checked verbatim) confirms: (1) Suisei wrote ~1/3 of lyrics, TAKU INOUE ~2/3; (2) 'room inside train' was co-created by Suisei & Director Wakumoto working backward from needing a 'getting off the train' phase; (3) Suisei personally drew parts of opening/room storyboard (絵コンテ) and ALL 16 memory bomb roughs (ラフ).",
+      "verified_by": ["Group K (S04-S10, S16-S19)", "Group C (Natalie 2026-12-09)"],
+      "new_grade": "S"
+    },
+    {
+      "id": "ERR-13",
+      "source_affected": ["Phase I (limitations note)"],
+      "original_claim": "P04 (02:00.5) desk paper under '「comet」' consists of unreadable painterly brush strokes.",
+      "verdict": "Refuted (证伪推翻)",
+      "corrected_truth": "Rotated flat-field 4K recovery (Group A, independently verified visually by Group J) reveals legible English stock cursive letter texture ('Dear ... / I really hope ... / Sorry for my terrible / handwriting I rely on a / computer for over ... years'), pasted as background graphic filler by BG artist 星乃みずき — neither unreadable strokes nor hidden Japanese comet lyrics.",
+      "verified_by": ["Group A (WS7)", "Group J Part 2 direct inspection"],
+      "new_grade": "A"
+    },
+    {
+      "id": "ERR-14",
+      "source_affected": ["Group A (WS7)", "Group B (Section 4.11)"],
+      "original_claim": "Group A: P17 has 8 vertical LED screens and zodiac symbols ♋ ♌ ♍; 03:55 corkboard has 2 extra hidden sheets.",
+      "verdict": "Refuted (证伪推翻)",
+      "corrected_truth": "Direct 4K pixel count proves Group B correct: P17 has 10 mirror-symmetric vertical LED screens (5 left + 5 right; Group A missed innermost #5 & #6 behind Suisei), 4 zodiac glyphs (♊ ♋ ♌ ♍) on Panel #2 plus mirror crescents ☾/☽ on Panels #3 & #8, and 5 newly added non-P sheets on 03:55 corkboard (N01-N05).",
+      "verified_by": ["Group B", "Group J Part 2 direct 4K count"],
+      "new_grade": "S"
+    },
+    {
+      "id": "ERR-15",
+      "source_affected": ["Group J Part 1 (SELF-CORRECTION on precision)"],
+      "original_claim": "P16 Budokan inner image at 03:55 is 90.1% occluded (9.9% visible, 80,601 px) at -6.8 deg; P05 '診断結果' is near-unreadable blur.",
+      "verdict": "Revised/Adopted (修订采纳)",
+      "corrected_truth": "(1) Group B's sub-pixel 3-edge registration (-8.19 deg, RGB NCC=0.7658, excluding border & P17 drop shadow) refines P16 occlusion to 85.93% outer / 93.47% inner occluded (6.53% visible, 31,105 px) — adopted as canonical. (2) Group A's quad recovery of P05 confirms '診断結果' kanji are soft-focused yet structurally recognizable alongside the red '!' box and 7x5 red-marked calendar grid (A-grade UI; 2022 vocal-cord link remains B-grade).",
+      "verified_by": ["Group B", "Group A", "Group J Part 2 re-inspection"],
+      "new_grade": "S"
+    },
+    {
+      "id": "ERR-16",
+      "source_affected": ["Group H (MD & JSON)"],
+      "original_claim": "Final chorus pitch/structure correlation r=0.969; P15-P17-P11 forms a vertical central axis ('垂直中轴'); P14 at 03:55 is 'cropped to remove HUD'.",
+      "verdict": "Refuted (证伪推翻)",
+      "corrected_truth": "(1) Phase I actual value is r=0.9620 (not 0.969); (2) Group B proves P15-P17-P11 is a -21.1 deg diagonal with 459 px horizontal offset (NOT vertical); (3) Group B proves P14 at 03:55 is a re-composited/zoomed-out Polaroid revealing Suisei's full wolf tail, not a simple crop.",
+      "verified_by": ["Group B", "Group J Part 1 & Part 2"],
+      "new_grade": "S"
+    },
+    {
+      "id": "ERR-17",
+      "source_affected": ["Phase I (lyrics_aligned.json)", "Group E (JSON)"],
+      "original_claim": "L08 ('もう少しで夜') window is 56.3-58.6s; L24 ends at 136.0s.",
+      "verdict": "Refuted (证伪推翻)",
+      "corrected_truth": "Group G audited vocal boundaries (verified by Group J): L08 runs 55.60-59.35s (including G3 dip 58.70-58.90s and Ab3 sustain 59.00-59.35s); L24 ends at 135.45s.",
+      "verified_by": ["Group G", "Group J Part 2"],
+      "new_grade": "S"
+    },
+    {
+      "id": "ERR-18",
+      "source_affected": ["Phase I (suisei_career_timeline.json M08/A22)"],
+      "original_claim": "Project Winter ('Suicopath') originated in 'late 2019 to early 2020'.",
+      "verdict": "Refuted (证伪推翻)",
+      "corrected_truth": "First hololive Project Winter collab (#雪山ホロ人狼) occurred on 2019-07-23 during Suisei's INNK Music era (>4 months before her Dec 1, 2019 transfer to hololive main).",
+      "verified_by": ["Group C (V04, MoguLive 2019-11-16 & Shueisha 2023-04-02)"],
+      "new_grade": "S"
+    },
+    {
+      "id": "ERR-19",
+      "source_affected": ["Phase I (web_site/index.html, web_assets/index.html, viz_data.json)"],
+      "original_claim": "Phase I website & viz_data.json are production-ready.",
+      "verdict": "Refuted (证伪推翻)",
+      "corrected_truth": "10 defects logged in Part 1: P14 missing 'year' key (renders 'undefined'), web_assets/index.html 100% 404 images, file:// CORS crash, viz_data.json cut_bins sum 49 != 51, floating milestone dots (+141k), 68.2% unused media assets, Tenor Sax & 10-musician copy errors.",
+      "verified_by": ["Group J Part 1"],
+      "new_grade": "S"
+    },
+    {
+      "id": "ERR-20",
+      "source_affected": ["Group B (Section 4.11)"],
+      "original_claim": "P17 / 03:49 star microphone is S-grade confirmed as the 2018 '友情マイク' (designed by 紫月るぴ, modeled by 久遠藍).",
+      "verdict": "Downgraded (降级限缩)",
+      "corrected_truth": "4K macro inspection (ws9_star_mic_head_native.png) shows a frosted pearl glass globe crowned with 6 heart-shaped gothic arches enclosing a glowing 3D cyan 8-pointed crystal star, 2 diagonal rings, and a fluted royal-blue gothic stem. Official references for the classic 友情マイク / Bandai 'ホロなり' show a star-ring mic without glass globe or heart arches. Downgrade to C grade as a stylized MV/2026 crystal star-cage evolution echoing the star-mic motif, NOT proven 1:1 2018 友情マイク.",
+      "verified_by": ["Group J Part 2 4K inspection & web check"],
+      "new_grade": "C"
+    },
+    {
+      "id": "ERR-21",
+      "source_affected": ["Phase I (suisei_career_timeline.json M16)", "Group D (4.1 CB02)"],
+      "original_claim": "(1) Bibideba ~250M views ambiguously attached to YouTube MV; (2) 00:30 bedroom has 3 armillary chandeliers.",
+      "verdict": "Revised/Adopted (修订采纳)",
+      "corrected_truth": "(1) ~250M is cross-platform total (YouTube + streaming); YouTube MV alone is ~180M-190M as of Dec 2026 (Group C V05). (2) 00:30 frame shows 3 complete armillary chandelier globes plus a cropped 4th upper stem edge (Group A/J visual check).",
+      "verified_by": ["Group C (V05)", "Group J Part 2"],
+      "new_grade": "S"
+    }
+  ],
+  "inter_group_adjudications": [
+    {
+      "id": "ADJ-01",
+      "topic": "Highest Vocal Note F5: 135.85s (Phase I / Group J Part 1 / Group C / Group H) vs 77.85s & 189.65s + 149.42s Cry-Flip (Group G)",
+      "competing_positions": {
+        "Phase_I_and_J_Part1": "135.85s ('終わりをいつか迎えるなら') is the song's F5 vocal peak.",
+        "Group_G": "135.45-136.12s is a 0.67s vocal breath rest with instrumental F5; real melodic vocal F5 is at 77.85s & 189.65s ('幾度も'), plus 70ms vocal cry-flip to F#5 at 149.42s."
+      },
+      "raw_verification": "Direct listening to j_aud_133_L24.wav, j_aud_77_L13.wav, j_aud_189_L37.wav, j_aud_148_L26.wav + 50ms Mid/Side STFT on original_24bit.wav: 135.65-136.15s has VB_MS=+0.0..+4.4 dB (silent vocalist); 77.80s (697 Hz, M-S=+22.6 dB) and 189.65s (708 Hz, M-S=+23.4 dB) are pure centered vocal F5; 149.40s is pure centered vocal cry-flip at 745.6 Hz (M-S=+51.0 dB).",
+      "verdict": "Refuted Phase I & J Part 1 / Upheld Group G (证伪推翻旧判，全面采纳 G 组)",
+      "canonical_grade": "S"
+    },
+    {
+      "id": "ADJ-02",
+      "topic": "204.9s C5 ('星だから') H2 > H1 (+16.04 dB): Accompaniment Bleed (Group J Part 1) vs Vocal F1:2f0 Belting (Group G)",
+      "competing_positions": {
+        "Group_J_Part1": "Without dry stems, brass/piano bleed at 1047 Hz could have artificially inflated H2-H1.",
+        "Group_G": "Pure instrumental control (207.6-210.4s) shows H2 bleed is <2% linear power while H1 has ~35% bleed; r(H2/2,H3/3)=0.996 and sparse 171.15s C5 prove genuine vocal F1:2f0 belt (+12.5 dB, 95% CI [+9.0, +15.5] dB)."
+      },
+      "raw_verification": "Independent 24-bit FFT replication: 204.6-205.2s Mid H2-H1=+16.09 dB peak / +14.90 dB RMS; 207.6-210.4s instrumental Mid H2=-39.26 dB vs vocal -12.59 dB (-26.7 dB peak, -18.1 dB RMS); vibrato r(H2/2,H3/3)=0.9941; sparse 171.15-172.35s C5 Mid H2-H1=+9.16/+9.48 dB.",
+      "verdict": "Revised/Adopted (采纳 G 组物理反证并修正 Part 1；同时保留 3 项不可剥离的人声混音链警示)",
+      "canonical_grade": "A",
+      "retained_caveats": [
+        "Vocal mixing EQ / HPF (400-600 Hz mud cut + 1-3 kHz presence shelf) can add +2 to +5 dB to H2-H1.",
+        "Center-panned unison vocal doubling or subtle 2nd-harmonic tube/tape saturation shares identical vibrato (r->1.0) and stereo position.",
+        "-4.4 LUFS short-term hot mastering compression alters inter-band peak ratios."
+      ]
+    },
+    {
+      "id": "ADJ-03",
+      "topic": "P17 Stage LED Vertical Screen Count & Zodiac Glyphs (Group A vs Group B)",
+      "competing_positions": {
+        "Group_A": "8 vertical LED panels; visible zodiac glyphs ♋ ♌ ♍ on Panel #2.",
+        "Group_B": "10 vertical LED panels (5L+5R symmetric); visible zodiac glyphs ♊ ♋ ♌ ♍ on Panel #2 + mirror crescents ☾/☽ on Panels #3 & #8."
+      },
+      "raw_verification": "Direct high-res pixel inspection of forensic_P17_detail_enhanced.png & forensic_P17_LED_left_zoom.png confirms 10 distinct vertical LED panels (innermost #5 & #6 flank Suisei's torso/arm), Gemini ♊ clearly visible behind star flare above ♋ ♌ ♍, and symmetric crescents ☾/☽.",
+      "verdict": "Upheld Group B / Refuted Group A Count (B 组 100% 胜出)",
+      "canonical_grade": "S"
+    },
+    {
+      "id": "ADJ-04",
+      "topic": "P16 Budokan Occlusion Percentage at 03:55 (Group J Part 1 vs Group B)",
+      "competing_positions": {
+        "Group_J_Part1": "Outer ~83.7% / Inner 90.1% occluded (9.9% visible, 80,601 px), angle -6.8 deg, masked r=+0.4559.",
+        "Group_B": "Outer 85.93% / Inner 93.47% occluded (6.53% visible, 31,105 px), exact 3-edge sub-pixel registration at -8.19 deg, L-strip RGB NCC=0.7658 / Gray r=0.7827."
+      },
+      "raw_verification": "Both independently prove P16 sits physically under P17. The 3.4% inner difference comes purely from boundary definition: Part 1 used an approximate 92% inward shrink that included inner border edge and P17 drop shadow; Group B excluded both via sub-pixel registration.",
+      "verdict": "Revised/Adopted Group B Sub-Pixel Figures as Canonical (几何定义统一，采纳 B 组亚像素口径)",
+      "canonical_grade": "S"
+    },
+    {
+      "id": "ADJ-05",
+      "topic": "03:55 Corkboard Non-P Newly Added Sheets (Group A vs Group B)",
+      "competing_positions": {
+        "Group_A": "2 newly added hidden sheets (3x3 blue sky grid + schedule table).",
+        "Group_B": "5 distinct newly added sheets (N01 SNS 3-col profile grid, N02 3x2 cloud grid strip, N03 sky photo above P15, N04 wide blue meteor-sky card, N05 schedule/calendar UI)."
+      },
+      "raw_verification": "High-res inspection of forensic_misc_top_center_N01_N02_N03.png & forensic_misc_midleft_N04_N05_B06.png confirms all 5 distinct physical cards N01-N05.",
+      "verdict": "Upheld Group B (B 组 100% 胜出)",
+      "canonical_grade": "S"
+    },
+    {
+      "id": "ADJ-06",
+      "topic": "00:22-00:25 Bedroom Phone: Diegetic 'Listening to Datte Boku wa' (Group K) vs Hand-Keyframed Non-Real-Time '-2:39' Countdown (Group A)",
+      "competing_positions": {
+        "Group_K": "Suisei explicitly states bedroom Suisei is 'listening to Datte Boku wa'.",
+        "Group_A": "Countdown '-2:39 -> -2:36' ticks at ~0.68x real speed and mismatches 04:00 song length / 00:25 current time — hand-keyframed UI."
+      },
+      "raw_verification": "Both are simultaneously true at different layers: Group K proves diegetic narrative intent (S); Group A proves production animation mechanics (S), falsifying any fan numerology decoding '-2:39' as a secret timestamp clue (D).",
+      "verdict": "Reconciled Dual-Layer Truth (双层完全兼容；证伪数字神秘学解码)",
+      "canonical_grade": "S"
+    },
+    {
+      "id": "ADJ-07",
+      "topic": "02:39 Broken Railway Tracks: 'Not a Limit, Track Simply Broke' (Group K) vs 'Post-Budokan Goal Vacuum / Ceiling' (Group H M01 & Group C)",
+      "competing_positions": {
+        "Group_K": "Suisei explicitly states '限界というわけではないんだけど、壊れてしまって' (not a limit, it simply broke; trust your own starlight, stepping out creates the road).",
+        "Group_C_and_H": "March 2026 press conference quote proves post-Budokan story-ending anxiety; M01 models 02:39 as post-Budokan goal vacuum."
+      },
+      "raw_verification": "Verbatim audio spot-check confirms Group K quote; Group C URL verifies March 23, 2026 press conference quote.",
+      "verdict": "Downgraded/Calibrated M01 (保留 C 组现实史实与 H 组 M01 作为 B 级诠释视角，严禁渲染为“极限/燃尽论”)",
+      "canonical_grade": "A (biographical tension) / B (M01 interpretive model)"
+    },
+    {
+      "id": "ADJ-08",
+      "topic": "03:22.000 '星だから' Appearance: S-Grade Birthday Easter Egg (Group I G-01) vs Epistemic Separation of Timestamp vs Intent",
+      "competing_positions": {
+        "Group_I": "Grades G-01 ('03:22.000 birthday/debut anniversary timestamp lock') as blanket S grade.",
+        "Group_J_Audit": "Without creator testimony (absent from Group K & Group X), intentionality cannot be S grade."
+      },
+      "raw_verification": "Frame-by-frame 4K Laplacian scan & visual strip (hoshidakara_fadein_strip.png) prove '星だから' begins fading in on EXACT frame f=4848 (202.000s = 03:22.000 at 24.000 fps, 4-frame ramp to f=4851 = 03:22.125), 85 ms off the 176 BPM beat grid (201.915s / 202.256s) and ~0.45-0.50s BEFORE Suisei sings 'ほしだから' (~202.45-202.60s, compared to ~0.16s lead for 'だって僕は').",
+      "verdict": "Split & Downgraded (拆分为 S 级像素时间戳铁证 + B 级高概率意图假说，否决一揽子 S 级)",
+      "canonical_grade": "S (timestamp fact) / B (creator birthday-easter-egg intent)"
+    },
+    {
+      "id": "ADJ-09",
+      "topic": "16 Memory Roughs Authorship: D-Grade Unverified Rumor (Group X) vs S-Grade Official Confirmation (Group K)",
+      "competing_positions": {
+        "Group_X": "Flagged namuwiki claim ('Suisei drew all 16 roughs') as D grade pending primary evidence.",
+        "Group_K": "Official commentary 01:57-02:06 proves Suisei explicitly stated '16枚私がね、全てラフを書かせていただいたんです！'."
+      },
+      "raw_verification": "Direct listening to j_comm_02_bombs_astrolabe.wav confirms verbatim Japanese statement.",
+      "verdict": "Upgraded to S Grade via Group K (K 组一手音频一锤定音升格为 S 级；X 组此前审慎留白合乎规范)",
+      "canonical_grade": "S"
+    },
+    {
+      "id": "ADJ-10",
+      "topic": "00:20 Bedroom Cat Plushie: 'Winged Grey Cat' (Group A) vs S-Grade 'Takoyaki (たこやき)' (Group I G-06)",
+      "competing_positions": {
+        "Group_A": "Described pixels accurately as winged grey cat plushie without mascot ID.",
+        "Group_I": "Graded identification as Suisei's official mascot 'Takoyaki' at S grade."
+      },
+      "raw_verification": "High-res inspection of ws2_bed_cat_plushie_enh.png (plump light-grey/white lying cat with grumpy eyes, center forehead seam, teal cheek blushes, dark-blue scalloped wings) matches official hololive merch 'すいちゃん「たこやき」お迎えグッズ' (winged cat plushie). No creator explicit confirmation in K/X.",
+      "verdict": "Downgraded from S to A (视觉高度匹配官方周边「たこやきぬいぐるみ」，因缺主创口头点名由 S 降为 A 级)",
+      "canonical_grade": "A"
+    },
+    {
+      "id": "ADJ-11",
+      "topic": "P04 Desk Paper ('「comet」' Page): Unreadable Brush Strokes (Phase I) vs English Stock Cursive Letter (Group A) vs Hidden Lyrics Myth",
+      "competing_positions": {
+        "Phase_I": "Unreadable painterly strokes.",
+        "Group_A": "Legible English stock cursive letter texture ('Sorry for my terrible handwriting...')."
+      },
+      "raw_verification": "Direct high-res inspection of ws7_p04_comet_letter_flatfield.png confirms readable English cursive stock texture pasted beneath '「comet」' by BG artist 星乃みずき (@Hoshino_263F).",
+      "verdict": "Upheld Group A / Refuted Phase I & Fan Lyric Myths (采纳 A 组，证伪笔触不可读与隐藏歌词说)",
+      "canonical_grade": "A"
+    },
+    {
+      "id": "ADJ-12",
+      "topic": "03:49 & P17 Crystal Star-Cage Mic: S-Grade '2018 友情マイク' (Group B) vs Stylized MV/2026 Crystal Evolution (Group J)",
+      "competing_positions": {
+        "Group_B": "S-grade verified as 2018 '友情マイク' designed by 紫月るぴ & modeled by 久遠藍.",
+        "Group_J_Audit": "4K detail (ws9_star_mic_head_native.png) shows frosted glass orb, 6 heart crown arches, glowing 8-pointed blue crystal core, and fluted gothic blue stem — not confirmed identical to classic 友情マイク / Bandai ホロなり."
+      },
+      "raw_verification": "4K macro inspection + web verification of Bandai 'ホロなり すいちゃん専用マイク' (which features star ring around mic head without glass orb or heart crown).",
+      "verdict": "Downgraded to C Grade (否定 1:1 友情マイク S 级认证，降级为星形专属话筒视觉演化)",
+      "canonical_grade": "C"
+    }
+  ],
+  "canonical_photos_P01_P17": [
+    {
+      "id": "P01",
+      "flashback_shot_s": [118.083, 118.583],
+      "duration_s": 0.500,
+      "corkboard_z": 14,
+      "corkboard_visible_outer_pct": 94.95,
+      "corkboard_angle_deg": -3.46,
+      "suisei_drew_rough_grade": "S",
+      "objective_visual_facts": "Suisei in blue hoodie/headset smiling at dual-monitor PC displaying colorful falling tetromino blocks (Tetris gameplay).",
+      "canonical_biographical_id": "Tetris 99 / early-mid gaming stream archetype (2019-2020 era).",
+      "visual_fact_grade": "A",
+      "biographical_id_grade": "A (Tetris motif) / C (specific stream date)",
+      "adjudication_note": "Tetris game visual is unambiguous (A); no single stream date is locked on screen (C). Suisei rough draft confirmed S-grade via Group K."
+    },
+    {
+      "id": "P02",
+      "flashback_shot_s": [118.583, 118.958],
+      "duration_s": 0.375,
+      "corkboard_z": 15,
+      "corkboard_visible_outer_pct": 93.97,
+      "corkboard_angle_deg": 4.28,
+      "suisei_drew_rough_grade": "S",
+      "objective_visual_facts": "Recording studio vocal booth with condenser mic, pop filter, headphones, and printed sheet clearly titled 'Stellar Stellar (1/2)'.",
+      "canonical_biographical_id": "2021 'Stellar Stellar' studio recording session.",
+      "visual_fact_grade": "S",
+      "biographical_id_grade": "A",
+      "adjudication_note": "Header 'Stellar Stellar (1/2)' is clearly legible in 4K (S visual fact, A event ID); fine lyric body lines below header remain blurred and must NOT be AI-transcribed from memory (Part 1 boundary upheld)."
+    },
+    {
+      "id": "P03",
+      "flashback_shot_s": [118.958, 119.583],
+      "duration_s": 0.625,
+      "corkboard_z": 16,
+      "corkboard_visible_outer_pct": 99.70,
+      "corkboard_angle_deg": 3.69,
+      "suisei_drew_rough_grade": "S",
+      "objective_visual_facts": "Sweat-drenched Suisei in casual practice tee before dance studio mirror with choreographer/dancers; sole warm magenta pushpin on corkboard.",
+      "canonical_biographical_id": "Live concert dance rehearsal archetype (2020-2025; no specific concert date verifiable).",
+      "visual_fact_grade": "S",
+      "biographical_id_grade": "C",
+      "adjudication_note": "No date, song, or venue text; treat as recurring real-body dance labor motif (matches Billboard 2025 anti-'button-press' interview), NOT a single named live rehearsal."
+    },
+    {
+      "id": "P04",
+      "flashback_shot_s": [119.583, 120.167],
+      "duration_s": 0.583,
+      "corkboard_z": 17,
+      "corkboard_visible_outer_pct": 72.44,
+      "corkboard_angle_deg": -3.13,
+      "suisei_drew_rough_grade": "S",
+      "objective_visual_facts": "Asleep face-down at PC desk gripping mouse; monitor displays AviUtl timeline ('Noto Sans CJK JP Black'); 3 sticky notes ('私のこと見ていてね☆', '「comet」', '彗星のスターライト'); desk sheet titled '「comet」' with English stock cursive filler text.",
+      "canonical_biographical_id": "2018 indie self-production of 1st original song 'comet' MV in AviUtl (BG painted by @Hoshino_263F).",
+      "visual_fact_grade": "S",
+      "biographical_id_grade": "A",
+      "adjudication_note": "5 independent literal text locks confirm 2018 'comet'/AviUtl era (A). Sleeping-with-mouse pose is artistic dramatization (B; no verbatim 2018 quote per Group C GAP-02). Desk body text is English stock cursive (Group A), NOT Japanese comet lyrics."
+    },
+    {
+      "id": "P05",
+      "flashback_shot_s": [120.167, 120.833],
+      "duration_s": 0.667,
+      "corkboard_z": 18,
+      "corkboard_visible_outer_pct": 91.52,
+      "corkboard_angle_deg": 2.49,
+      "suisei_drew_rough_grade": "S",
+      "objective_visual_facts": "Dark car backseat at night; Dynamic Island smartphone screen shows soft-focused '診断結果' header, large red '!' warning banner, upward red graph, and 7x5 monthly calendar with 1 dark-red marked date + pink-tinted block.",
+      "canonical_biographical_id": "Sept 2022 vocal cord nodule diagnosis / surgical hiatus (high-confidence biographical inference).",
+      "visual_fact_grade": "A",
+      "biographical_id_grade": "B",
+      "adjudication_note": "Downgraded from Group I's S to A (medical UI) + B (2022 vocal cord surgery). No throat/vocal text appears on screen, and Group K did not mention P05; Dynamic Island debuted Sept 16, 2022 in Japan, aligning tightly with her Sept 15-16 hiatus."
+    },
+    {
+      "id": "P06",
+      "flashback_shot_s": [120.833, 121.667],
+      "duration_s": 0.833,
+      "corkboard_z": 20,
+      "corkboard_visible_outer_pct": 72.40,
+      "corkboard_angle_deg": -2.32,
+      "suisei_drew_rough_grade": "S",
+      "objective_visual_facts": "Wiping tears with a towel before a brightly lit restroom/backstage sink mirror.",
+      "canonical_biographical_id": "Private backstage/restroom emotional struggle archetype (community hypothesis linking to 'Moonlight' recording restroom episode = C grade).",
+      "visual_fact_grade": "S",
+      "biographical_id_grade": "C",
+      "adjudication_note": "Group I's I-01 ('Moonlight' recording restroom tear episode) downgraded from A to C — plausible single-source hypothesis, no identifying visual cue locks a specific year or recording session."
+    },
+    {
+      "id": "P07",
+      "flashback_shot_s": [121.667, 122.500],
+      "duration_s": 0.833,
+      "corkboard_z": 21,
+      "corkboard_visible_outer_pct": 93.45,
+      "corkboard_angle_deg": 3.81,
+      "suisei_drew_rough_grade": "S",
+      "objective_visual_facts": "Suisei holding hands/linking with companion silhouettes beneath a bright blue sky with white clouds (BG confirmed painted by @Hoshino_263F).",
+      "canonical_biographical_id": "Comradeship / hololive fellow-member bond archetype (community split between Shiranui Kensetsu 'flower rhapsody' MV vs Startend vs hololive 0th/general).",
+      "visual_fact_grade": "S",
+      "biographical_id_grade": "C",
+      "adjudication_note": "Active community fork with zero identifying companion faces or unit logos; must stay C grade for any named unit."
+    },
+    {
+      "id": "P08",
+      "flashback_shot_s": [122.500, 123.333],
+      "duration_s": 0.833,
+      "corkboard_z": 22,
+      "corkboard_visible_outer_pct": 79.13,
+      "corkboard_angle_deg": -5.75,
+      "suisei_drew_rough_grade": "S",
+      "objective_visual_facts": "Suisei in original hololive white-and-blue idol costume singing intently into handheld mic with IEM under deep blue stage spotlights.",
+      "canonical_biographical_id": "2020.01.24 hololive 1st fes. 'Nonstop Story' (or early hololive 3D live stage in original idol outfit).",
+      "visual_fact_grade": "S",
+      "biographical_id_grade": "B",
+      "adjudication_note": "Strongly matches her own March 2026 interview naming 1st fes. blue penlight sea as turning point, but same outfit was worn in multiple 2020-2021 stages — properly B grade."
+    },
+    {
+      "id": "P09",
+      "flashback_shot_s": [129.417, 129.875],
+      "duration_s": 0.458,
+      "corkboard_z": 24,
+      "corkboard_visible_outer_pct": 95.30,
+      "corkboard_angle_deg": -6.45,
+      "suisei_drew_rough_grade": "S",
+      "objective_visual_facts": "Warm-lit rehearsal studio with live drums, bass, keyboard, and Suisei leaning forward singing into a dynamic mic; Polaroid format on corkboard.",
+      "canonical_biographical_id": "2022-2026 live-band rock rehearsal archetype (e.g., 2nd Live / Spectra of Nova / SuperNova / Arena tour band prep).",
+      "visual_fact_grade": "S",
+      "biographical_id_grade": "C",
+      "adjudication_note": "No individual musician faces or rehearsal dates identifiable; represents her post-2022 full live-band era."
+    },
+    {
+      "id": "P10",
+      "flashback_shot_s": [129.875, 130.500],
+      "duration_s": 0.625,
+      "corkboard_z": 25,
+      "corkboard_visible_outer_pct": 94.37,
+      "corkboard_angle_deg": 2.34,
+      "suisei_drew_rough_grade": "S",
+      "objective_visual_facts": "Gaming chair embroidered 'HOSHIMACHI SUISEI'; mouse+keyboard FPS posture; monitor frame holds mirrored sticky notes including clearly legible 'めざせ CHAMP' (mirrored verification confirmed); Polaroid format on corkboard.",
+      "canonical_biographical_id": "2022.04 V-Saikyo S4 Apex Legends tournament (Startend) — high-confidence inference.",
+      "visual_fact_grade": "S",
+      "biographical_id_grade": "B",
+      "adjudication_note": "Downgraded from Group I's S to B for Startend specifically: 'めざせ CHAMP' + FPS posture + gaming chair strongly fit V-Saikyo Apex, but no Apex HUD or Aqua/Towa icons appear and Group K did not name it."
+    },
+    {
+      "id": "P11",
+      "flashback_shot_s": [130.500, 131.083],
+      "duration_s": 0.583,
+      "corkboard_z": 26,
+      "corkboard_visible_outer_pct": 91.92,
+      "corkboard_angle_deg": -2.39,
+      "suisei_drew_rough_grade": "S",
+      "objective_visual_facts": "Back-view solitude sitting alone on a lakeside bench beneath twilight trees/sakura silhouette.",
+      "canonical_biographical_id": "2025 '綺麗事' (Kireigoto) MV visual homage / post-Budokan quiet recharge period.",
+      "visual_fact_grade": "S",
+      "biographical_id_grade": "B",
+      "adjudication_note": "Strong visual-mood resonance with Kireigoto & 2025 recharge period (Group I G-08, Group C); unconfirmed by creator, so strictly B grade (and Group B's era_year=2022 placeholder should be noted as uncertain)."
+    },
+    {
+      "id": "P12",
+      "flashback_shot_s": [131.083, 131.750],
+      "duration_s": 0.667,
+      "corkboard_z": 27,
+      "corkboard_visible_outer_pct": 80.96,
+      "corkboard_angle_deg": 2.35,
+      "suisei_drew_rough_grade": "S",
+      "objective_visual_facts": "Suisei seated atop an iconic giant suspended golden crescent moon prop above blue penlight crowd; Polaroid format with champagne brass pushpin on corkboard.",
+      "canonical_biographical_id": "2021.10.21 1st Solo Live 'STELLAR into the GALAXY' (crescent moon staging).",
+      "visual_fact_grade": "S",
+      "biographical_id_grade": "A",
+      "adjudication_note": "Uniquely identifiable signature live prop + costume match from 1st Solo Live (A grade)."
+    },
+    {
+      "id": "P13",
+      "flashback_shot_s": [131.750, 132.583],
+      "duration_s": 0.833,
+      "corkboard_z": 28,
+      "corkboard_visible_outer_pct": 64.79,
+      "corkboard_angle_deg": -0.87,
+      "suisei_drew_rough_grade": "S",
+      "objective_visual_facts": "Tearful smiling Suisei holding YouTube 100K Silver Play Button engraved 'Suisei Channel' (plaque drawn by BG artist per @tonio_the_dog); dark-blue star book on background shelf; right edge (plaque) occluded by P16/P17 on 03:55 corkboard ('留人遮奖').",
+      "canonical_biographical_id": "2020.01.31 YouTube 100,000 subscribers Silver Play Button milestone.",
+      "visual_fact_grade": "S",
+      "biographical_id_grade": "A",
+      "adjudication_note": "Literal plaque text 'Suisei Channel' + 100K silver format locks event unambiguously (A grade)."
+    },
+    {
+      "id": "P14",
+      "flashback_shot_s": [132.583, 133.458],
+      "duration_s": 0.875,
+      "corkboard_z": 30,
+      "corkboard_visible_outer_pct": 79.91,
+      "corkboard_angle_deg": 4.19,
+      "suisei_drew_rough_grade": "S",
+      "objective_visual_facts": "Flashback: full game-stream HUD ('34°', '17:58', 'F' action prompt, health/warmth bars) with Suisei holding bloody wooden axe & making peace sign. Finale 03:55 corkboard: completely re-composited HUD-free zoomed-out Polaroid showing full white/blue wolf tail!",
+      "canonical_biographical_id": "Project Winter ('Suicopath' / #雪山ホロ人狼, originated 2019-07-23 during INNK era; viral surge late 2019-early 2020).",
+      "visual_fact_grade": "S",
+      "biographical_id_grade": "A",
+      "adjudication_note": "Literal game HUD locks Project Winter (A). Origin date corrected from Phase I's late 2019 to 2019-07-23 (Group C V04). Phase I website bug (missing 'year' key causing 'undefined') fixed in errata."
+    },
+    {
+      "id": "P15",
+      "flashback_shot_s": [133.458, 134.292],
+      "duration_s": 0.833,
+      "corkboard_z": 31,
+      "corkboard_visible_outer_pct": 58.31,
+      "corkboard_angle_deg": 2.62,
+      "suisei_drew_rough_grade": "S",
+      "objective_visual_facts": "Exhausted closed-eyes Suisei slumped on metal folding chair holding plastic water bottle in stark white studio, wearing red-ring Sony MDR-CD900ST headphones and 2020.11 casual outfit with bright orange tights; unique borderless white-studio vertical print on corkboard.",
+      "canonical_biographical_id": "2023.01.20 THE FIRST TAKE #284 ('Stellar Stellar') white-studio backstage exhaustion (high-confidence 3-feature match).",
+      "visual_fact_grade": "S",
+      "biographical_id_grade": "B",
+      "adjudication_note": "Independently verified via web search that Suisei wore the exact 2020.11 orange-tights casual outfit on TFT #284 alongside TFT's iconic white studio + red-ring Sony MDR-CD900ST headphones — top-of-Tier-B multi-feature lock (downgraded from Group I's S only because unstated by creator in Group K; also overrides Group B's era_year=2020 outfit-debut placeholder)."
+    },
+    {
+      "id": "P16",
+      "flashback_shot_s": [134.292, 135.042],
+      "duration_s": 0.750,
+      "corkboard_z": 32,
+      "corkboard_visible_outer_pct": 14.07,
+      "corkboard_visible_inner_pct": 6.53,
+      "corkboard_angle_deg": -8.19,
+      "suisei_drew_rough_grade": "S",
+      "objective_visual_facts": "Back-view in black Nova costume + white cape facing octagonal multi-tier arena filled with blue penlights (with lyric L24 '終わりをいつか迎えるなら' subtitled on screen; vocal peak Eb5, NOT F5). Physically present at 03:55 directly beneath P17 (85.93% outer / 93.47% inner occluded; L-strip RGB NCC=0.7658, Gray r=0.7827).",
+      "canonical_biographical_id": "2025.02.01 Nippon Budokan Solo Live 'SuperNova'.",
+      "visual_fact_grade": "S",
+      "biographical_id_grade": "A",
+      "adjudication_note": "Octagonal venue + Nova black/white costume lock Nippon Budokan unambiguously (A). Sub-pixel 03:55 proof (Group B + Part 1) settles Phase I's under-evidenced claim as S-grade physical geometry."
+    },
+    {
+      "id": "P17",
+      "flashback_shot_s": null,
+      "duration_s": 7.583,
+      "corkboard_z": 33,
+      "corkboard_visible_outer_pct": 100.0,
+      "corkboard_angle_deg": -1.33,
+      "suisei_drew_rough_grade": "D (not part of the 16 memory bombs; unmentioned in Group K commentary ending at 03:54.0)",
+      "objective_visual_facts": "Finale corkboard central apex photo (03:53.50-03:59.3, 0.00 px camera lock) pinned directly over P16 with matching top-center white 3D pushpin. Suisei wears 2026 Studio STELLAR new default plaid outfit raising stylized crystal star-cage mic before 10 mirror-symmetric vertical astrolabe/zodiac LED panels (♊ ♋ ♌ ♍, ☾/☽) and continuous curved stadium/dome tiered stands.",
+      "canonical_biographical_id": "2026+ Future Grand Dome / Stadium Stage Vision (NOT Budokan octagonal, NOT K-Arena fan-shaped, NOT 'Once Upon a Stellar' castle staging; aligns with 2025-2026 Tokyo Dome aspiration).",
+      "visual_fact_grade": "S",
+      "biographical_id_grade": "B",
+      "adjudication_note": "10 LEDs + ♊♋♌♍ + Studio STELLAR 2026 outfit + non-match to all 2025-2026 past stages = S/A. 'Tokyo Dome vision' = B grade inference. '2018 友情マイク 1:1' = downgraded to C grade."
+    }
+  ],
+  "authorship_matrix": [
+    {
+      "creator": "Hoshimachi Suisei (星街すいせい)",
+      "official_credit": "Vocal / Lyrics (co-credited) / Executive Producer",
+      "verified_contributions": [
+        "Executive Producer (YouTube official metadata, S).",
+        "Co-lyricist: wrote ~1/3 of lyrics including core refrain 'ないまぜの感情が“大切なもの”なんだ' and incomplete conversational title 'だって僕は'; spent 1-2 months revising (Group C Natalie & Group K 00:39-00:51, S).",
+        "Co-conceived 'room inside train' spatial concept with Director Wakumoto by working backward from 'getting off the train' (Group K 00:57-01:24, S).",
+        "Personally drew parts of the opening & multi-Suisei bedroom storyboard (絵コンテ) (Group K 00:22-00:37, S).",
+        "Personally drew ALL 16 '思い出ボム' memory photograph rough drafts (ラフ) (Group K 01:57-02:06, S).",
+        "Requested abandoning fairytale orchestra demo in favor of zero-synthesizer all-live-instrument rock with 4-piece brass (Group C Natalie/TFT, S)."
+      ],
+      "evidence_grade": "S",
+      "sources": ["youtube_official_meta.json", "Group K", "Group C"]
+    },
+    {
+      "creator": "Tomotaka Wakumoto (涌元トモタカ / Studio Harutonari)",
+      "official_credit": "Director (MV)",
+      "verified_contributions": [
+        "Overall MV direction, visual staging, editing architecture, and cross-scene continuity (S).",
+        "Co-developed bedroom-in-train concept with Suisei (Group K 01:08-01:24, S).",
+        "Visual continuity with prior filmography (Girls Band Cry '爆ぜて咲く', Blue Promise) (Group F, A)."
+      ],
+      "evidence_grade": "S",
+      "sources": ["youtube_official_meta.json", "Group K", "Group F"]
+    },
+    {
+      "creator": "TAKU INOUE (NERD)",
+      "official_credit": "Music / Lyrics (co-credited) / Arrangement (co-credited) / Guitar & Bass",
+      "verified_contributions": [
+        "Composed music and co-arranged with Hironao Nagayama; played live electric guitar and bass on studio recording (S).",
+        "Wrote ~2/3 of lyrics, including Verse 1 base structure (Group K 00:39-00:51, S).",
+        "Rebuilt track from initial fairytale orchestra demo to zero-synthesizer 100% live-instrument rock per Suisei's direction (Group C, S).",
+        "NOTE: Did NOT play guitar on Dec 23 TFT #736 (played on Dec 11 TFT #734 Bibideba)."
+      ],
+      "evidence_grade": "S",
+      "sources": ["youtube_official_meta.json", "Group K", "Group C"]
+    },
+    {
+      "creator": "Hironao Nagayama (永山ひろなお)",
+      "official_credit": "Arrangement (co-credited) / Piano",
+      "verified_contributions": [
+        "Co-arranged track & performed live piano (incl. solo outro unresolved Dbmaj7), reuniting the exact 2023.01.20 TFT #284 'Stellar Stellar' guitar+piano duo with TAKU INOUE (S)."
+      ],
+      "evidence_grade": "S",
+      "sources": ["youtube_official_meta.json", "Group C", "Group F"]
+    },
+    {
+      "creator": "11-Piece Live Studio Band (BOBO, Kazuya Hashimoto, Tatsuhiko Yoshizawa, Rintaro Saito, Amane Takai, Junichiro Taku, Sato/Mishina/Watanabe Strings)",
+      "official_credit": "Drums / Brass (4-piece: 2 Trp, 1 Trb, 1 Alto Sax) / Flute / Strings Trio",
+      "verified_contributions": [
+        "100% acoustic/live-instrument recording with zero synthesizers; recorded at Aobadai studio (Minori Ishikawa, Momone Watanabe), mixed by Ayaka Toki, mastered by Tsubasa Yamazaki (S)."
+      ],
+      "evidence_grade": "S",
+      "sources": ["youtube_official_meta.json", "Group F", "Group G"]
+    },
+    {
+      "creator": "syo5",
+      "official_credit": "Character Design / Chief Animation Director",
+      "verified_contributions": [
+        "Designed MV character styling & Studio STELLAR 2026 new default plaid outfit aesthetic, supervised animation consistency (S)."
+      ],
+      "evidence_grade": "S",
+      "sources": ["youtube_official_meta.json", "Group F"]
+    },
+    {
+      "creator": "Danemaru (だねまる / @dane_nk)",
+      "official_credit": "Animation Director (作画監督)",
+      "verified_contributions": [
+        "Animation supervision confirmed via credits and X self-disclosure (S)."
+      ],
+      "evidence_grade": "S",
+      "sources": ["youtube_official_meta.json", "Group X", "Group F"]
+    },
+    {
+      "creator": "Ayaka Sakoh (酒向彩香 / @Sakoh0511)",
+      "official_credit": "Background Art (背景美術)",
+      "verified_contributions": [
+        "Painted the iconic 00:05 opening starchart desk shot and explicitly confirmed embedding easter eggs linked to past MVs and lyrics (S)."
+      ],
+      "evidence_grade": "S",
+      "sources": ["Group X (@Sakoh0511 verified tweets & media)"]
+    },
+    {
+      "creator": "Mizuki Hoshino (星乃みずき / @Hoshino_263F)",
+      "official_credit": "Background Art (背景美術)",
+      "verified_contributions": [
+        "Self-described Hoshiyomi; painted 7 memory photograph backgrounds (recording booth P02, AviUtl+COMET desk P04 incl. stock English letter, blue sky P07, blue penlight arena, gaming chair P01/P10, car backseat P05) plus climax meadow/planet sky backgrounds (S)."
+      ],
+      "evidence_grade": "S",
+      "sources": ["Group X (@Hoshino_263F verified tweets & media)"]
+    },
+    {
+      "creator": "Tonio Inuzaki (犬崎とにお / @tonio_the_dog)",
+      "official_credit": "Key Animation / Coloring (回忆场景原画・上色)",
+      "verified_contributions": [
+        "Character key animation & color for memory scenes (gaming controller, singing, exhausted crawl, P13 silver play button — clarified BG artist painted the actual plaque) (S)."
+      ],
+      "evidence_grade": "S",
+      "sources": ["Group X (@tonio_the_dog verified tweets & media)"]
+    },
+    {
+      "creator": "go-shu (@goffstager)",
+      "official_credit": "FX Animation / LO / Key Animation",
+      "verified_contributions": [
+        "Animated the arriving blue-train FX sequence (confirmed via direct exchange with @Sakoh0511) (S)."
+      ],
+      "evidence_grade": "S",
+      "sources": ["Group X (@goffstager & @Sakoh0511 reply thread)"]
+    },
+    {
+      "creator": "Kana Arai (新井佳奈 / @_cherrychocooo_ / Studio Atmos)",
+      "official_credit": "Background Art (背景美術)",
+      "verified_contributions": [
+        "Posted 6 completed BGs: starry clouds, ringed planet sky, galactic railway viaduct, cloud-sea city, cloud galaxy, and lakeside flower meadow sunrise (S)."
+      ],
+      "evidence_grade": "S",
+      "sources": ["Group X (@_cherrychocooo_ verified media)", "Group F"]
+    },
+    {
+      "creator": "Kazuhiro Niwa (丹羽和弘)",
+      "official_credit": "Title / Typography Design",
+      "verified_contributions": [
+        "Brush-calligraphy glowing white typography ('だって僕は' / '星だから'), continuing visual lineage from MGO 1st Live and RADWIMPS (S)."
+      ],
+      "evidence_grade": "S",
+      "sources": ["youtube_official_meta.json", "Group F"]
+    },
+    {
+      "creator": "Yuika Koyama (小山唯香 / KAKE)",
+      "official_credit": "Art Direction / Package Design",
+      "verified_contributions": [
+        "CD/package design and cross-project visual identity linking Arena Tour 'Once Upon a Stellar' and 'だって僕は' (S)."
+      ],
+      "evidence_grade": "S",
+      "sources": ["Group F", "Group X (koyama_package_design.jpg)"]
+    },
+    {
+      "creator": "NERD / Studio STELLAR / Sony Music Echoes / COVER (hololive)",
+      "official_credit": "Institutional Co-Production Stack",
+      "verified_contributions": [
+        "Three-way operational architecture proven by YouTube official description: hololive affiliation retained + Studio STELLAR managed by NERD (Sohta Ozawa, Masaki Takahashi + 5 producers) + Sony Music Echoes major-label release + piapro official instrumental release (S)."
+      ],
+      "evidence_grade": "S",
+      "sources": ["youtube_official_meta.json", "Group C", "Group F"]
+    },
+    {
+      "creator": "Uncredited Verified Staff (@nemutai_rara, @tatuki_mine) & Additional Credited Animators (MatsuSora, Seikatsuon, Ray, gashika, higoAraki, Harunosuke, sarilita, Sanmen)",
+      "official_credit": "Animation / Coloring / BG Support",
+      "verified_contributions": [
+        "@nemutai_rara (Animator) and @tatuki_mine (Coloring/仕上げ) documented via primary X self-disclosures despite omission from end credits; credited collaborators confirmed via Group X/F (S)."
+      ],
+      "evidence_grade": "S",
+      "sources": ["Group X", "Group F"]
+    }
+  ],
+  "downgraded_or_contested_claims": [
+    {
+      "id": "DWC-01",
+      "origin_group": "Group I (G-01)",
+      "claim": "03:22.000 appearance of '星だから' is an S-grade confirmed birthday/debut anniversary easter egg.",
+      "old_grade": "S",
+      "audited_grade": "S (pixel timestamp f=4848 = 03:22.000) / B (creator intentionality)",
+      "verdict": "Downgraded (降级限缩)",
+      "reason": "Frame f=4848 (03:22.000) is objectively frame #1 of the 4-frame fade-in, off the 176 BPM beat grid by 85ms and ~0.45-0.50s ahead of vocal onset (making intentionality plausibly B grade), but ZERO creator testimony exists (absent from Group K & Group X) — never S grade."
+    },
+    {
+      "id": "DWC-02",
+      "origin_group": "Group I (G-04)",
+      "claim": "P15 (02:13.6) = 2023.01.20 THE FIRST TAKE #284 ('Stellar Stellar') is S grade.",
+      "old_grade": "S",
+      "audited_grade": "B (top-tier multi-feature lock)",
+      "verdict": "Downgraded (降级限缩)",
+      "reason": "White studio + red-ring Sony MDR-CD900ST + exact 2020.11 orange-tights casual outfit worn on TFT #284 form a compelling 3-feature visual lock, but Suisei did not name individual photos in Group K; S grade requires explicit creator/text proof."
+    },
+    {
+      "id": "DWC-03",
+      "origin_group": "Group I (G-05)",
+      "claim": "P10 (02:10.1) = Startend 2022.04 V-Saikyo S4 Apex Legends is S grade.",
+      "old_grade": "S",
+      "audited_grade": "B",
+      "verdict": "Downgraded (降级限缩)",
+      "reason": "Mirrored 'めざせ CHAMP' + FPS grip + HOSHIMACHI SUISEI chair fit V-Saikyo Apex well, but zero Apex UI or Aqua/Towa references appear and creators never confirmed Startend."
+    },
+    {
+      "id": "DWC-04",
+      "origin_group": "Group I (G-06)",
+      "claim": "00:20 cat plushie = 'Takoyaki' (たこやき) is S grade.",
+      "old_grade": "S",
+      "audited_grade": "A",
+      "verdict": "Downgraded (降级限缩)",
+      "reason": "Visual morphology (plump pale-grey lying cat + dark-blue scalloped wings) unmistakably matches official hololive 'たこやきぬいぐるみ' merch (A), but lacks explicit creator confirmation in K/X (cannot be S)."
+    },
+    {
+      "id": "DWC-05",
+      "origin_group": "Group I (G-07)",
+      "claim": "P05 (02:01) car phone screen = 2022 vocal cord nodule diagnosis is S grade.",
+      "old_grade": "S",
+      "audited_grade": "A (UI elements) / B (2022 vocal surgery attribution)",
+      "verdict": "Downgraded (降级限缩)",
+      "reason": "'診断結果' + red '!' + 7x5 red-marked calendar are visible UI elements (A), but no throat/vocal text exists and Group K did not name P05; vocal-cord surgery link is B-grade biographical inference."
+    },
+    {
+      "id": "DWC-06",
+      "origin_group": "Group I (I-01)",
+      "claim": "P06 (02:02) restroom mirror wiping tears = 'Moonlight' recording restroom episode (A grade).",
+      "old_grade": "A",
+      "audited_grade": "C",
+      "verdict": "Downgraded (降级限缩)",
+      "reason": "Single-source fan conjecture with zero identifying visual cues locking a specific song or year."
+    },
+    {
+      "id": "DWC-07",
+      "origin_group": "Group B (Section 4.11)",
+      "claim": "P17 & 03:49 star mic is S-grade confirmed 2018 '友情マイク' (紫月るぴ/久遠藍).",
+      "old_grade": "S",
+      "audited_grade": "C",
+      "verdict": "Downgraded (降级限缩)",
+      "reason": "4K detail reveals glass globe + 6 heart gothic arches + 8-pointed crystal core + fluted gothic stem, unverified as 1:1 match to classic 友情マイク / Bandai ホロなり design."
+    },
+    {
+      "id": "DWC-08",
+      "origin_group": "Group D (Executive Summary & Ch. 3)",
+      "claim": "23/23 motif coverage in 《だって僕は》 is S-grade proof of unique encyclopedic totality across 32 songs.",
+      "old_grade": "S",
+      "audited_grade": "A (descriptive taxonomy; selection-bias caveat)",
+      "verdict": "Downgraded (降级限缩)",
+      "reason": "The 23-motif rubric was constructed from 《だって僕は》's own vocabulary and back-projected onto 31 prior songs; 23/23 is partially guaranteed by construction (denominator/selection bias)."
+    },
+    {
+      "id": "DWC-09",
+      "origin_group": "Group D (Ch. 3)",
+      "claim": "46-day mirror architecture between 《ゾンビゾンビゾンビ》 (2026-10-24) and 《だって僕は》 (2026-12-09).",
+      "old_grade": "S/A",
+      "audited_grade": "B",
+      "verdict": "Downgraded (降级限缩)",
+      "reason": "Real thematic contrast in release sequence, but zero creator testimony proves coordinated twin-single mirroring."
+    },
+    {
+      "id": "DWC-10",
+      "origin_group": "Group H (M01) & Group C (Ch. 4)",
+      "claim": "02:39 broken tracks represent hitting a post-Budokan ceiling / burnout / goal vacuum.",
+      "old_grade": "A/B",
+      "audited_grade": "B (bounded by Group K anti-ceiling disclaimer)",
+      "verdict": "Downgraded (降级限缩)",
+      "reason": "Suisei explicitly rejects 'limit/ceiling' in Group K ('限界というわけではないんだけど、壊れてしまって'); interpret as structural discontinuity + post-milestone narrative transition, not burnout."
+    },
+    {
+      "id": "DWC-11",
+      "origin_group": "Phase I & Group H / Group E",
+      "claim": "0-semitone non-modulation, <0.22 px chromatic aberration, pure-black-to-pure-white fade, and unresolved Dbmaj7 carry unique bespoke philosophical meaning.",
+      "old_grade": "A/S",
+      "audited_grade": "S (physical measurement) / C (exclusive symbolic meaning)",
+      "verdict": "Downgraded (降级限缩)",
+      "reason": "Physical measurements are verified, but non-modulation, clean digital compositing, IVmaj7 outro fade, and white-out endings are common modern J-Pop/anime MV industrial practices; claiming bespoke symbolism without a J-Pop baseline is confirmation bias."
+    },
+    {
+      "id": "DWC-12",
+      "origin_group": "Group E (3.3) & Group H (M08)",
+      "claim": "00:28 fountain pen crossing out English ('Holding open... / There were too...') is a deliberate linguistic manifesto renouncing loanwords.",
+      "old_grade": "C",
+      "audited_grade": "C (weakened further by Group A P04 finding)",
+      "verdict": "Upheld at C with Stronger Counter-Evidence (维持 C 级并强化行业惯例反证)",
+      "reason": "Group A's discovery that P04 also pastes stock English cursive filler proves English dummy handwriting is a recurring studio art-department convention to avoid distracting Japanese text."
+    },
+    {
+      "id": "DWC-13",
+      "origin_group": "Group A (WS2)",
+      "claim": "00:20 hoodie 'precisely corresponds (精确对应)' to July 2026 FC Pajama Party official merch.",
+      "old_grade": "S",
+      "audited_grade": "A (logo transplant only; garment refuted)",
+      "verdict": "Downgraded (降级限缩)",
+      "reason": "Official FC merch SSZS-79179 is a navy satin button-up set, not a white fuzzy zip hoodie."
+    },
+    {
+      "id": "DWC-14",
+      "origin_group": "Group A (WS1)",
+      "claim": "00:05 desk text fragments ('dreamy ...ily taie', '...ght ... was ... star', 'Ink') all S-grade confirmed.",
+      "old_grade": "S",
+      "audited_grade": "A ('COMET', 'Ink') / B ('dreamy', partial letters) / D (reconstructed missing words)",
+      "verdict": "Downgraded (降级限缩)",
+      "reason": "Part 1 4K audit confirmed 'COMET' and 'Ink' cleanly, while partially occluded/blurred words risk AI auto-completion if reconstructed beyond visible glyphs."
+    },
+    {
+      "id": "DWC-15",
+      "origin_group": "Group G (Audit 1)",
+      "claim": "204.9s C5 vocal H2-H1 = +12.5 dB (95% CI [+9.0, +15.5] dB) measures pure physiological vocal-tract F1:2f0 resonance.",
+      "old_grade": "A",
+      "audited_grade": "A (mixed-vocal-chain F1:2f0 dominance, not anechoic physiology)",
+      "verdict": "Upheld with Mix-Chain Boundary (维持 A 级，限定为混音人声链输出)",
+      "reason": "Accompaniment bleed is ruled out (<2% H2), but vocal EQ/HPF, center doubling/2nd-harmonic saturation, and -4.4 LUFS limiting cannot be separated without dry microphone stems."
+    },
+    {
+      "id": "DWC-16",
+      "origin_group": "Group B (JSON metadata)",
+      "claim": "Era-year non-correlation rho=0.363 (p=0.167) proves non-chronological flashback order.",
+      "old_grade": "S",
+      "audited_grade": "A (directionally true, noisy date inputs)",
+      "verdict": "Downgraded (降级限缩)",
+      "reason": "Qualitative non-chronology is obviously true (P02=2021 precedes P04=2018; P12=2021 precedes P13=2020 & P14=2019), but exact rho/p depend on unverified era_year placeholders (P06=2019, P11=2022, P15=2020 vs 2023)."
+    },
+    {
+      "id": "DWC-17",
+      "origin_group": "Group I (I-03 / I-07) & Community",
+      "claim": "03:20 sunrise standing pose homages Evangelion / Gurren Lagann; '-2:39' phone countdown encodes a hidden timestamp clue.",
+      "old_grade": "B / C",
+      "audited_grade": "C (generic anime iconography) / D (timer numerology refuted)",
+      "verdict": "Downgraded / Refuted (前者降为 C 级泛原型，后者证伪为 D 级)",
+      "reason": "Backlit sunrise silhouette is universal anime visual language; Group A proved '-2:39' is a hand-keyframed 0.68x non-real-time graphic."
+    },
+    {
+      "id": "DWC-18",
+      "origin_group": "Phase I & Group D (CB14)",
+      "claim": "00:05 desk candy jar is a callback to 2026.08 'GUM & DROP'.",
+      "old_grade": "C",
+      "audited_grade": "C (maintained)",
+      "verdict": "Upheld at C (维持 C 级未证实假说)",
+      "reason": "Group D properly restrained this to C grade; could equally be decorative marbles/glass candies without creator confirmation."
+    }
+  ],
+  "certified_bedrock_facts": [
+    {
+      "id": "BF-01",
+      "domain": "Official Metadata & Credits",
+      "fact": "Released 2026-12-09 via Sony Music Echoes (limited CD SRCL-13934~13936 / Natalie MATO-10881; official instrumental on piapro.jp/t/m4r_); Executive Producer: Hoshimachi Suisei; NERD Creative Director Sohta Ozawa & Creative Producer Masaki Takahashi; hololive affiliation retained. Live 2026-12-24 stats: 2,940,000 subs, 3,004,696 views, 84,467 likes.",
+      "grade": "S"
+    },
+    {
+      "id": "BF-02",
+      "domain": "Music Instrumentation & Production",
+      "fact": "Zero synthesizers; 100% live-instrument rock arrangement by TAKU INOUE & Hironao Nagayama (reuniting the 2023 TFT #284 duo) with 11 live musicians including 4-piece brass (Trumpets: Tatsuhiko Yoshizawa & Rintaro Saito; Trombone: Amane Takai; Alto Saxophone: Kazuya Hashimoto), Flute (Junichiro Taku), Drums (BOBO), Strings trio; recorded at Aobadai studio.",
+      "grade": "S"
+    },
+    {
+      "id": "BF-03",
+      "domain": "Official Commentary (Group K S-Grade)",
+      "fact": "YouTube track 251-0 [ja-desc] is Hoshimachi Suisei's sole-speaker official audio commentary (2nd after Stellar Stellar, recorded post-multi-million views), independently verified verbatim by Group J listening.",
+      "grade": "S"
+    },
+    {
+      "id": "BF-04",
+      "domain": "Co-Creation & Authorship",
+      "fact": "Suisei wrote ~1/3 of lyrics (TAKU INOUE ~2/3), chose the incomplete conversational title 'だって僕は', personally drew parts of opening/room storyboard (絵コンテ), co-conceived 'room inside train' with Director Wakumoto, and hand-drew ALL 16 '思い出ボム' memory photograph rough drafts (ラフ).",
+      "grade": "S"
+    },
+    {
+      "id": "BF-05",
+      "domain": "Staff Shot-Level Provenance",
+      "fact": "Primary X self-disclosures confirm: @Sakoh0511 painted 00:05 starchart desk & embedded MV/lyric easter eggs; @Hoshino_263F painted 7 memory BGs (incl. AviUtl desk) + climax meadow/planet; @tonio_the_dog animated memory characters; @goffstager animated blue train FX; @_cherrychocooo_ (Studio Atmos) painted 6 BGs incl. viaduct & lakeside flower sunrise; uncredited @nemutai_rara & @tatuki_mine contributed.",
+      "grade": "S"
+    },
+    {
+      "id": "BF-06",
+      "domain": "Verified Prop Identities",
+      "fact": "02:07 golden prop is a planar Astrolabe (アストロラーベ, confirmed by Group K & Group A, NOT a pocket watch); 01:43-01:57 X-crossed papers represent lyric-writing struggle (Group K); 00:20 hoodie transplants the cursive 'PAJAMA PARTY' logo from official July 2026 FC merch (whose actual garment SSZS-79179 is a navy satin button-up set).",
+      "grade": "S"
+    },
+    {
+      "id": "BF-07",
+      "domain": "00:20 Mascot Plushie",
+      "fact": "00:20 winged light-grey cat plushie (also recurring in 00:30 bedroom) closely matches official hololive merch 'たこやきぬいぐるみ' (Suisei's winged-cat character).",
+      "grade": "A"
+    },
+    {
+      "id": "BF-08",
+      "domain": "P04 Desk Paper Forensics",
+      "fact": "P04 (02:00.5) features genuine AviUtl UI ('Noto Sans CJK JP Black'), 3 readable stickies ('私のこと見ていてね☆', '「comet」', '彗星のスターライト'), and an English stock cursive filler letter beneath '「comet」'.",
+      "grade": "A"
+    },
+    {
+      "id": "BF-09",
+      "domain": "Finale Corkboard Exact Geometry (03:53.5-03:59.3)",
+      "fact": "33 objects (17 narrative photos P01-P17 + 11 retained 01:57 base items + 5 new sheets N01-N05), 0.00 px static camera lock for 3.875s, 14.63% bare corkboard remaining, 19/19 occlusion DAG zero-inversion (p<1e-5), centripetal convergence (Spearman rho=-0.9471, p=3e-8), 15/15 cross-midline flashback jumps, 14/14 quadrant null tests n.s. (all p>0.23).",
+      "grade": "S"
+    },
+    {
+      "id": "BF-10",
+      "domain": "P16 Budokan Under P17 Proof",
+      "fact": "P16 Nippon Budokan is physically present directly underneath central P17 at -8.19 deg: outer 85.93% occluded (14.07% visible), inner image 93.47% occluded (6.53% visible, 31,105 px), L-strip RGB NCC=0.7658, Gray r=0.7827 (independently verified by Group B & Group J).",
+      "grade": "S"
+    },
+    {
+      "id": "BF-11",
+      "domain": "P17 Grand Stage Morphology",
+      "fact": "P17 depicts Suisei in 2026 Studio STELLAR new default plaid outfit before 10 mirror-symmetric vertical astrolabe/zodiac LED screens (♊ ♋ ♌ ♍ on Panel #2; ☾/☽ on Panels #3 & #8) and continuous curved dome/stadium tiered stands — distinct from all 2025-2026 staged venues.",
+      "grade": "S"
+    },
+    {
+      "id": "BF-12",
+      "domain": "P14 HUD-Free Polaroid Transformation",
+      "fact": "P14 shifts from full Project Winter game-HUD screenshot at 02:13 to a re-composited, zoomed-out HUD-free Polaroid showing Suisei's full wolf tail on the 03:55 finale corkboard.",
+      "grade": "S"
+    },
+    {
+      "id": "BF-13",
+      "domain": "03:22.000 Exact Pixel Onset",
+      "fact": "Typography '星だから' begins its 4-frame fade-in on exact frame f=4848 (202.000s = 03:22.000 at 24.000 fps, full opacity f=4851 = 03:22.125), 85 ms off the 176 BPM beat grid and ~0.45-0.50s prior to vocal onset (~202.45-202.60s). (Creator intentionality as 3/22 birthday easter egg = B grade.)",
+      "grade": "S"
+    },
+    {
+      "id": "BF-14",
+      "domain": "True Vocal Range & Peak F5 Relocation",
+      "fact": "Audited vocal range spans G3 (brief 0.25s inflection 58.70-58.90s '夜', sustained floor Ab3 59.00-59.35s) to F5 (true melodic peak twice on '幾度も' at 77.80-77.85s and 189.65s), plus a 70ms vocal cry-flip reaching F#5 (745.6 Hz) at 149.40-149.45s ('答えを'). 135.85s F5 is confirmed instrumental.",
+      "grade": "S"
+    },
+    {
+      "id": "BF-15",
+      "domain": "204.9s C5 Vocal F1:2f0 Dominance",
+      "fact": "Sustained C5 ('星だから') displays genuine vocal-locked H2>H1 dominance (vibrato r=0.994-0.996; instrumental H2 bleed <2% linear power; full-sustain H2-H1=+11.40 dB, band-corrected +12.5 dB, 95% CI [+9.0, +15.5] dB), reflecting F1:2f0 belting within the mixed vocal chain.",
+      "grade": "A"
+    },
+    {
+      "id": "BF-16",
+      "domain": "Vocal Restraint & Bipartite Exertion Topology",
+      "fact": "In Ochabi L27-L29, reducing mix loudness by -7.3 dB raises vocal-to-accompaniment isolation by +9.3 dB and H1-H2 warmth by +13 dB (Hypothesis 1 confirmed). Across all 40 lexical lines, vulnerability phrases have LOWER acoustic exertion than declarations (MWU p=0.0186), revealing a bipartite design: whispers for past wounds, belt/cry-flip for existential pleas ('聞いてよ', '答えを', '星だから').",
+      "grade": "A"
+    },
+    {
+      "id": "BF-17",
+      "domain": "Key, Tempo & Non-Modulation",
+      "fact": "176.0 BPM, Ab major throughout (0-semitone modulation, final-vs-first chorus chroma r=0.9620), ending on unresolved solo piano Dbmaj7 followed by 7.16s digital silence (233.28-240.44s).",
+      "grade": "S"
+    },
+    {
+      "id": "BF-18",
+      "domain": "Codec-Compensated AV Sync",
+      "fact": "After compensating 47.89 ms (2,112-sample) AAC-LC priming, visual cuts align symmetrically around musical beats (1.21:1, binom p=0.720 n.s.; median -11.3 ms; 51.0% within +/-1f; all-70-cuts vs 801 onsets p=0.0070).",
+      "grade": "S"
+    },
+    {
+      "id": "BF-19",
+      "domain": "Linguistic Architecture",
+      "fact": "427 characters, 0.00% katakana loanwords/English in lyrics; first-person '僕' deferred 141.8s until L26; zero second-person '君'; pivotal shift from Chorus 1 '幾度も転んだのに' to Final Chorus '幾度も転んだけど' explicitly cited by Suisei (Group K 03:05-03:27) as expressing '確信' (conviction).",
+      "grade": "S"
+    },
+    {
+      "id": "BF-20",
+      "domain": "Five-Year Little Prince / Stellar Stellar Answer Chain",
+      "fact": "2021 Natalie interview confirms Suisei read 'The Little Prince' to write Stellar Stellar's '本当に大切なものは目に見えないみたいなんだ'; 2026 Natalie interview & L30 double-quoted 'ないまぜの感情が“大切なもの”なんだ' directly answer that 5-year question.",
+      "grade": "S"
+    },
+    {
+      "id": "BF-21",
+      "domain": "Verified Historical Milestones & Corrections",
+      "fact": "2018-03-22 debut ('アイドルVTuber', changed to 'バーチャルアイドル' on 2024-08-02); 2019-05-19 INNK join; 2019-06-05 10k subs; 2019-07-23 first #雪山ホロ人狼; 2019-12-01 hololive 0th gen; 2020-01-31 100k; 2021-06-26 1M; 2022-09-15 surgery notice / 11-04 return; 2023-01-20 TFT #284 (orange-tights casual outfit, TAKU INOUE + Nagayama); 2023-09-27 2M; 2025-02-01 Nippon Budokan; 2026-03-22 Studio STELLAR; 2026-11-12 Echoes + WME; 2026-12-11 TFT #734 (TAKU INOUE Gt) vs 2026-12-23 TFT #736 (tour band Sakamoto Gt).",
+      "grade": "S"
+    },
+    {
+      "id": "BF-22",
+      "domain": "02:20 Subliminal Ghost Flashes",
+      "fact": "5 subliminal frames (02:20.333-02:20.625, f3368-f3375) embed brief photo traces (P02, P04, P08) inside the transition to the 3D armillary sphere; 02:28.583 flash (f3566) contains zero hidden frames (Group A negative control).",
+      "grade": "S"
+    },
+    {
+      "id": "BF-23",
+      "domain": "00:25 Phone UI Animation Mechanics",
+      "fact": "00:25 phone plays untitled/artless 'だって僕は' diegetically (Group K), while its '-2:39 -> -2:36' countdown is hand-keyframed at ~0.68x real speed (Group A), ruling out real-time playback sync or timestamp numerology.",
+      "grade": "S"
+    },
+    {
+      "id": "BF-24",
+      "domain": "Post-Budokan Narrative Motivation & Anti-Ceiling Stance",
+      "fact": "On 2026-03-23 press conference, Suisei stated she set Tokyo Dome as next goal lest 'this story might end' after Budokan (Group C); in Group K commentary (02:39), she clarified the MV's broken track is 'not a limit, it simply broke' — walking forward creates the road.",
+      "grade": "S"
+    }
+  ]
+}

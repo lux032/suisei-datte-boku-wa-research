@@ -1,0 +1,1191 @@
+{
+  "metadata": {
+    "project": "星街すいせい《だって僕は》(YouTube ID: vPuFd6XJcM4) Phase II 深度科研项目",
+    "group": "Group A — 逐帧视觉考古专家 (Frame-by-Frame Visual Archaeology)",
+    "independence_statement": "完全独立完成，未阅读任何其他 Phase II 研究组产出；全部结论均以 4K 原始 AV1 视频真源为最高依据，Phase I 报告仅用于核查缺口与纠错。",
+    "source_video": {
+      "path": "[local-4k-source-mp4] ⧸ 星街すいせい(official) [vPuFd6XJcM4].mp4",
+      "resolution": "3840x2160",
+      "codec": "av1",
+      "fps": 24.0,
+      "total_frames": 5769,
+      "duration_s": 240.375
+    },
+    "enhancement_policy": "严格禁止任何生成式超分（AI upscaling/super-resolution）；全部 145 张存证图均仅使用无损原像素裁切、线性色阶/对比度/伽马调整、线性大核高通平场校正、近邻像素放大、旋转/水平镜像翻转及 SIFT 单应性无遮挡拼合。",
+    "crops_directory": "crops/group_A",
+    "total_curated_plates": 145,
+    "total_findings": 34,
+    "created_at": "2026-12-24"
+  },
+  "evidence_grading_rubric": {
+    "S": "4K 原始像素中直接可读的完整文字/数字/几何度量/帧级画面事实，经多帧或通道分离复核，无可争议（置信度 0.95–1.00）。",
+    "A": "4K 原像素清晰可辨的具象物件形态、构图、设备特征或真实星图拓扑，具有强实证对应但存在有限解读空间（置信度 0.80–0.94）。",
+    "B": "4K 局部清晰可见但受景深虚化、局部遮挡或艺术化简化限制，存在 2 种以上可证伪竞争假设的线索（置信度 0.60–0.79）。",
+    "C": "基于视觉形态与履历/曲目之间的间接意象呼应或合理推测，缺乏直接文字或官方设定证实（置信度 0.40–0.59）。",
+    "D": "明确证伪的阴性结论或光学极限下不可辨识的笔触（注明阴性事实本身置信度高，但对“隐藏彩蛋”假说评为 D 级否定）。"
+  },
+  "phase1_corrections_summary": [
+    {
+      "id": "CORR-01",
+      "target": "P04 桌边「comet」手稿正文 (02:00.5)",
+      "phase1_claim": "Phase I 局限声明判定其为“美术示意笔触，无法也不应强行释读”。",
+      "group_a_finding": "经旋转 -36.5° + R/G/B 线性平场校正后，证实其并非无意义涂鸦，而是真实可读的英文草书书信素材：\"Dear [...] / I really hope your ... / ... Sorry for my terrible / handwriting I rely on a / computer for over [10/2?] years / ... beautifull day!\"（含双 l 拼写 beautifull），系背景画师在通用英文手写素材顶栏叠印「comet」标题而成。",
+      "evidence_grade": "S"
+    },
+    {
+      "id": "CORR-02",
+      "target": "P03 练舞房人数识别 (01:59.8)",
+      "phase1_claim": "Phase I 称前景及右侧为“另外两名舞者/排练指导”（共三人）。",
+      "group_a_finding": "4K 局部放大证实画面中仅有两人：中央前景虚焦背影的深蓝丸子头与宽大浅灰 T 恤正是面向落地镜的星街本人背影（抬臂动作与镜中星街完全镜像一致），房间内唯一另一人是镜面右侧身穿露脐浅米长袖卫衣、深灰抽绳运动裤的棕色长直发女舞蹈指导。",
+      "evidence_grade": "S"
+    },
+    {
+      "id": "CORR-03",
+      "target": "01:01–01:26 银河列车机车类型",
+      "phase1_claim": "Phase I 反复称之为“蒸汽机车”。",
+      "group_a_finding": "4K 原帧 f1500/f1700/f1920 证实该车绝无烟囱、锅炉或排障器，车头为 Art Deco 风格流线型大面积弧形驾驶窗电力/内燃展望机车，车顶仅设扶手、圆柱形通风帽与前探照灯；01:02 车轮处喷涌的是高度风格化的星光云雾特效而非煤烟蒸汽，全列至少 8–9 节编组。",
+      "evidence_grade": "S"
+    },
+    {
+      "id": "CORR-04",
+      "target": "00:05 书桌星图外环 8 枚圆徽 & 书写工具类型",
+      "phase1_claim": "Phase I 笼统记为“八角星芒、日月、眼眸、流星、弯月、王冠、方钻、四角星”及“蓝金钢笔”。",
+      "group_a_finding": "4K 顺时针 12 点起逐枚核验：#1 八芒雪花/罗盘星、#2 环点+弧瓣（行星卫星/阴阳日食态，非传统太阳月亮）、#3 全视之眼、#4 右下坠落流星、#5 四瓣条纹弯月怀抱四角星、#6 三尖三珠王冠、#7 切角斜方宝石/方块、#8 重叠双四角星；且桌案蓝色长笔为配开口墨水瓶的金属劈尖「蘸水笔（つけペン）」，区别于 00:28 特写中的金笔尖「钢笔」。",
+      "evidence_grade": "S"
+    },
+    {
+      "id": "CORR-05",
+      "target": "00:27.8–00:28.6 划改英文手稿",
+      "phase1_claim": "Phase I 仅查看单帧，残读为 \"Holding open ... / There were Too many ... / ...wn.\" 且放弃复原。",
+      "group_a_finding": "抽取全部 19 帧（f0668–f0686）并用 SIFT 单应性无笔杆拼合，完整还原无遮挡版面：第1行 \"Holding open a [h/b?][?][?]\"、第2行 \"There were too [m/h][a/e][n/v][y/?]\"（小写 too，非大写 Too；且笔尖实际正在给已有单线的 There were 补画第二条平行下划横线）、第3行 \"[d/l?][o?]wn.\"。",
+      "evidence_grade": "S"
+    },
+    {
+      "id": "CORR-06",
+      "target": "02:20 高速闪白幽灵残影照片",
+      "phase1_claim": "Phase I 仅做 8fps 抽查，泛称“白光闪现写真残影”，未辨识具体照片与帧数。",
+      "group_a_finding": "全 24fps 逐帧扫描 f3324–f3432 + 高光压缩恢复，首次完整破译 02:20.083–02:20.625（f3362–f3375，共 14 帧 = 0.583 s）内精确依次闪现的 5 次历史档案照片残影：P12 金色弯月（f3362–3367, 6帧）→ P15 橙袜后台瘫坐（f3368–3370, 3帧）→ P15+P13 银盾+P03 练舞房三图拼贴（f3371–3373, 3帧）→ P08 初代偶像舞台高歌嵌入3D浑天仪金环（f3374–3375, 2帧）；并证实 02:28.583（f3566）金白爆闪不含任何残影照片。",
+      "evidence_grade": "S"
+    }
+  ],
+  "findings": [
+    {
+      "id": "GA-01",
+      "workstream": "WS1",
+      "title": "00:05 书桌 COMET 服装人台草图「dreamy / ...ily taie.」精确拼写错误与版面元素",
+      "phase1_status": "phase1_deepening",
+      "timestamp_range": "00:02.00–00:05.46",
+      "exact_timestamp_s": 5.417,
+      "source_frames": [
+        "f0130 (00:05.417)",
+        "research/shots/narrative_uhd/uhd_00m05s_starchart_desk.png"
+      ],
+      "crop_paths": [
+        "research/phase2/crops/group_A/ws1_comet_sketch_f0130_native.png",
+        "research/phase2/crops/group_A/ws1_comet_sketch_f0130_enh.png",
+        "research/phase2/crops/group_A/ws1_ink_pen_gems_native.png"
+      ],
+      "observable_facts": "羊皮星图右侧压着一张灰白色设计稿：顶部双线矩形框内写有粗体无衬线大写「COMET」（字母 T 被一颗多面切工蓝色钻石压住，左上另有斜线阴影色块框）；左侧两行无衬线英文小字左端被羊皮纸边缘遮挡，完整可辨像素为第 1 行「dreamy」、第 2 行「ily taie.」（注意第 2 行末词倒数第二个字母顶部带有明确圆点，确认为小写 i 而非 l，即原文手绘/排版拼写就是 taie.，左侧边缘露出前一个字母的弧线残笔）；右侧绘制一座细腰蓬裙铁艺支架线框服装人台（トルソー），底部排布 3 格斜线布料色卡，纸张右缘贴有两片边缘焦褐的蓝色纸胶带/布片。",
+      "quantitative_measurements": {
+        "blue_gems_right_side_count": 9,
+        "giant_crystal_bottom_left_count": 1,
+        "total_blue_gems_on_desk": 10
+      },
+      "possible_historical_correspondence": "精准对应 2018 年个人势时期亲手设计初代偶像服与首支原创曲《comet》（2018-11-22），以及 2026 年童话主题全国体育馆巡演『Once Upon a Stellar』（dreamy fairy tale 意象）；散落桌面的 9 颗小型明亮式切工蓝钻 + 1 颗巨型祖母绿切工青蓝原晶具象化出道口号「スターの原石」。",
+      "competing_hypotheses": [
+        "「...ily taie.」系日本美术师书写「fairy tale.」时典型的 L/R 混淆与 l/i 误植（faily taie.）。",
+        "亦可能原定词组为「daily tale.」（日常物语），但仍存在将 tale 误作 taie 的笔误。"
+      ],
+      "evidence_grade": "S",
+      "confidence": 0.98
+    },
+    {
+      "id": "GA-02",
+      "workstream": "WS1",
+      "title": "00:05 黄铜罗盘盖内「8/∞+五芒星」暗刻、底层「...ght [I?] was ... star」柑橘纹纸页与星形底托",
+      "phase1_status": "new_discovery",
+      "timestamp_range": "00:02.00–00:05.46",
+      "exact_timestamp_s": 5.417,
+      "source_frames": [
+        "f0130 (00:05.417)"
+      ],
+      "crop_paths": [
+        "research/phase2/crops/group_A/ws1_compass_paper_f0130_native.png",
+        "research/phase2/crops/group_A/ws1_compass_paper_f0130_enh.png"
+      ],
+      "observable_facts": "右下角敞开的古董黄铜翻盖罗盘表盘印有 N/E/S/W 方位与精细刻度，内圈为八芒罗盘玫瑰，指针指向东北偏北（约顺时针 27°，精确指向表盘 N 字与墨水瓶/COMET 方向）。重大新发现：① 翻开的黄铜盖内侧清晰阴刻一枚「数字 8 / 竖立无限符号 ∞」双环图案，双环交汇中央嵌有一颗五芒星并横贯一条细线；② 罗盘下压的淡灰纸页上，左侧绘有一枚 8 瓣柑橘/柠檬横切面插画与小叶片，向右可见英文打印字「[?o/g]ht」—（挂环遮挡处隐约可见竖笔 I 或空格）—「was」—（盘身遮挡）—「star」；③ 罗盘右后方垫着一座双三角交叠的金色六芒星立体边框，下方为深酒红色带金色放射线与方形镂空齿边的圆盘底座。",
+      "quantitative_measurements": {
+        "compass_needle_azimuth_cw_deg": 27,
+        "citrus_segments_count": 8
+      },
+      "possible_historical_correspondence": "盖内「8 / ∞ + ★」暗纹极可能呼应 2018–2026 出道八周年（8th Anniversary，2026-03-22 创立 Studio STELLAR 并在同年发布本作）及永恒星途；底层词句「...ght [I] was [a] star」呼应《Stellar Stellar》/《だって僕は》「星だから」核心身份母题。",
+      "competing_hypotheses": [
+        "盖内双环加星图案亦可能为传统炼金术/航海罗盘装饰纹样（沙漏或无限符），未必特指 8 周年。",
+        "柑橘切面纸页可能源自自由素材纸张/旧书页拼贴，其完整句可能是 \"thought I was a star\" 或 \"night ... was a star\"。"
+      ],
+      "evidence_grade": "A",
+      "confidence": 0.90
+    },
+    {
+      "id": "GA-03",
+      "workstream": "WS1",
+      "title": "00:05 羊皮星图外环 8 枚圆徽顺时针精确考证与内环星座天文属性核验",
+      "phase1_status": "phase1_correction",
+      "timestamp_range": "00:02.00–00:05.46",
+      "exact_timestamp_s": 5.333,
+      "source_frames": [
+        "f0128 (00:05.333)",
+        "f0130 (00:05.417)"
+      ],
+      "crop_paths": [
+        "research/phase2/crops/group_A/ws1_8medallions_cw_grid.png",
+        "research/phase2/crops/group_A/ws1_starchart_full_enh.png"
+      ],
+      "observable_facts": "以 12 点钟方向为 #1 顺时针逐一精读外环 8 枚圆徽：#1(12:00) 八射线菱尖雪花/新星罗盘纹；#2(1:30) 左为圆环小圆、右为双层弧瓣（形似行星-卫星或日食阴阳图腾，并非 Phase I 误称的常规日月）；#3(3:00) 水平杏仁状全视之眼（含虹膜瞳仁）；#4(4:30) 沿左上向右下拖曳尖锐长尾的流星/彗星；#5(6:00) 右侧分割为 4 条弧瓣的弯月怀抱左内侧四角星；#6(7:30) 三尖皇冠（冠带嵌 3 枚圆珠，与星街贝雷帽小皇冠同构）；#7(9:00) 双圈内倾斜的切角四边形/原石切面方块；#8(10:30) 一大一小紧邻交叠的双四角星芒（✨）。内环包含约 12 组虚线连星图形，无任何赤经/赤纬数字、无日期刻码；仅羊皮纸右上角墨水瓶阴影旁绘有一组类似仙后座 W 形的 5 星折线，其余多为装饰性对称星群。",
+      "quantitative_measurements": {
+        "medallion_count": 8,
+        "outer_ring_radius_px": 830,
+        "center_xy_f0128": [1918, 1085],
+        "numeric_dates_found": 0
+      },
+      "possible_historical_correspondence": "8 枚圆徽整体凝聚星街八年视觉图标体系：新星/SuperNova(#1)、双星/天体(#2)、星咏み之眼/Specter(#3)、comet(#4)、3時12分弯月(#5)、贝雷帽皇冠(#6)、原石/俄罗斯方块(#7)、Stellar 双星(#8)。",
+      "competing_hypotheses": [
+        "8 枚圆徽为美术师围绕“星街视觉母题库”设计的 8 方位装饰纹章，而非严格按编年史一对一映射 8 首单曲的密码表（C 级推测）。",
+        "内环星群为符合复古占星羊皮纸审美的装饰星图，并非真实北天/黄道赤道坐标系投影。"
+      ],
+      "evidence_grade": "S",
+      "confidence": 0.96
+    },
+    {
+      "id": "GA-04",
+      "workstream": "WS1",
+      "title": "00:05 书桌左侧玻璃罐内容物、3 颗散落蓝弹珠、底层古星盘小字、蘸水笔与墨水瓶侧标",
+      "phase1_status": "new_discovery",
+      "timestamp_range": "00:02.00–00:05.46",
+      "exact_timestamp_s": 5.417,
+      "source_frames": [
+        "f0130 (00:05.417)",
+        "f0128 (00:05.333)"
+      ],
+      "crop_paths": [
+        "research/phase2/crops/group_A/ws1_left_bot_f0130_enh.png",
+        "research/phase2/crops/group_A/ws1_left_top_f0130_enh.png",
+        "research/phase2/crops/group_A/ws1_ink_pen_gems_native.png"
+      ],
+      "observable_facts": "① 左下金属螺纹盖透明玻璃罐内盛满带有半透明彩带/条纹的蓝、黄、绿、洋红球体，罐外散落 3 颗完全一致的深蓝光泽玻璃球（带清晰球面高光与内部气泡/色斑，呈现典型日式玻璃弹珠「ビー玉」与复古彩色糖球/口香糖球的双重质感），金属盖中央左侧边缘隐约可见压印云纹/蝴蝶结徽记；② 玻璃罐与巨型青蓝原晶下方还压着第二张灰蓝色印刷古星盘/活动星图，底部缝隙清晰可见微缩五芒星「☆」「★」与疑似罗马字母/刻度「IS[?]」；③ 左上依次陈列一朵约 16–18 瓣的白瓣黄蕊雏菊/波斯菊、一根刻满五芒星与几何藤蔓纹的带圆钮黄铜镇纸/比例尺、一台带刻度环与旋转照准仪的古董黄铜星盘、以及深灰金属铰链收纳盒；④ 右上为敞口深蓝方形玻璃墨水瓶，正面贴纸在行星轨道花体边框内写有小写斜体「ink」与四角星，右侧玻璃壁还贴有 2 枚极小的警示/标识图标贴纸；旁边为金属劈尖钢笔头插在木棕金属笔箍与宝蓝笔杆上的「蘸水笔（Dip Pen）」。",
+      "quantitative_measurements": {
+        "loose_blue_marbles_outside_jar": 3,
+        "daisy_petals_approx": 17,
+        "ink_bottle_side_stickers": 2
+      },
+      "possible_historical_correspondence": "彩色玻璃球罐与 2026-08 单曲《GUM&DROP》在色彩糖果/弹珠意象上存在跨文本亲缘；敞口「ink」墨水瓶与 2019-05 加入 INNK Music 的双关仍缺官方明证；白花呼应后半段 02:55 破晓草原野花意象。",
+      "competing_hypotheses": [
+        "罐内彩球与罐外 3 颗纯蓝球具有明显的半透明光学重叠，更接近童年怀旧玻璃弹珠（ビー玉）作为“星体微缩模型”的书桌摆件，未必特指《GUM&DROP》糖果。",
+        "「ink」墨水瓶配合旁边的古典蘸水笔、黄铜星盘、镇纸与羊皮纸构成标准的“复古天文学家/作家书桌”美术套装，与 INNK Music 谐音可能纯属巧合。"
+      ],
+      "evidence_grade": "A",
+      "confidence": 0.92
+    },
+    {
+      "id": "GA-05",
+      "workstream": "WS2",
+      "title": "00:23–00:28 手机播放器三重数学异常破解：进度条 40.43% 占比、31 帧/秒慢跳与 2.5 倍速滑块",
+      "phase1_status": "new_discovery",
+      "timestamp_range": "00:23.125–00:27.833",
+      "exact_timestamp_s": 25.417,
+      "source_frames": [
+        "f0555–f0667 (all 113 frames analyzed)",
+        "f0610 (00:25.417)"
+      ],
+      "crop_paths": [
+        "research/phase2/crops/group_A/ws2_phone_bar_measured_f0610.png",
+        "research/phase2/crops/group_A/ws2_phone_timer_stabilized.png",
+        "research/phase2/crops/group_A/ws2_phone_statusbar_f0610_enh.png",
+        "research/phase2/crops/group_A/ws2_phone_player_ui_f0610.png"
+      ],
+      "observable_facts": "对 Shot #7 全部 113 帧（f0555–f0667）进行模板追踪与 -16.90° 精确拉平测量，发现手机界面存在三重可证伪的定量事实：① 顶部状态栏左上时钟被刻意绘制为纯白圆角占位条（无具体数字），刘海右侧为满格 4 格蜂窝信号、满格 Wi-Fi 及约 75% 电量非充电图标；专辑封面区为深灰无图双八分音符占位符，下方仅右侧显示剩余倒计时（左侧无已播时间），曲名「だって僕は」右侧亮起蓝心。② 逐帧检测倒计时跳变：f0555–f0586 显示 -2:39，f0587(24.458s) 跳为 -2:38，f0618(25.750s) 跳为 -2:37，f0649(27.042s) 跳为 -2:36；两次完整间隔均为精确 31 帧 = 1.292 秒（约真实时间 0.77 倍速慢跳！）。③ 进度条在 f0610 总长 820 px（左端 x=135、右端 x=955），白色圆点滑块中心位于 x=466.50，精确已播比例 = 331.50 / 820 = 40.43%；按 -2:38（158 s）剩余反推静态隐含总时长 = 158 / (1 - 0.4043) = 265.22 s（4分25秒，已播 1:47），远超本曲实际 4:00（240 s）。④ 追踪滑块动态位移：从 f0610(25.42s) 的 466.50 px 移至 f0667(27.79s) 的 485.50 px，2.375 s 内前进 +19.0 px（+2.317% 总长），折合滑块速度 0.976%/s（对应仅 ~102 s 的虚拟总长，为真实 4:00 曲速的 ~2.35 倍）。底部 UI 完整呈现随机/上一曲/暂停/下一曲/循环、60% 音量条、歌词气泡/投屏/播放列表、以及 Spotify 风格底栏（首页/搜索/书架「||\\」高亮/个人）与底部居中直插的有线数据线接头（左右各 3 孔扬声器）。",
+      "quantitative_measurements": {
+        "tilt_angle_deg": 16.9,
+        "bar_total_length_px": 820,
+        "dot_center_f0610_px": 466.5,
+        "elapsed_ratio_f0610": 0.40427,
+        "implied_static_total_s_at_2m38s": 265.22,
+        "timer_tick_frames": [587, 618, 649],
+        "timer_tick_interval_frames": 31,
+        "timer_tick_interval_s": 1.292,
+        "scrubber_delta_px_f0610_to_f0667": 19.0,
+        "scrubber_velocity_pct_per_s": 0.976,
+        "implied_dynamic_total_s": 102.5
+      },
+      "possible_historical_correspondence": "40.43% 对应 -2:38 得出的隐含总长 4:25 与 2025 年星街自作词曲《綺麗事》（约 4:25）接近，但因倒计时慢于实时（1.292s/秒）而滑块又快于实时（~102s总长），二者内部自相矛盾。",
+      "competing_hypotheses": [
+        "最有力解释（电影动态设计机制）：手机 UI 并非真实播放器录屏或特定曲目密码，而是动态设计师手工 K 帧制作——将滑块摆在视觉构图最平衡的 ~40% 黄金分割附近、以 ~1%/s 的偏快速度平移以确保观众在 4.7 秒镜头内肉眼能察觉“正在播放”，同时以约 31 帧一次的柔和节奏递减倒计时数字。",
+        "叙事功能解释：故意不与 MV 当前 00:25（剩余 3:35）同步，而是显示歌曲已播过半（剩 2:38）且无封面，暗示星街并非首次播放，而是反复循环聆听尚未正式发行的本曲 Demo。"
+      ],
+      "evidence_grade": "S",
+      "confidence": 0.99
+    },
+    {
+      "id": "GA-06",
+      "workstream": "WS2",
+      "title": "00:20 2026 睡衣刺绣、七/八芒星形拉链、有线耳机与「长翅膀灰猫玩偶」跨时空实证",
+      "phase1_status": "new_discovery",
+      "timestamp_range": "00:17.625–00:23.125",
+      "exact_timestamp_s": 20.0,
+      "source_frames": [
+        "f0484 (00:20.167)",
+        "research/shots/narrative_uhd/uhd_00m20s_bed_casual_cat.png"
+      ],
+      "crop_paths": [
+        "research/phase2/crops/group_A/ws2_bed_pajama_zipper_native.png",
+        "research/phase2/crops/group_A/ws2_bed_cat_plushie_enh.png",
+        "research/phase2/crops/group_A/ws2_bed_phone_earphone_enh.png",
+        "research/phase2/crops/group_A/ws2_bed_nightstand_enh.png"
+      ],
+      "observable_facts": "① 白色毛绒连帽拉链卫衣左胸浅蓝花体+大写刺绣精确为「Pajama / PARTY」（花体 P 其余全大写），金色立体浮雕星形拉链头具 7 个可见星角（第 8 顶角与吊环一体融合），拉链旁带虚线缝迹；② 白色细圆线有线耳机在锁骨下设 Y 形分线器，底部通过 Lightning/USB-C 宽口直插手机底部中央接口（非 3.5mm 圆孔），手机背面左上为横向双摄药丸模块（正面 00:25 为宽刘海屏）；③ 重大跨场景发现：床右侧靠枕旁的缝线灰猫玩偶绝非普通灰猫——4K 暗部提亮清晰显示其背部生有「一对深蓝色四瓣波浪形小翅膀」、正面沿鼻梁至腹部有手工拼缝中线、青绿色耳内毛簇与椭圆形青绿腮红、尖锐斜睨杏眼、猫嘴「:3」、三趾带肉球肉垫及弯曲长尾；且它与 00:30–00:32 卧室/列车床上的玩偶完全为同一只长翅膀灰猫！④ 左上床头柜散放两张白纸，下格藏有深蓝星纹书脊精装书。",
+      "quantitative_measurements": {
+        "zipper_star_visible_points": 7,
+        "cat_wing_lobes_per_side": 4
+      },
+      "possible_historical_correspondence": "「Pajama PARTY」睡衣直指 2026 年 7 月 Studio STELLAR 官方 FC 活动『星詠み ぱじゃまぱーてぃー Vol.1』；长翅膀灰猫玩偶横跨 00:20（2026 现时居家卧室）与 00:30–00:32（格纹服回顾时空卧室≡银河列车），成为打通“当下现时”与“八年回忆列车”两重空间的隐秘物质锚点。",
+      "competing_hypotheses": [
+        "长翅膀灰猫可能是导演/人设 syo5 为本片量身设计的原创吉祥物玩偶，象征星街居家陪伴物与“渴望飞翔的慵懒日常”。",
+        "手机背面横向双摄与 00:25 正面宽刘海属典型二维动画不同原画卡的微差绘制，而非暗示两台不同手机。"
+      ],
+      "evidence_grade": "S",
+      "confidence": 0.97
+    },
+    {
+      "id": "GA-07",
+      "workstream": "WS3",
+      "title": "00:27.8–00:28.6 划改英文手稿 19 帧全追踪与 SIFT 无笔杆复原",
+      "phase1_status": "phase1_correction",
+      "timestamp_range": "00:27.833–00:28.625",
+      "exact_timestamp_s": 28.0,
+      "source_frames": [
+        "f0668–f0686 (all 19 frames extracted)"
+      ],
+      "crop_paths": [
+        "research/phase2/crops/group_A/ws3_handwriting_all19_contact.png",
+        "research/phase2/crops/group_A/ws3_manuscript_penfree_composite.png",
+        "research/phase2/crops/group_A/ws3_manuscript_penfree_horizontal_enh.png",
+        "research/phase2/crops/group_A/ws3_right_words_f0668_horiz_enh.png"
+      ],
+      "observable_facts": "抽取 Shot #8 全部 19 帧（f0668–f0686）并确认其为标准 2 拍作画（偶数帧 f670/672/674/676/678/680/682/684 发生位移），采用宝蓝笔杆+金色笔握+带气孔纯金笔尖的现代钢笔。利用 f0686（笔尖移至右侧）与 f0668（笔尖在左侧）通过 SIFT 特征点计算单应性矩阵（357 匹配点 / 169 内点）做无损无遮挡拼合，再顺时针旋转 25° 令横格线水平，逐字母客观转录（看不清字母严格标 [?]）：\n- 第 1 行（开镜前已画双平行删除线）：`Holding open a [h/b?][?][?][?]`（`Holding open a` 100% 清晰，末词因浅景深虚化仅见左侧高竖笔+弧形笔迹）。\n- 第 2 行（f0668 时已有上方第 1 条删除线，本镜全过程实为笔尖自 T 起笔至 were 末尾补画下方第 2 条平行删除线！）：`There were too [m/h][a/e][n/v][y/?]`（确认为小写 `too`，纠正 Phase I 误读的 `Too`；末尾虚焦词首笔与 t 等高呈高竖笔加拱起，形似 `heavy` 或高起笔 `many`）。\n- 第 3 行（底缘裁切，无删除线）：`...[d/l?][o?]wn.`（wn. 清晰，其左仅露一斜竖笔端）。",
+      "quantitative_measurements": {
+        "total_frames_analyzed": 19,
+        "animation_cadence": "on_2s",
+        "sift_inliers": 169,
+        "paper_line_tilt_ccw_deg": 25.0
+      },
+      "possible_historical_correspondence": "物质化再现词曲创作期（特别是 2020《NEXT COLOR PLANET》、2021《GHOST》/《Stellar Stellar》至 2025《綺麗事》及本作共同作词阶段）反复自我否定、推倒重写的创作阵痛。",
+      "competing_hypotheses": [
+        "第 2 行末词竞争解读 A：`There were too many [things/stars/...]`（语法完全符合英语习惯，高起笔可能是手写体 m 的入笔）。",
+        "第 2 行末词竞争解读 B：`There were too heavy`（笔画高度更贴合小写 h，若属实则与 00:05 `ily taie.` 同属日语母语美术师的非母语英文手写语法偏差）。",
+        "第 1 行末词因景深在全部 19 帧均固定虚化，物理光学信息不可逆丢失，绝不可脑补具体单词。"
+      ],
+      "evidence_grade": "S",
+      "confidence": 0.97
+    },
+    {
+      "id": "GA-08",
+      "workstream": "WS4",
+      "title": "00:28.6–00:33.4 卧室三段缩时（#9–#11）全生活物品清点与物件位移/秩序崩解追踪",
+      "phase1_status": "new_discovery",
+      "timestamp_range": "00:28.625–00:33.417",
+      "exact_timestamp_s": 31.0,
+      "source_frames": [
+        "f0688–f0733 (Shot #9)",
+        "f0736–f0772 (Shot #10)",
+        "f0775–f0799 (Shot #11)",
+        "uhd_00m30s/31s/32s"
+      ],
+      "crop_paths": [
+        "research/phase2/crops/group_A/ws4_pc_desk_t1_enh.png",
+        "research/phase2/crops/group_A/ws4_pc_desk_t2_enh.png",
+        "research/phase2/crops/group_A/ws4_pc_desk_t3_enh.png",
+        "research/phase2/crops/group_A/ws4_window_telescope_t1_enh.png",
+        "research/phase2/crops/group_A/ws4_corkboard_bedwall_t1_enh.png",
+        "research/phase2/crops/group_A/ws4_bed_boots_cat_t3_enh.png"
+      ],
+      "observable_facts": "经 gamma 暗部提亮逐角清点卧室全套生活设备与三阶段物理演化：① 窗外惊人伏笔：即便在 #9(00:30 黄昏)，弧形双窗外就已是流动的青白云海而非城市街道，窗下浅蓝护墙板绘有卷云与八芒星，提前坐实房间即云上列车；② 电脑桌创作组：木质增高架宽屏显示器、一对青蓝二分频小型监听音箱（高音球顶+低音锥盆清晰）、深灰紧凑型 65%/75% 机械键盘与鼠标、深蓝大桌垫、可调关节黄铜台灯、背后满幅星座图案深蓝遮光窗帘；③ 三段精准物件迁徙：#9 时桌面空净关机、米黄格纹披肩叠放椅背、白陶瓷马克杯在窗台、3 本星纹精装书叠在中央圆桌、紫蓝星纹室内拖鞋并排整齐、4 盏黄铜浑天仪吊灯全灭；#10 深夜显示器亮起青白多窗分屏 UI、黄铜台灯开启、窗台马克杯迁至电脑桌、圆桌 3 本书迁至电脑桌且最上册摊开露出天体/星图/五芒星插图（圆桌原位换作 1 团揉皱废纸）、星街手握 00:28 同款蓝杆钢笔在螺旋横格本上书写、桌旁已散落 2 张皱纸；#11 凌晨滚轮椅转开 90°、显示器熄灭但台灯忘关、桌面废稿增至 3+ 张且椅下地板再散落 4 张画满大叉（X）的横格纸（总计可见废稿由 0 → 3 → 8+）、格纹披肩甩至床尾、紫蓝拖鞋被踢散呈 45° 错位、蓝白高跟短靴脱弃床边叠倒、星街光着双脚（未穿袜）蜷卧床上盯亮屏手机、长翅膀灰猫玩偶从床中央被挤至床尾、天花板全部 4 盏黄铜浑天仪吊灯与床头灯同时点亮！④ 墙面与床畔：床头墙上软木板此时已钉着与 01:57 完全一致的星图、票根、YouTube 界面图与暮色湖拍立得；右侧垂挂紫白串珠与菱形晶柱风铃、常春藤盆栽及星云挂画；床头柜下格摆有 4 册脊印「*/星座/☾/◇」的蓝绿精装书；窗左立蓝管黄铜折射天文望远镜与卷筒星图，地面铺月相周期曼陀罗圆地毯。",
+      "quantitative_measurements": {
+        "armillary_chandeliers_count": 4,
+        "visible_draft_papers_by_shot": {"shot_9": 0, "shot_10": 3, "shot_11": 8},
+        "nightstand_star_books_count": 4
+      },
+      "possible_historical_correspondence": "比宏大宇宙更具真实创作者温度的生活切片：一对小型桌面监听音箱 + 深夜未关的台灯 + 从窗台搬到电脑桌的凉掉马克杯 + 踢歪的靴子与披肩，精准折射个人势/居家音乐创作者深夜死磕歌词剪辑却遭遇瓶颈、最终关屏倒床刷手机逃避的真实作息体验。",
+      "competing_hypotheses": [
+        "该房间的极高物件一致性（连窗台杯子与圆桌书本都严格守恒迁徙）证明制作团队先建立了完整的 3D/美术平面布局图再分时段布光。",
+        "星街光脚穿全套舞台格纹裙卧床既是视觉连贯性需要，亦具象化“连在私密空间里也卸不下偶像角色外壳”的心理负荷。"
+      ],
+      "evidence_grade": "S",
+      "confidence": 0.99
+    },
+    {
+      "id": "GA-09",
+      "workstream": "WS4",
+      "title": "00:34 床畔特写（#12）纯白手机屏像素审计与眼神光/背景延续核验",
+      "phase1_status": "falsification",
+      "timestamp_range": "00:33.417–00:36.833",
+      "exact_timestamp_s": 34.5,
+      "source_frames": [
+        "f0805–f0880",
+        "research/shots/narrative_uhd/uhd_00m34s_bed_phone_despair.png"
+      ],
+      "crop_paths": [
+        "research/phase2/crops/group_A/ws4_shot12_full_enh.png"
+      ],
+      "observable_facts": "对 Shot #12 枕边发光智能手机进行原始 RGB 像素采样与提亮检查：机身确认为与 00:25 同款的银框宽刘海智能手机（底部中央接口+两侧扬声器孔清晰，但已拔掉有线耳机）；屏幕区域原始像素中位值 RGB=(233, 239, 240)、最大值 (247, 250, 252)，呈均匀冷白泛光，无任何隐藏文字、通知弹窗或聊天记录 UI。背景虚焦处可辨星云挂画、常春藤垂蔓、暖光浑天仪吊灯与木椅背；星街双瞳呈现冷蓝四角星高光。",
+      "quantitative_measurements": {
+        "phone_screen_rgb_median": [233, 239, 240],
+        "phone_screen_rgb_max": [247, 250, 252],
+        "shot_f805_vs_f880_diff": 23.03
+      },
+      "possible_historical_correspondence": "表现失眠深夜面对刺眼手机白光的空虚与停滞感（「塞ぎこんで立ち止まりそうだったな」），无需预设特定 SNS 恶评内容。",
+      "competing_hypotheses": [
+        "空白发光屏既代表极简视觉留白（避免文字分散观众对神态演技的注意力），亦象征信息过载后大脑一片空白的麻木感。"
+      ],
+      "evidence_grade": "S",
+      "confidence": 0.99
+    },
+    {
+      "id": "GA-10",
+      "workstream": "WS5",
+      "title": "00:40–00:49 倒置废稿海洋 & 01:44–01:56 暗室地板/廊柱便签 180° 翻转证伪核验",
+      "phase1_status": "falsification",
+      "timestamp_range": "00:39.458–00:49.750 & 01:44.375–01:56.958",
+      "exact_timestamp_s": 41.0,
+      "source_frames": [
+        "f0960, f0984, f1008, f1080 (Shot #14)",
+        "f2545 (Shot #29)",
+        "uhd_01m50s_pillar_memos.png (Shot #30)",
+        "f2755, f2780, f2800 (Shot #31)"
+      ],
+      "crop_paths": [
+        "research/phase2/crops/group_A/ws5a_f0984_papers_top_enh.png",
+        "research/phase2/crops/group_A/ws5a_f1080_papers_left_enh.png",
+        "research/phase2/crops/group_A/ws5b_floor_f2545_enh.png",
+        "research/phase2/crops/group_A/ws5b_right_pillar_memos_native_enh.png",
+        "research/phase2/crops/group_A/ws5b_closeup_f2780_enh.png"
+      ],
+      "observable_facts": "将 00:40–00:45 镜头拉远前纸张像素最大的近帧（f0960/f0984/f1080）做 180° 正向翻转并线性拉伸对比度，同时将 01:46 地板（f2545）与 01:50 右侧槽纹暗柱（uhd_01m50s 右侧 x=2650..3550）做高倍暗部提亮，结果 100% 证实：① 全部纸页（包括 01:50 柱面以胶带粘帖的 11 孔螺旋活页纸、方形便签与信纸）所书正文均为连续波浪状「无语义草书意象笔触（Asemic Squiggles）」，不含任何可读的真实日语/英文歌词、数字或五线谱音符；② 纸面上反复叠加了大号单笔「X」叉号与暴躁往复的「Z 形折线涂抹划痕」；③ 01:50/01:55 近景（ws5b_closeup_f2780）中清晰可见星街左耳佩戴圆形内嵌十字/X 星芒垂坠耳环，蓝领带印有白色弯弧装饰纹。",
+      "quantitative_measurements": {
+        "pillar_looseleaf_spiral_holes": 11,
+        "legible_words_count": 0,
+        "musical_notes_count": 0
+      },
+      "possible_historical_correspondence": "证实制作组采取了高度自觉的信息分级策略：把真实可读文本严格留给具象自传锚点（00:05 COMET、00:28 划改英文、P02/P04/P05/P10/P13/P14），而把精神低谷区的漫天废纸刻意抽空为无意义划叉符号，避免具体词句狭隘化“创作自我否定”的普遍心理压迫感。",
+      "competing_hypotheses": [
+        "亦与常规动画量产流程中的美术成本控制相吻合（满地百余张废纸使用可复用无语义笔刷远比逐张书写不同歌词高效）。"
+      ],
+      "evidence_grade": "S",
+      "confidence": 0.99
+    },
+    {
+      "id": "GA-11",
+      "workstream": "WS6",
+      "title": "01:01–01:26 银河列车车体考证：非蒸汽机车、无数字编号、Art Deco 环星徽章与 8–9 节编组",
+      "phase1_status": "phase1_correction",
+      "timestamp_range": "01:01.083–01:26.000",
+      "exact_timestamp_s": 70.833,
+      "source_frames": [
+        "f1500 (01:02.500)",
+        "f1700 (01:08.333)",
+        "f1920 (01:20.000)"
+      ],
+      "crop_paths": [
+        "research/phase2/crops/group_A/ws6_loco_closeup_f1500_enh.png",
+        "research/phase2/crops/group_A/ws6_loco_front_f1700_enh.png",
+        "research/phase2/crops/group_A/ws6_moon_const_f1920_enh.png"
+      ],
+      "observable_facts": "4K 放大核验机车侧面与前脸结构，彻底纠正 Phase I“蒸汽机车”误判：① 机车头部呈流线型展望式弧形双驾驶窗（接近 Art Deco 复古电力/内燃快车如 20 世纪 30 年代流线型特急，绝无烟囱、水箱锅炉或排障器），车顶仅见扶手栏杆、圆柱通风帽与车头单盏高置圆筒探照灯；② 车身通体深海军蓝镶金银细条装饰线与扇贝放射纹（Art Deco Sunburst），每节车厢侧壁均铸有巨大的立体「八芒星 + 倾斜行星光环」浮雕徽章；③ 全车身无任何数字车号、铁道公司铭牌或日期字符；④ f1700 清晰数出全列至少 8–9 节结构一致的连挂车厢疾驰在云海高架星光枕木轨道上。",
+      "quantitative_measurements": {
+        "visible_coupled_cars_min": 8,
+        "train_serial_numbers_found": 0
+      },
+      "possible_historical_correspondence": "融合《银河铁道之夜》与星街《Stellar Stellar》/《天球》宇宙美学，以“环绕光环的八芒星徽”替代传统车号，标定该列车的唯一归属者即星街本人。",
+      "competing_hypotheses": [
+        "01:02 车轮下涌出的白色涡流虽在第一视觉上易被误看作蒸汽，实为 2D 风格化云雾/星光推进尾迹。"
+      ],
+      "evidence_grade": "S",
+      "confidence": 0.99
+    },
+    {
+      "id": "GA-12",
+      "workstream": "WS6",
+      "title": "01:04–01:23 列车车厢内部道具闭环 & 01:08 云中蓝城高架桥轮廓核验",
+      "phase1_status": "phase1_deepening",
+      "timestamp_range": "01:04.000–01:23.125",
+      "exact_timestamp_s": 75.625,
+      "source_frames": [
+        "f1540 (01:04.167)",
+        "f1635 (01:08.125)",
+        "f1800, f1815 (01:15.000–01:15.625)",
+        "f1995 (01:23.125)"
+      ],
+      "crop_paths": [
+        "research/phase2/crops/group_A/ws6_train_int_f1540_crop_enh.png",
+        "research/phase2/crops/group_A/ws6_train_int_props_f1800_native.png",
+        "research/phase2/crops/group_A/ws6_train_int_f1815_enh.png",
+        "research/phase2/crops/group_A/ws6_train_int_f1995_enh.png",
+        "research/phase2/crops/group_A/ws6_city_skyline_f1635_native.png"
+      ],
+      "observable_facts": "① 车厢内部逐物比对证实与 00:30 卧室 100% 共享道具资产：f1540 清晰可见绿罩黄铜关节台灯、带铅笔的木笔筒、监听音箱、精装书堆、白罩床头灯、挂星纹蓝窗帘与发光黄铜浑天仪吊灯；f1800/f1815 清晰可见窗后卧室同款蓝管黄铜望远镜、木书架（上层悬垂五芒星挂饰、3 个小相框与常春藤）、木质栅栏椅背、窗台前景带蜡烛的黄铜玻璃提灯、压印金色弯月（☾）的紫色精装书及笔筒内蓝金笔；② 01:08 云层裂隙中的蓝城（f1635）：为密集冷青蓝发光摩天楼群构成的大都市盆地，左侧有一道发光桁架高架铁路桥横穿云海接入城中，经 4K 放大未发现东京铁塔、晴空塔、武道馆等任何真实东京地标建筑。",
+      "quantitative_measurements": {
+        "matching_bedroom_props_in_train": 9,
+        "real_tokyo_landmarks_in_cloud_city": 0
+      },
+      "possible_historical_correspondence": "证实“宅录卧室≡银河快车”并非松散剪辑联想，而是连同台灯、书架、望远镜、提灯与月纹书都一一锁死的同一 3D/美术物理空间；云中冷蓝霓虹都市与 2021《Stellar Stellar》夜间蓝都视觉母题一脉相承。",
+      "competing_hypotheses": [
+        "云中都市为通用的“远方现实人间/赛博不夜城”意象，代表车外尚未完全触及的主流大众世界。"
+      ],
+      "evidence_grade": "S",
+      "confidence": 0.98
+    },
+    {
+      "id": "GA-13",
+      "workstream": "WS6",
+      "title": "01:21–01:22 满月夜空几何星座考证：确证真实北天拱极星座「仙后座 W」与「北斗七星」",
+      "phase1_status": "new_discovery",
+      "timestamp_range": "01:18.000–01:22.875",
+      "exact_timestamp_s": 82.0,
+      "source_frames": [
+        "f1872, f1920, f1968, f1984 (Shot #24)"
+      ],
+      "crop_paths": [
+        "research/phase2/crops/group_A/ws6_constellations_pan_4frames.png",
+        "research/phase2/crops/group_A/ws6_f1968_constellations_native_enh.png"
+      ],
+      "observable_facts": "在 Shot #24 横摇掠过巨型满月的上空（f1968/f1984，01:22.00–01:22.67）4K 提亮后，满月上方清晰浮现多组顶点留白（荧光白直线在星点处略断开）的几何星座连线，其中两组可 100% 确证为真实北天拱极星座：① 左上方（x≈10–19%）为标准 5 星「W」字折线——仙后座（Cassiopeia / カシオペヤ座）；② 满月正上方偏左（x≈37–48%）为极其精确的 7 星「3 星微弯斗柄 + 4 星梯形斗勺」——大熊座北斗七星（Big Dipper / Ursa Major / おおぐま座）；③ 满月右侧（x≈57–77%）另有一组更大尺度的 7 星倒置斗勺（形似小熊座/北斗镜像）与右侧锐角大「V」字（形似金牛座毕宿 V 或白羊座）及下方小三角形（形似三角座/天琴座）。各星座间相对方位角与比例经艺术化重排，不对应特定日期的真实星象馆投影。",
+      "quantitative_measurements": {
+        "confirmed_real_asterisms": ["Cassiopeia (W, 5 stars)", "Big Dipper / Ursa Major (7 stars)"],
+        "stylized_additional_asterisms": 5
+      },
+      "possible_historical_correspondence": "仙后座（W）与北斗七星是北半球全年可见、共同指向北极星（Polaris）的两大终极航海定向星座——在歌词唱到「幾度も転んだのに」的迷途/跌倒段落中，高悬于满月上空的拱极定向星座隐喻“永不坠落的恒星坐标”。",
+      "competing_hypotheses": [
+        "北斗七星与仙后座亦是日本天文教材与动画星空素材中最具辨识度的两大标志性北天图形，被美术师选用以即刻唤醒观众的“星空导航”直觉。"
+      ],
+      "evidence_grade": "A",
+      "confidence": 0.93
+    },
+    {
+      "id": "GA-14",
+      "workstream": "WS7",
+      "title": "01:57 空白软木板四象限微距审计：螺旋蓝星图便签、条码票根、双格蓝月贴纸与 YouTube 桌面端截图",
+      "phase1_status": "phase1_deepening",
+      "timestamp_range": "01:56.958–01:58.083",
+      "exact_timestamp_s": 117.0,
+      "source_frames": [
+        "f2810, f2825",
+        "research/shots/narrative_uhd/uhd_01m57s_corkboard_starchart.png"
+      ],
+      "crop_paths": [
+        "research/phase2/crops/group_A/ws7_cb0157_topleft_native.png",
+        "research/phase2/crops/group_A/ws7_cb0157_topright_native.png"
+      ],
+      "observable_facts": "① 左上区：带竖向条形码与 4 格空方框的锯齿票根（左侧印深蓝星云图）；右侧钉着一张折痕清晰的 6 孔螺旋本撕页深蓝星座折纸；左下是一张两格竖排蓝月/月食拍立得长条（右侧白边印有极小爱心/星月手绘图标，类似大头贴相纸）；② 右上区：高度写实的 YouTube 桌面网页播放器截图——红进度条停在约 25%，底栏可见暂停/下一首/音量/迷你窗/全屏按钮，右侧推荐栏排布 6 个圆形频道头像与横条标题；下方以透明胶带贴着一张淡紫短纸条（无语义手写线）；③ 中央即为 00:05 同款羊皮星图（8 枚外环圆徽与右上 W 星座完全像素级一致！），且整块板面排布与 00:30 卧室墙上软木板完全一致。",
+      "quantitative_measurements": {
+        "youtube_sidebar_avatars_count": 6,
+        "youtube_red_progress_approx_pct": 25,
+        "blue_spiral_memo_holes": 6
+      },
+      "possible_historical_correspondence": "精确勾勒 2018 年起步前后的“梦想基础设施”：演唱会票根（武道馆憧憬）+ YouTube 播放器（活动主阵地）+ 空白星图（待填满的未来轨道）。",
+      "competing_hypotheses": [
+        "所有票根/播放器/相纸均刻意抹去具体文字与日期，以保持“尚未写入个人履历”的空白对照态。"
+      ],
+      "evidence_grade": "S",
+      "confidence": 0.98
+    },
+    {
+      "id": "GA-15",
+      "workstream": "WS7",
+      "title": "P01 俄罗斯方块（01:58.6）外设考古：浅蓝白 DualShock 4 手柄、全白机械键盘/无线鼠标与星星丸子头",
+      "phase1_status": "phase1_deepening",
+      "timestamp_range": "01:58.583–01:58.958",
+      "exact_timestamp_s": 118.75,
+      "source_frames": [
+        "f2848, f2853",
+        "research/shots/narrative_uhd/uhd_01m58s_photo01_tetris.png"
+      ],
+      "crop_paths": [
+        "research/phase2/crops/group_A/ws7_p01_left_monitor_enh.png",
+        "research/phase2/crops/group_A/ws7_p01_right_periph_enh.png"
+      ],
+      "observable_facts": "① 手柄：右手紧握一只淡青蓝色配白键的 PlayStation DualShock 4 构型手柄（对称中置触控板、左侧十字方向键、右侧四键、对称摇杆及 Share/Options 微键）；② 桌面外设：纯白全尺寸机械键盘、流线型白色无线电竞鼠标（具中置滚轮条与侧键）置于青色超大桌垫上；③ 左屏游戏界面清晰可见红/绿/蓝/橙/紫多色俄罗斯方块堆积矩阵及右侧垂直槽道/预览栏，画面右上另见白色补光灯/副屏边缘；④ 穿搭细节：双丸子头系满缀金色五芒星的深蓝发圈，穿蓝白三条纹拉链运动外套、黑露脐背心与白边深蓝运动短裤，指甲涂浅青色甲油。",
+      "quantitative_measurements": {
+        "shot_duration_frames": 9,
+        "shot_duration_s": 0.375
+      },
+      "possible_historical_correspondence": "直接呼应 2019–2020 年《ぷよぷよテトリス》/《Tetris 99》竞技高玩直播破圈期（使用经典 PS4 十字键打法）。",
+      "competing_hypotheses": [
+        "淡蓝 DualShock 4 外形结合 Switch 版《Tetris 99》记忆，呈现为去商标化但高度贴合主机玩家真实习惯的混合艺术再现。"
+      ],
+      "evidence_grade": "S",
+      "confidence": 0.96
+    },
+    {
+      "id": "GA-16",
+      "workstream": "WS7",
+      "title": "P02 录音棚（01:59.1）电容麦型号特征、金色圆牌项链与《Stellar Stellar》歌词纸（1/2）逐行核验",
+      "phase1_status": "phase1_deepening",
+      "timestamp_range": "01:58.958–01:59.583",
+      "exact_timestamp_s": 119.25,
+      "source_frames": [
+        "f2856, f2868",
+        "research/shots/narrative_uhd/uhd_01m59s_photo02_recording.png"
+      ],
+      "crop_paths": [
+        "research/phase2/crops/group_A/ws7_p02_mic_gear_enh.png",
+        "research/phase2/crops/group_A/ws7_p02_lyricsheet_full_enh.png",
+        "research/phase2/crops/group_A/ws7_p02_stellar_sheet_upright_enh.png"
+      ],
+      "observable_facts": "① 麦克风硬件：倒吊安装的哑光黑大振膜录音棚电容麦，平顶细密黑网头、阶梯式收口金属环与双银钉筒身配弹性蜘蛛避震架及双臂摇臂支架+圆形尼龙防喷网，典型特征贴合 Neumann U87 Ai（黑版）/ Audio-Technica AT4040/AT4050 棚录人声麦；② 穿搭细节：墨绿连帽拉链外套内搭黑高领，胸口佩戴一枚金色圆形吊坠项链；③ 经顺时针/逆时针 +28° 旋正的高光压缩歌词纸（页眉 `Stellar Stellar`、右上页码 `1/2`、左栏表头 `SECTION | LYRICS` 与蓝紫色方框段落标签 + 最左侧行号）逐行核验无一字手写铅笔批注，清晰可读：`だって僕は星だから` / `きっと君はもう気づいていた` / `僕の心の奥で描いた それがこれから話す陳腐なモノローグさ` / `[A1] ずっと言えない言葉があった / 壊せない壁があったんだ ずっとさ / ふっと香り立つ朝の匂いが / どうしようもなく憎らしくて / 部屋の隅で膝を抱えて震えていた` / `[B1] 太陽なんていらないから / 明けないでいて……` / `[B2] その手を伸ばして 誰かに届くように / 僕だって君と同じ 特別なんかじゃないから` / `[サビ] [そう]さ僕は夜を歌うよ Stellar Stellar / [ありっ]たけの輝きで 今宵音楽はずっとずっと止まない` / `[サビ] [そう]だ 僕がずっとなりたかったのは / [待ってる]シンデレラじゃないさ / [迎えに行]く王子様だ / [だって僕]は星だから`。",
+      "quantitative_measurements": {
+        "lyric_sheet_page": "1/2",
+        "handwritten_pencil_notes_found": 0,
+        "readable_lyric_lines": 18
+      },
+      "possible_historical_correspondence": "确证 2021 年录唱《Stellar Stellar》（1st 专《Still Still Stellar》）；其中页内清晰的「部屋の隅で膝を抱えて震えていた」直接呼应本作开篇 L02「震えていたんだっけ」。",
+      "competing_hypotheses": [
+        "零铅笔批注表明该页为正式录音棚打印干净谱纸，强调文本本身与本作的直系互文而非涂改过程。"
+      ],
+      "evidence_grade": "S",
+      "confidence": 0.99
+    },
+    {
+      "id": "GA-17",
+      "workstream": "WS7",
+      "title": "P03 练舞房（01:59.8）纠错：室内仅星街与 1 名女舞导共两人，背景镜面与空调灯具细节",
+      "phase1_status": "phase1_correction",
+      "timestamp_range": "01:59.583–02:00.167",
+      "exact_timestamp_s": 119.833,
+      "source_frames": [
+        "research/shots/narrative_uhd/uhd_01m59s_photo03_dance.png"
+      ],
+      "crop_paths": [
+        "research/phase2/crops/group_A/ws7_p03_left_bg_enh.png",
+        "research/phase2/crops/group_A/ws7_p03_right_dancers_enh.png"
+      ],
+      "observable_facts": "彻底纠正 Phase I“另两位舞者”的误数：前景中央偏右的虚焦深色背影留有星街同款蓝色后脑丸子头与宽大灰白 T 恤，右臂高抬动作与落地镜中满头大汗的星街呈严格镜像——该背影即星街本人！全画唯一另一人是镜面右侧长直棕发女舞蹈老师，身穿浅米色露脐长袖卫衣（露出肚脐）与深灰抽绳运动裤，双手置于胸前示范细腻手腕动作。镜面反射出练舞房浅米方格吊顶、两盏嵌入式长条荧光灯、白色格栅空调回风口、木饰墙条、斜向拼镜接缝及镜面轻微尘渍。",
+      "quantitative_measurements": {
+        "actual_people_in_room": 2,
+        "ceiling_fluorescent_lights_visible": 2
+      },
+      "possible_historical_correspondence": "反映 2020 年 3D 披露前零基础一对一恶补舞蹈，乃至后续《ビビデバ》及大型体育馆个唱的贴身编舞特训。",
+      "competing_hypotheses": [
+        "女舞导未画五官（与 P09 乐手无脸处理一致），刻意保持个体匿名化以聚焦星街本人的汗水与专注。"
+      ],
+      "evidence_grade": "S",
+      "confidence": 0.99
+    },
+    {
+      "id": "GA-18",
+      "workstream": "WS7",
+      "title": "P04 剪辑台（02:00.5）三重重磅破译：AviUtl 精确青粉配色与「はじめに」、桌边「comet」页实为英文手写素材信、洞洞板彗星画框",
+      "phase1_status": "phase1_correction",
+      "timestamp_range": "02:00.167–02:00.833",
+      "exact_timestamp_s": 120.5,
+      "source_frames": [
+        "f2885, f2898",
+        "research/shots/narrative_uhd/uhd_02m00s_photo04_editing_desk.png"
+      ],
+      "crop_paths": [
+        "research/phase2/crops/group_A/ws7_p04_aviutl_screen_native.png",
+        "research/phase2/crops/group_A/ws7_p04_aviutl_params_dark_enh.png",
+        "research/phase2/crops/group_A/ws7_p04_topright_shelf_comet_enh.png",
+        "research/phase2/crops/group_A/ws7_p04_desk_comet_paper_enh.png",
+        "research/phase2/crops/group_A/ws7_p04_comet_letter_flatfield.png",
+        "research/phase2/crops/group_A/ws7_p04_stickies_left_enh.png"
+      ],
+      "observable_facts": "① AviUtl 屏幕极细参数实读：时间轴标尺精确为 `00:00:03.33` | `00:00:05.00` | `00:00:06.66` | `00:00:08.33` | `00:00:10.00`（标准 1.667 s 刻度）；右侧テキスト参数栏精确可读：`自動スクロール` / `文字毎に個別オブジェクト` / `オブジェクトの長さを自動調節`、`文字色の設定 RGB( 0, 146, 255)`（星街电光青蓝！）、`影・縁色の設定 RGB(255, 255, 255)`（纯白）、字体 `Noto Sans CJK JP Black` | `縁取り文字` | `中央揃え[上]`；文本框首行清晰输入 **`はじめに`**；下方縁取り滤镜可读 `サイズ`、`ぼかし`、`縁色の設定 RGB(255, 128, 255)`（粉紫光晕）、`パターン画像ファイル`；② **破天荒推翻 Phase I 结论**：桌边题为 `「comet」` 的纸页经 -36.5° 旋正与 R/G/B 线性平场校正后，清晰可读 6 行真实英文花体草书——`Dear [S...?]` / `I really hope your ...` / `[someone?] Sorry for my terrible` / `handwriting I rely on a` / `computer for over [10/2?] years` / `... [have a?] beautifull day!`（确认为双 l 的 `beautifull`）！③ 右上白色宜家 SKÅDIS 风格竖槽洞洞板搁架上陈列 1 盆几何白盆莲座多肉植物，以及 1 副白框竖版画作——画中一颗亮蓝青色彗星自右上向左下划过繁星夜空，构图轨迹与本片 Shot #3（00:07–00:09）彗星镜头高度同构！右手握蓝白多面体游戏鼠标，左耳戴微型耳钉。",
+      "quantitative_measurements": {
+        "aviutl_timecodes": ["00:00:03.33", "00:00:05.00", "00:00:06.66", "00:00:08.33", "00:00:10.00"],
+        "aviutl_text_rgb": [0, 146, 255],
+        "aviutl_shadow_rgb": [255, 255, 255],
+        "aviutl_border_rgb": [255, 128, 255],
+        "aviutl_textbox_text": "はじめに"
+      },
+      "possible_historical_correspondence": "AviUtl 参数 RGB(0,146,255) 青蓝字 + 粉白描边极度贴合 2018-11-22 星街亲手剪辑《comet》MV 的字幕风格，且界面细节（`はじめに`）源自真实 AviUtl 教学/工程截屏；而桌边 `「comet」` 正文则实证为背景美术师调用的通用英文手写书信纹理（吐槽自己用电脑多年字迹丑陋），彻底排除了“内藏未公开《comet》日语初稿歌词”的臆测。",
+      "competing_hypotheses": [
+        "文本框内的 `はじめに` 极可能是美术师参考真实 AviUtl 字体/描边教程截图绘制时顺手保留的默认演示词（日语教程常以「はじめに」作示例）。",
+        "洞洞板上的彗星画框既呼应《comet》单曲意象，又在片内与 Shot #3 形成“画框中的彗星化为真夜空彗星”的自我指涉。"
+      ],
+      "evidence_grade": "S",
+      "confidence": 0.99
+    },
+    {
+      "id": "GA-19",
+      "workstream": "WS7",
+      "title": "P05 深夜车内「診断結果」（02:01.2）全屏与车厢考古：灵动岛机型、7×5=31 格日历矩阵与保姆车后排",
+      "phase1_status": "phase1_deepening",
+      "timestamp_range": "02:00.833–02:01.667",
+      "exact_timestamp_s": 121.25,
+      "source_frames": [
+        "f2902, f2918",
+        "research/shots/narrative_uhd/uhd_02m01s_photo05_car_night.png"
+      ],
+      "crop_paths": [
+        "research/phase2/crops/group_A/ws7_p05_car_interior_enh.png",
+        "research/phase2/crops/group_A/ws7_p05_phone_quad_recovery.png",
+        "research/phase2/crops/group_A/ws7_p05_phone_detail_dark.png",
+        "research/phase2/crops/group_A/ws7_p05_screen_redchannel_zoom.png"
+      ],
+      "observable_facts": "① 手机硬件：顶部中央清晰绘出药丸形「灵动岛（Dynamic Island）」（对应 iPhone 14 Pro 及以后机型，巧合发布于 2022 年 9 月），区别于 00:25 的宽刘海机型；② 屏幕全部可读文字与图表（经 2× 近邻放大及 R-G 红通道差分验证）：仅标题栏医疗十字图标下清晰可读 4 字黑体 **`診断結果`**，其余全为去文字化灰条占位；红色警告卡内为圆圈 `!` 与 3 条灰线；中部折线图共 6 个数据节点——前 3 点平缓低于虚线阈值，后 3 点陡然上穿阈值进入红色阴影高危区，下方右侧配 2 行共 4 枚红药丸预警指标；③ 底部日历矩阵精确计数（零阿拉伯数字与月份文字）：**7 列 × 5 行**，第 1 行第 1–6 列为浅灰格、第 7 列为淡粉格，第 2 行**第 1 列为深红强警示高亮格**、第 2–7 列为淡粉格，第 3 行全 7 列淡粉，第 4 行全 7 列淡粉，第 5 行第 1–3 列淡粉、第 4–7 列留白——总格子数 6 灰 + 25 粉红 = **31 格**（含 1 格深红告警日 + 连续约 3.5 周粉色休养/随访期）；底栏 5 图标中第 3 个文档图标激活高亮；④ 车内环境：绝非普通出租车，左侧前排椅背带翻折式商务小桌板、中央扶手箱后部带双空调出风口与斜置无线充电面板图标、格子脚垫——为日本艺人通告接送标志性的豪华商务保姆车（丰田埃尔法/威尔法 Alphard/Vellfire 风格后排航空舱）！星街戴宽棕发夹、着水手领双白条开衫。",
+      "quantitative_measurements": {
+        "graph_data_points": 6,
+        "graph_elevated_red_points": 3,
+        "calendar_cols": 7,
+        "calendar_rows": 5,
+        "calendar_gray_cells": 6,
+        "calendar_pink_cells": 24,
+        "calendar_crimson_alert_cells": 1,
+        "calendar_total_cells": 31,
+        "legible_calendar_digits": 0
+      },
+      "possible_historical_correspondence": "精确对应 2022 年 9 月 15 日官宣声带结节诊断并自 9 月 16 日起手术休养约一个半月（至 11 月 4 日复归）；丰田埃尔法级艺人接送车内独自查看诊断书的场景极具通告间隙直面病痛的现实颗粒度。",
+      "competing_hypotheses": [
+        "31 格日历（第 1 行首 6 格灰 + 后 25 格粉红，第 2 行第 1 格即第 8 格标深红）并非 2022 年 9 月真实月历（2022 年 9 月仅 30 天且 9 月 1 日为周四），而是 UI 风格化绘制的“1 天红警诊断日 + 持续数周粉色休养期”医疗应用示意图。",
+        "亦不排除部分观众误读为特定真实日期，经 4K 无损近邻放大已证伪日历内存在任何可读日期数字。"
+      ],
+      "evidence_grade": "S",
+      "confidence": 0.99
+    },
+    {
+      "id": "GA-20",
+      "workstream": "WS7",
+      "title": "P06 镜前拭泪、P07 蓝天牵手与 P11 樱湖长椅边缘物件补全",
+      "phase1_status": "new_discovery",
+      "timestamp_range": "02:01.667–02:03.333 & 02:10.500–02:11.083",
+      "exact_timestamp_s": 122.0,
+      "source_frames": [
+        "uhd_02m02s_photo06_mirror.png",
+        "uhd_02m02s_photo07_holding_hands.png",
+        "uhd_02m10s_photo11_lake_bench.png"
+      ],
+      "crop_paths": [
+        "research/phase2/crops/group_A/ws7_p06_full_enh.png",
+        "research/phase2/crops/group_A/ws7_p07_full_enh.png",
+        "research/phase2/crops/group_A/ws7_p11_full_enh.png"
+      ],
+      "observable_facts": "① P06（02:02）：星街右肘下缘清晰露出不锈钢水龙头弯管与琥珀橙色洗手液泵瓶，无框长方形镜装在灰白拼接隔断墙板上，确证地点为后台/场馆盥洗室而非卧室梳妆台；她涂浅蓝指甲油紧握米色蓬松毛巾；② P07（02:02.9）：星街双手均涂淡蓝指甲油，而左右伸入画框与之十指紧扣的两位同伴手臂均赤臂无饰、纯素未涂指甲油，避免指向任何特定两位 hololive 成员；③ P11（02:10.8）：湖岸为规整石砌护岸与左前方弧形石砌小半岛，散落粉色樱瓣的草地前立着一条深色无靠背木长椅，星街扎侧丸子头着黑袜黑鞋、深灰长裙与米白上衣独坐沉思。",
+      "quantitative_measurements": {
+        "p07_companion_nail_polish": "none (natural)"
+      },
+      "possible_historical_correspondence": "P06 后台洗手间独泣强笑呼应声带焦虑/高压舞台幕后；P07 素手同伴象征 2019-12 转籍 hololive 0 期生及全员 Fes 的集体羁绊；P11 石砌护岸樱花池契合 3 月周年及武道馆邻近千鸟渊意象（地名仍属假说）。",
+      "competing_hypotheses": [
+        "P11 仅呈现日本通用城市公园樱花护城河/池塘风貌（千鸟渊、井之头或上野公园均相近），无任何建筑地标，不能定论具体地点。"
+      ],
+      "evidence_grade": "A",
+      "confidence": 0.94
+    },
+    {
+      "id": "GA-21",
+      "workstream": "WS7",
+      "title": "P08 初代舞台与 P09 乐队排练设备考古：Shure SM58 动圈麦、橘色鼓组、白 Jazz Bass 与红键盘",
+      "phase1_status": "phase1_deepening",
+      "timestamp_range": "02:03.333–02:04.125 & 02:09.417–02:09.875",
+      "exact_timestamp_s": 129.625,
+      "source_frames": [
+        "uhd_02m03s_photo08_stage_singing.png",
+        "uhd_02m09s_photo09_band_rehearsal.png"
+      ],
+      "crop_paths": [
+        "research/phase2/crops/group_A/ws7_p08_stage_mic_iem_enh.png",
+        "research/phase2/crops/group_A/ws7_p09_band_left_enh.png",
+        "research/phase2/crops/group_A/ws7_p09_band_right_enh.png"
+      ],
+      "observable_facts": "① P08（02:03.7）：佩戴 hololive 初代偶像白蓝制服（立体多面星形胸针、白手套、贝雷帽），紧握具银色赤道环的网球头动圈话筒（经典 Shure SM58 / Beta 58A 轮廓），颊畔挂明显大滴汗珠，画面未见明显入耳式耳返线缆；② P09（02:09.6）：星街戴黑露指手套紧握尾部接有 XLR 音频线的黑色有线动圈麦（Shure SM58 轮廓），身着黑宽松长袖与卡其皮带阔腿裤；排练室背景清晰辨认出完整 3 人真人乐手编制——左侧戴贝雷/鸭舌帽乐手立于 X 形架橘红色键盘（Nord 风格红琴）前、中后中分鼓手演奏亮橘漆面原声架子鼓（通鼓/落地鼓/橘边底鼓/吊镲）、右侧扎发带贝斯手演奏奶白色 Fender Jazz Bass 构型电贝斯（偏心琴身、双单线圈拾音器、镀铬 3 旋钮控制板）。",
+      "quantitative_measurements": {
+        "p09_visible_live_musicians_excluding_vocal": 3
+      },
+      "possible_historical_correspondence": "P08 对应 2020-01-24『hololive 1st fes.』等早期舞台；P09 对应 2023 年 2nd Live『Shout in Crisis』以来全面生乐队化（Nord 红键盘 + 真鼓 + Jazz Bass 经典 J-Rock 排练房配置）。",
+      "competing_hypotheses": [
+        "P09 乐手虽刻意省略五官，但橘色鼓组、白 Jazz Bass 与红键盘高度还原日本东京专业大型排练棚（如 Studio Noah/Rinky Dink）真实器乐质感。"
+      ],
+      "evidence_grade": "A",
+      "confidence": 0.94
+    },
+    {
+      "id": "GA-22",
+      "workstream": "WS7",
+      "title": "P10 电竞椅直播（02:10.2）5 张显示器背透便利贴全盘点与旋涡眼细节",
+      "phase1_status": "phase1_deepening",
+      "timestamp_range": "02:09.875–02:10.500",
+      "exact_timestamp_s": 130.167,
+      "source_frames": [
+        "f3118, f3130",
+        "research/shots/narrative_uhd/uhd_02m10s_photo10_gaming_chair.png"
+      ],
+      "crop_paths": [
+        "research/phase2/crops/group_A/ws7_p10_full_enh.png",
+        "research/phase2/crops/group_A/ws7_p10_5stickies_mirrored_enh.png",
+        "research/phase2/crops/group_A/ws7_p10_5stickies_flatfield.png"
+      ],
+      "observable_facts": "将显示器右侧边缘背透的便利贴整列（x=1230..1600）水平镜像并做线性平场校正后，证实共有 **5 张**不同色泽的便利贴（Phase I 仅提及 1 张）：#1(顶粉细条) 极模糊单行短字；#2(大型绿黄方贴) 为 1 行标题 + 下方 2×2 分栏短词表格式备忘（疑似配信日程/按键备忘，但因景深虚焦+透纸扩散不可 100% 辨读具体汉字，严格记为 `[?]`）；#3(中蓝矩形贴) 100% 清晰可读 **`めざせ / CHAMP`**；#4(小蓝贴) 两行虚焦假名；#5(底长绿贴) 两行较长虚焦日文。同时核验电竞椅靠背印有亮绿六瓣星雪花徽章与弧形字样 **`HOSHIMACHI SUISEI`**；星街瞳仁呈漫画式「蚊香旋涡眼」伴汗珠，头夹红色镂空三角发夹，穿带粉红爪痕条纹灰绿卫衣，右手握鼠、左手按在蓝光黑机械键盘 WASD 区，左侧摆有长条形音箱/控台底座。",
+      "quantitative_measurements": {
+        "total_monitor_stickies": 5,
+        "unambiguously_readable_stickies": 1
+      },
+      "possible_historical_correspondence": "忠实定格星街通宵鏖战竞技游戏（Apex/Tetris/街霸等冲击冠军「めざせ CHAMP」）的硬核游戏主播日常，印证主流出道仍未切割直播文化根基。",
+      "competing_hypotheses": [
+        "除 #3「めざせ CHAMP」被特意清晰绘制作为可读彩蛋外，其余 4 张便利贴为营造真实桌面凌乱感而主动施加了光学散景模糊，禁止强行超译其字面。"
+      ],
+      "evidence_grade": "S",
+      "confidence": 0.96
+    },
+    {
+      "id": "GA-23",
+      "workstream": "WS7",
+      "title": "P12 弯月与星笼应援棒、P13 银盾极暗复核与卧室星书同源性、P14 Project Winter 全 UI 5 格快捷栏、P15 Sony CD900ST 耳机与橘色美甲",
+      "phase1_status": "phase1_deepening",
+      "timestamp_range": "02:11.083–02:14.292",
+      "exact_timestamp_s": 132.5,
+      "source_frames": [
+        "uhd_02m11s_photo12_crescent_moon.png",
+        "uhd_02m12s_photo13_smile_paper.png",
+        "uhd_02m13s_photo14_project_winter.png",
+        "uhd_02m13s_photo15_backstage_chair.png"
+      ],
+      "crop_paths": [
+        "research/phase2/crops/group_A/ws7_p12_moon_rig_enh.png",
+        "research/phase2/crops/group_A/ws7_p12_penlights_crowd_enh.png",
+        "research/phase2/crops/group_A/ws7_p13_silver_plaque_enh.png",
+        "research/phase2/crops/group_A/ws7_p13_plaque_dark_enh.png",
+        "research/phase2/crops/group_A/ws7_p13_bg_items_enh.png",
+        "research/phase2/crops/group_A/ws7_p14_hud_top_native.png",
+        "research/phase2/crops/group_A/ws7_p14_hud_bot_center_native.png",
+        "research/phase2/crops/group_A/ws7_p15_upper_bottle_enh.png",
+        "research/phase2/crops/group_A/ws7_p15_lower_chair_socks_enh.png"
+      ],
+      "observable_facts": "① P12（02:11.4）：金色弯月内缘展现厚实三维立体侧壁结构（哑光金涂装舞台巨型道具）；台下蓝海中右下角清晰竖立 1 支「多面体几何星笼造型」星街 1st Live 定制荧光棒；② P13（02:12.1）：对银盾做高光压缩后 100% 证实牌面仅有圆角矩形 YouTube 播放键浮雕与白色 **`Suisei Channel`**（无 Presented to / 100,000 subscribers 小字）；重大新发现——背景左下书架赫然摆着与 00:30 卧室床头柜完全同款的深蓝菱形星纹精装书，右上为星云挂画与木条墙板，把十万银盾场景锚定在她的个人房间；③ P14（02:13.0）：补全 Phase I 遗漏的底部 5 格物品快捷栏（`1 对讲机/电池`、`2 斧头/镐[高亮装备中]`、`3 急救包+`、`4 钥匙`、`5 针筒`），右上 SQUAD 4 人头像色标精确为「蓝(活=星街) / 棕(红叉阵亡) / 绿(红叉阵亡) / 粉(活)」，雪地倒伏 2 具尸体（左下棕衣者倒在洋红色血泊中，右下橙色毛领兜帽者倒在 `F Search Body` 旁），状态栏心=72/火=48/电=90、`DAY 03 · 16:48`、`★×3`、罗盘指北偏东（金色菱形目标点在 E–SE 间）、`SECRET ROLE · KEEP QUIET`、`OBJECTIVE · 02:31 / Restore the Signal Tower`；④ P15（02:13.9）：腿上放置的黑色监听头戴耳机耳罩带醒目**红色圆环条纹**（日本录音棚/舞台后台标配 **Sony MDR-CD900ST** 标志性外观！），右手紧捏无标签捏扁的 500ml 透明棱纹塑料矿泉水瓶，十指涂**亮橘色美甲**呼应鲜橙连裤袜，坐于银架深蓝垫金属折叠椅，配饰含蕾丝荷叶边系带黑短靴、吊袜带与墨绿大蝴蝶结绗缝外套。",
+      "quantitative_measurements": {
+        "p14_hotbar_slots": 5,
+        "p14_squad_alive_vs_dead": "2 alive (blue, pink) / 2 dead (brown, green)",
+        "p14_stats": {"health": 72, "warmth": 48, "hunger": 90}
+      },
+      "possible_historical_correspondence": "P12 精准复刻 2021-10-21 1st Solo Live『STELLAR into the GALAXY』官周星笼应援棒；P13 锚定 2020-01-31 十万银盾于个人宅室；P14 精准还原 2020 初《Project Winter》「Suicopath」连斩 2 名队友名场面；P15 以 Sony MDR-CD900ST 耳机与捏扁无标水瓶极具写实感地还原 2020-11 橙袜私服后台虚脱细节。",
+      "competing_hypotheses": [
+        "P14 采用洋红色（而非暗红）血渍既呼应日式弹丸论破/二次元轻量化审查美学，又反差强化其微笑比耶的喜剧恐怖感。"
+      ],
+      "evidence_grade": "S",
+      "confidence": 0.98
+    },
+    {
+      "id": "GA-24",
+      "workstream": "WS7",
+      "title": "P16 日本武道馆（02:14.6）看台结构与荧光棒纯蓝光谱定量验证 & 03:55 终场软木板 8 屏黄道符号（♋♌♍）与 2 件隐藏非蒙太奇贴片",
+      "phase1_status": "new_discovery",
+      "timestamp_range": "02:14.292–02:15.042 & 03:52.792–04:00.375",
+      "exact_timestamp_s": 235.0,
+      "source_frames": [
+        "f3225, f3239",
+        "uhd_02m14s_photo16_arena_budokan.png",
+        "uhd_03m55s_corkboard_finale.png"
+      ],
+      "crop_paths": [
+        "research/phase2/crops/group_A/ws7_p16_ceiling_truss_enh.png",
+        "research/phase2/crops/group_A/ws7_p16_stands_penlights_enh.png",
+        "research/phase2/crops/group_A/ws7_cb0355_center_stage_native.png",
+        "research/phase2/crops/group_A/ws7_cb0355_left_edge_native.png",
+        "research/phase2/crops/group_A/ws7_cb0355_right_edge_native.png"
+      ],
+      "observable_facts": "① P16（02:14.6）：4K 清晰分辨出 5 个折角平面的陡峭八角形 2 层看台 + 地面池座、2 处黑色看台出入口通道（vomitories）与前景左右舞台返听音箱；对左侧看台高饱和亮像素做 HSV 色相直方图定量测量：100% 荧光棒落于 Hue 90°–120° 纯净青蓝色区（共 1,011,197 像素，无任何红/绿/黄杂色荧光棒）；星街后脑蝴蝶结上方戴有五芒星发卡、侧马尾缠绕珍珠串、军礼肩披风右下摆绣有深色四角星；② 03:55 终场软木板中央全新主照（P17）：背后 8 块高耸垂直弧形 LED 巨屏中，左起第 2 屏清晰竖排印有真实黄道十二宫占星符号 **`♋`（巨蟹座）**、**`♌`（狮子座）**、**`♍`（室女座）**，第 3 与第 6 屏对称浮现巨型发光弯月，台下为远超武道馆体量的大弧度多层巨蛋级看台蓝海，星街左手高举片尾同款蓝晶星形麦克风；③ 核验整块 03:55 软木板发现除全部 P01–P16 及原 01:57 贴片外，还新增 2 件未在 01:58–02:15 蒙太奇中单帧切出的印刷物：中上偏左的「3×3 九宫格蓝天云海拼图卡」与左中下方压在 P13/P17/P08 间的「打印表格/排期表（在 P16 照片左缘也曾露出一角）」。",
+      "quantitative_measurements": {
+        "p16_visible_octagonal_facets": 5,
+        "p16_penlight_hue_90_120_pixels": 1011197,
+        "p16_penlight_other_hue_pixels_in_stands": 0,
+        "cb0355_led_panels_count": 8,
+        "cb0355_visible_zodiac_glyphs": ["Cancer (♋)", "Leo (♌)", "Virgo (♍)"]
+      },
+      "possible_historical_correspondence": "P16 确证 2025-02-01 日本武道馆『SuperNova』纯蓝星咏み应援海；P17 弧形巨蛋看台 + 黄道星盘 LED 巨屏（`♋ ♌ ♍`）+ 2026 新格纹服 + 星形话筒，精准指向 2026『Once Upon a Stellar』体育馆巡演及下一站「东京巨蛋」愿景。",
+      "competing_hypotheses": [
+        "LED 屏仅露出 ♋♌♍ 是因该组黄道弧段恰好落于左二屏未遮挡区，完整设计图应涵盖全十二宫星盘环。",
+        "左下方表格排期表可能象征演唱会巡演日程/演出表（Cue Sheet/Schedule）。"
+      ],
+      "evidence_grade": "S",
+      "confidence": 0.98
+    },
+    {
+      "id": "GA-25",
+      "workstream": "WS8",
+      "title": "02:04–02:09 分屏黄金星盘考证：实为无指针无刻度中世纪「平面星盘（Astrolabe）」而非怀表",
+      "phase1_status": "phase1_correction",
+      "timestamp_range": "02:04.125–02:09.417",
+      "exact_timestamp_s": 128.125,
+      "source_frames": [
+        "f2990, f3030, f3055, f3075, f3095",
+        "research/shots/narrative_uhd/uhd_02m07s_split_pocketwatch.png"
+      ],
+      "crop_paths": [
+        "research/phase2/crops/group_A/ws8_watch_f3030_crop.png",
+        "research/phase2/crops/group_A/ws8_watch_f3075_crop.png",
+        "research/phase2/crops/group_A/ws8_watch_f3095_crop.png"
+      ],
+      "observable_facts": "4K 特写 f3075 证实星街戴黑露指手套、涂蓝甲油的手指所拎起的并非带时分针或罗马数字的“怀表”，而是一枚纯金中世纪「平面星盘（Planispheric Astrolabe）」挂坠：上部为雕花提座（Kursi）与挂环，盘面镂空雕刻星网（Rete）与天球纬线，中央枢轴横贯一根斜置旋转照准仪（Alidade），盘面无任何表盘数字、时钟刻度或发条表冠；右侧羊皮底图沿右侧弧线绘有清晰月相序列与浅蓝三角连星。",
+      "quantitative_measurements": {
+        "clock_numerals_found": 0,
+        "clock_hands_found": 0
+      },
+      "possible_historical_correspondence": "与 00:05 书桌左侧黄铜星盘形成 1:1 跨时空道具呼应——星街亲手越过星空与星图波浪边界拎起星盘，象征从“被星图预言命运”转为“亲手测量并校准自身航向”。",
+      "competing_hypotheses": [
+        "其扁圆挂环外轮廓在动态快看下酷似怀表，同时兼具“天文定向（星盘）”与“时间回溯（怀表）”的双重视觉暗示。"
+      ],
+      "evidence_grade": "S",
+      "confidence": 0.99
+    },
+    {
+      "id": "GA-26",
+      "workstream": "WS8",
+      "title": "02:20.08–02:20.62 全 24fps 幽灵残影照片大破译：0.58 秒内暗藏 5 帧次生涯写真连闪（并证伪 02:28 爆闪）",
+      "phase1_status": "new_discovery",
+      "timestamp_range": "02:20.083–02:20.625 (f3362–f3375) & 02:28.250–02:28.833 (f3558–f3572)",
+      "exact_timestamp_s": 140.458,
+      "source_frames": [
+        "f3324–f3432 (all 109 consecutive 24fps frames)",
+        "f3558–f3572 (all 15 consecutive 24fps frames)"
+      ],
+      "crop_paths": [
+        "research/phase2/crops/group_A/ws8_flash_24fps_sheetA_f3324_3379.png",
+        "research/phase2/crops/group_A/ws8_flash_24fps_sheetB_f3380_3432.png",
+        "research/phase2/crops/group_A/ws8_ghost_flash_recovered_grid.png",
+        "research/phase2/crops/group_A/ws8_ghost_f3368_recovered.png",
+        "research/phase2/crops/group_A/ws8_ghost_f3371_recovered.png",
+        "research/phase2/crops/group_A/ws8_abstract_wide_scan.png",
+        "research/phase2/crops/group_A/ws8_endbridge_flash_f3558_3572.png"
+      ],
+      "observable_facts": "对 02:18.50–02:23.00 连续 109 帧及 02:28.25–02:28.83 连续 15 帧执行全 24fps 扫描与高光压缩（lo=130..252, gamma=0.45）恢复，首次完整揭晓高速星光闪白中肉眼几乎无法捕捉的 4 阶段（5 图次）幽灵残影档案序列（总时长仅 14 帧 = 0.583 秒，同步歌词「僕だけの『らしい』答えを」）：\n1. `f3362–f3367`（02:20.083–02:20.292，6 帧 = 0.250 s）：隐藏在上方金白彗尾带内——**P12（1st Solo Live 金色弯月舞台微笑）**；\n2. `f3368–f3370`（02:20.333–02:20.417，3 帧定格 = 0.125 s，mean_L=199.2）：高光拉黑后清晰浮现——**P15（橙袜后台折叠椅闭目喘息，紧捏水瓶与墨绿蝴蝶结清晰）**；\n3. `f3371–f3373`（02:20.458–02:20.542，3 帧定格 = 0.125 s，mean_L=232.9）：全屏极亮白闪实为**三图无缝拼贴残影**——左上 **P15（后台喘息）**、右侧 **P13（怀抱 10 万银盾闭眼灿笑，棕色蝴蝶结与格纹背带清晰）**、正下方 **P03（练舞房对镜挥汗专注侧抬眼）**；\n4. `f3374–f3375`（02:20.583–02:20.625，2 帧 = 0.083 s）：3D 浑天仪切入瞬间，右侧弧形金环带内部仍嵌入 **P08（hololive 初代偶像制服舞台激唱）**！\n同时经全帧核验，02:28.583（f3566, mean_L=236.2）及 02:15–02:28 其余全部高速作画段落均不含任何隐藏照片残影，仅此 0.583 s 区间存在潜意识级写真闪回。",
+      "quantitative_measurements": {
+        "ghost_sequence_frames": "f3362-f3375 (14 frames / 0.583s)",
+        "distinct_photos_flashed": ["P12", "P15", "P13", "P03", "P08"],
+        "f3368_mean_L": 199.2,
+        "f3371_mean_L": 232.9,
+        "f3566_ghost_photos_count": 0
+      },
+      "possible_historical_correspondence": "选出的 5 张潜意识闪回精准浓缩星街成长的「苦乐二元核」：舞台高光（P12 弯月、P08 1st fes.、P13 十万银盾）与肉体磨砺（P03 练舞流汗、P15 后台虚脱）在 0.58 秒内高速熔铸，直接催生出下一个瞬间的 3D 旋转浑天仪与光速列车——以帧级作画语言视觉证明“所有苦痛与汗水正是构成『僕だけのらしい答え』的燃料”。",
+      "competing_hypotheses": [
+        "这 5 张照片被选中亦可能因原画/摄影团队需要面部特写占比较大、线条对比强烈的既有精绘资产作为转场冲击帧（Impact Frames），使白闪过渡更具情绪张力。"
+      ],
+      "evidence_grade": "S",
+      "confidence": 0.99
+    },
+    {
+      "id": "GA-27",
+      "workstream": "WS9",
+      "title": "00:54 vs 03:19 瞳孔反射微距光学比对：扁平暗蓝泪瞳 → 深空星海金环虹彩六/八芒星瞳",
+      "phase1_status": "phase1_deepening",
+      "timestamp_range": "00:54.000 (Shot #15) vs 03:19.000 (Shot #68)",
+      "exact_timestamp_s": 199.0,
+      "source_frames": [
+        "f1284, f1300, uhd_00m54s_eye_star_tear.png",
+        "f4775, f4788, uhd_03m19s_eye_dawn_star.png"
+      ],
+      "crop_paths": [
+        "research/phase2/crops/group_A/ws9_eye_00m54s_macro_enh.png",
+        "research/phase2/crops/group_A/ws9_eye_03m19s_macro_enh.png"
+      ],
+      "observable_facts": "同框微距比对揭示 5 项精密光学演变：① 共同基因：左上 10:30 标志性五芒白星高光、上方靛紫弧带、下方米黄新月光斑与径向细排线虹膜纹理；② 泪液层：00:54 下睑缘积聚一枚晶莹饱满的透明泪膜反光，03:19 下睑完全干爽清晰；③ 虹膜底质：00:54 为平滑纯色深蓝虹膜，03:19 整片虹膜内部化为布满上百颗微细星点的**真实深空星云质感**；④ 瞳孔与核心星芒：00:54 为暗色杏仁状瞳孔嵌无色差冷白十字四角星（`+`），03:19 瞳孔外缘亮起**纤细金色光环**，中央星芒跃迁为带有青/金/橙/洋红/紫强烈棱镜色散的**六/八向放射彩虹金星**；⑤ 水平地平线反光：03:19 虹膜 9 点与 3 点对称新增两枚细长纯白破晓水平光斑，而两眼中均无具象山丘/人物倒影。",
+      "quantitative_measurements": {
+        "eye_00m54s_star_rays": 4,
+        "eye_03m19s_prismatic_rays": 8,
+        "eye_03m19s_horizon_glints": 2
+      },
+      "possible_historical_correspondence": "视觉化呈现星街心境从 2019–2022 孤寂落泪（「星がひとつ頬を濡らした」）到 2026 破晓直面主流白昼、将整片宇宙内化于双眸的蜕变。",
+      "competing_hypotheses": [
+        "两眼均未绘制写实具象景物倒影，而是以“星云虹膜+色散金星”的象征光学取代物理环境反射。"
+      ],
+      "evidence_grade": "S",
+      "confidence": 0.99
+    },
+    {
+      "id": "GA-28",
+      "workstream": "WS9",
+      "title": "03:20–03:39 破晓草原细节与白昼巨型星环行星表面大气纹理考证",
+      "phase1_status": "phase1_deepening",
+      "timestamp_range": "03:20.042–03:39.583",
+      "exact_timestamp_s": 215.0,
+      "source_frames": [
+        "f4824, f5208, f5240",
+        "uhd_03m21s_meadow_hoshi_dakara.png",
+        "uhd_03m35s_ringed_planet_day.png"
+      ],
+      "crop_paths": [
+        "research/phase2/crops/group_A/ws9_meadow_f4824_native_mid.png",
+        "research/phase2/crops/group_A/ws9_day_planet_surface_enh.png",
+        "research/phase2/crops/group_A/ws9_day_planet_f5240_enh.png"
+      ],
+      "observable_facts": "① 破晓草原（f4824）：浅金绿色起伏丘陵环绕一面平静倒映晨光的湖泊，空中飘散零星粉色花瓣与草叶，岸边簇生红白小花；星街新格纹装微距清晰可见腰间双排蓝带扣、垂挂菱形钻饰长带、右腰粉红不对称星徽及左腿丝袜上方细红星形吊袜纹；② 白昼星环行星（uhd_03m35s/f5240）：绝非纯色抽象球体，4K 增强揭示极其精细的**气态巨行星大气流体纹理**——斜向贯穿白/青/蔚蓝云带、边缘翻卷开尔文-亥姆霍兹波状湍流涡旋及多处椭圆形反气旋风暴眼（视觉特征融合海王星的青蓝大气、木星的条带风暴与土星的双层半透明光环）；③ 光环明确分为内外两道半透明发光环带，中间隔有一条清晰的暗色「卡西尼环缝」；④ 画面左下角另伴随一颗带新月形明暗晨昏线的象牙色卫星，与明朗白昼晴空、蓬松日照积云及清晰可见的繁星同框共存。",
+      "quantitative_measurements": {
+        "concentric_ring_bands": 2,
+        "companion_moons_visible": 1
+      },
+      "possible_historical_correspondence": "在白昼晴空与朝阳之上同时显现繁星与拥有真实流体质感的青蓝气态巨行星，以压倒性的物理存在感彻底反转 2021《Stellar Stellar》「太陽なんていらないから 明けないでいて」的昼夜对立观。",
+      "competing_hypotheses": [
+        "青蓝星环气态巨行星亦在色彩上直接呼应星街的代表色（彗星青蓝）与《NEXT COLOR PLANET》行星意象。"
+      ],
+      "evidence_grade": "S",
+      "confidence": 0.98
+    },
+    {
+      "id": "GA-29",
+      "workstream": "WS9",
+      "title": "03:45–03:52 片尾星形定制麦克风微距构造考古：心形尖拱白笼、核心 3D 蓝晶八芒星与哥特棱柱星纹手柄",
+      "phase1_status": "new_discovery",
+      "timestamp_range": "03:45.042–03:52.792",
+      "exact_timestamp_s": 229.0,
+      "source_frames": [
+        "f5460, f5520",
+        "research/shots/narrative_uhd/uhd_03m49s_credits_full.png"
+      ],
+      "crop_paths": [
+        "research/phase2/crops/group_A/ws9_star_mic_head_native.png",
+        "research/phase2/crops/group_A/ws9_star_mic_stem_native.png"
+      ],
+      "observable_facts": "对片尾中央定制麦克风做原生 4K 上下两段微距拆解，发现四层极其考究的珠宝建筑级构造：① 外笼（Mic Grille）：半透明珍珠光泽磨砂玻璃球体外部包裹白色/银色交织几何骨架，顶端骨架交叉自然形成约 6 枚**心形/哥特尖拱花冠环**，球体赤道另斜交 2 道轨道环；② 核心振膜（Acoustic Core）：磨砂球正中央悬浮一颗多面体切割、由内向外发光的**3D 青蓝色八芒水晶星**（形态直接承袭 00:05 书桌蓝原晶与 00:11 掌心星芒）；③ 颈环与盾徽：带一排微型铆钉的金属领圈前嵌一枚大型斜切浅蓝四角星菱形浮雕盾，两侧白面嵌有深蓝凹雕四角星；④ 手柄（Shaft）：深宝蓝与亮银竖肋构成的**哥特教堂尖拱槽纹柱身**，中上部各凹槽居中嵌一枚立体银色五芒星、肋脊缀小菱星，下部由成对叠置的四芒星铆饰与连拱花边收束（画面内无任何连接线缆，为无线手持定制麦形态，与 03:55 P17 中央舞台照中星街高举的麦克风 1:1 相同）。",
+      "quantitative_measurements": {
+        "core_crystal_points": 8,
+        "top_heart_arch_loops_approx": 6,
+        "orbital_rings_around_head": 2
+      },
+      "possible_historical_correspondence": "将 00:05 书桌上的静态「原石蓝钻」锻造为 03:49 与 03:55 舞台高举的「星晶定制无线话筒」核心，具象化“原石经八年打磨最终化作歌者发声武器”的终极蜕变。",
+      "competing_hypotheses": [
+        "该麦克风设计融合了魔法少女/幻想偶像仪仗法杖（心形尖拱笼+哥特柱身）与星街专属宇宙符号（轨道环+蓝晶星），也与 P12 官周星笼应援棒在造型语汇上形成呼应。"
+      ],
+      "evidence_grade": "S",
+      "confidence": 0.99
+    },
+    {
+      "id": "GA-30",
+      "workstream": "WS10",
+      "title": "跨场景道具追踪①：智能手机的四重状态演变（00:20/00:25 → 00:32/00:34 → P05 02:01）",
+      "phase1_status": "new_discovery",
+      "timestamp_range": "00:17.6–02:01.7",
+      "exact_timestamp_s": 25.417,
+      "source_frames": [
+        "uhd_00m20s", "f0610", "uhd_00m32s", "uhd_00m34s", "uhd_02m01s_photo05"
+      ],
+      "crop_paths": [
+        "research/phase2/crops/group_A/ws2_phone_player_ui_f0610.png",
+        "research/phase2/crops/group_A/ws4_shot12_full_enh.png",
+        "research/phase2/crops/group_A/ws7_p05_screen_redchannel_zoom.png"
+      ],
+      "observable_facts": "全片智能手机跨越 4 次关键现身：① 00:20 & 00:25（2026 现时）：宽刘海机型、插着有线耳机、深蓝无封面播放器播放《だって僕は》；② 00:32 & 00:34（凌晨失眠低谷）：同款银框宽刘海机型、拔掉耳机、屏幕化为刺眼纯白无字泛光（RGB 中位 233/239/240）；③ P05（02:01 2022.09 危机档案）：更换为**灵动岛（Dynamic Island）**现代机型，满屏弹出刺目红框 `診断結果` 与 31 格日历；④ 02:42 后步入破晓阶段，智能手机彻底退出画面，象征脱离屏幕与冷光的数字焦虑。",
+      "quantitative_measurements": {
+        "total_appearances": 5,
+        "distinct_hardware_silhouettes": 2
+      },
+      "possible_historical_correspondence": "手机先后充当「回忆触发器（Demo）→ 失眠孤寂光源（白屏）→ 生理危机裁决书（診断結果）」，最终在破晓后退场。",
+      "competing_hypotheses": [
+        "P05 采用灵动岛机型既巧合贴合 2022 年 9 月 iPhone 14 Pro 发售节点，也可能反映不同原画/插画师按 2025–2026 当前常见手机外形绘制。"
+      ],
+      "evidence_grade": "S",
+      "confidence": 0.97
+    },
+    {
+      "id": "GA-31",
+      "workstream": "WS10",
+      "title": "跨场景道具追踪②：蓝色书写笔（蘸水笔→钢笔）、羊皮星图与浑天仪/星盘的四段升华链",
+      "phase1_status": "new_discovery",
+      "timestamp_range": "00:02.0–03:55.0",
+      "exact_timestamp_s": 128.125,
+      "source_frames": [
+        "f0130", "f0668", "uhd_00m31s", "f1815", "uhd_01m57s", "f3075", "f3380", "uhd_03m55s"
+      ],
+      "crop_paths": [
+        "research/phase2/crops/group_A/ws1_ink_pen_gems_native.png",
+        "research/phase2/crops/group_A/ws3_hw_f0668_enh.png",
+        "research/phase2/crops/group_A/ws4_pc_desk_t2_enh.png",
+        "research/phase2/crops/group_A/ws8_watch_f3075_crop.png"
+      ],
+      "observable_facts": "① 蓝色书写笔：00:05 书桌（宝蓝杆蘸水笔静置星图旁）→ 00:28 特写（宝蓝杆金尖钢笔狠画第二道删除线否定自我）→ 00:31 卧室电脑桌（同一支宝蓝笔握于星街右手书写螺旋本）→ 01:15 列车窗台（插回笔筒静置）；② 羊皮星图（完全一致的 8 圆徽母版）：00:05 书桌平铺受阳光斜扫 → 00:30–00:32 卧室床头软木板正中 → 01:57 空软木板特写 → 02:07 分屏右半背景 → 03:55 终场被 16+1 张真实生涯照片彻底覆压于底层；③ 浑天仪/星盘：00:05 左桌平面黄铜星盘 → 00:30–00:32 卧室 4 盏黄铜浑天仪吊灯由暗转亮 → 01:04 银河列车顶灯 → 02:07 跨屏亲手拎起纯金平面星盘 → 02:20.6–02:24 化身巨型 3D 发光星际浑天仪旋转爆燃。",
+      "quantitative_measurements": {
+        "starchart_appearances": 5,
+        "armillary_astrolabe_appearances": 6,
+        "blue_pen_appearances": 4
+      },
+      "possible_historical_correspondence": "完整勾勒创作者从“纸上设想命运”→“反复划改自我怀疑”→“以记忆点燃星盘”→“真实人生覆盖抽象蓝图”的八年主体性演进。",
+      "competing_hypotheses": [
+        "00:05 蘸水笔与 00:28 钢笔同为宝蓝笔身配金属笔尖，属同一核心意象在书桌静物画风与近景动画作画间的微小形制演化。"
+      ],
+      "evidence_grade": "S",
+      "confidence": 0.98
+    },
+    {
+      "id": "GA-32",
+      "workstream": "WS10",
+      "title": "跨场景道具追踪③：蓝晶原石、耳机/耳返谱系与软木板三阶段演化",
+      "phase1_status": "new_discovery",
+      "timestamp_range": "00:02.0–04:00.375",
+      "exact_timestamp_s": 235.0,
+      "source_frames": [
+        "f0130", "uhd_00m11s", "uhd_00m20s", "uhd_00m30s", "uhd_01m57s", "uhd_01m59s_photo02", "uhd_02m13s_photo15", "uhd_03m49s", "uhd_03m55s"
+      ],
+      "crop_paths": [
+        "research/phase2/crops/group_A/ws1_left_bot_f0130_enh.png",
+        "research/phase2/crops/group_A/ws9_star_mic_head_native.png",
+        "research/phase2/crops/group_A/ws4_corkboard_bedwall_t1_enh.png",
+        "research/phase2/crops/group_A/ws7_cb0355_center_stage_native.png"
+      ],
+      "observable_facts": "① 蓝晶原石链：00:05 桌案散落 9 颗切面小蓝钻 + 1 颗巨型青蓝原晶 → 00:11 双手套捧青白八芒星火 → 02:48 掌心骤放暖金星芒 → 03:49 & 03:55 镶嵌定型为定制星形麦克风核心的 3D 青蓝八芒星晶；② 音频监听设备链：00:20 居家白色有线手机耳机 → P02 专业录唱黑色全包耳监听耳机 → P15 后台红圈 Sony MDR-CD900ST 棚录监听耳机（而 P01/P10 游戏直播反不戴头戴耳机，与居家外放音箱呼应）；③ 软木板三态演化：00:30–00:32 卧室远景埋设（已贴好星图/票根/YouTube截图/暮色湖）→ 01:57 近景确立“无主角身影的憧憬空板”→ 03:55 叠满 16 张真实记忆 + 2 张辅助印页（九宫格蓝天、表格排期）+ 中央压覆 P17 新星巨蛋舞台主照。",
+      "quantitative_measurements": {
+        "corkboard_states": 3,
+        "audio_gear_appearances": 3
+      },
+      "possible_historical_correspondence": "从消费级手机有线耳机到专业 Sony CD900ST 监听耳机、从散落蓝钻到星晶话筒核心，以器物材质精确标定“素人→独立音乐人→主流唱将”的职业升级轨迹。",
+      "competing_hypotheses": [
+        "P01/P10 不画头戴耳机亦有助于完整呈现星街标志性的双丸子头/发夹与面部表情演技。"
+      ],
+      "evidence_grade": "S",
+      "confidence": 0.98
+    },
+    {
+      "id": "GA-33",
+      "workstream": "WS10",
+      "title": "跨场景道具追踪④：手写草稿纸的五重形态变迁与高跟靴的“卸下—跨跃”闭环",
+      "phase1_status": "new_discovery",
+      "timestamp_range": "00:05.0–02:56.0",
+      "exact_timestamp_s": 172.5,
+      "source_frames": [
+        "f0130", "f0668", "uhd_00m31s", "uhd_00m32s", "f0984", "f2545", "uhd_01m50s", "uhd_01m59s_photo02", "uhd_02m00s_photo04", "uhd_02m55s"
+      ],
+      "crop_paths": [
+        "research/phase2/crops/group_A/ws3_manuscript_penfree_horizontal_enh.png",
+        "research/phase2/crops/group_A/ws5a_f0984_papers_top_enh.png",
+        "research/phase2/crops/group_A/ws5b_right_pillar_memos_native_enh.png",
+        "research/phase2/crops/group_A/ws4_bed_boots_cat_t3_enh.png"
+      ],
+      "observable_facts": "① 纸稿五重形态：00:05 整洁服装草图 `COMET` → 00:28 & 00:31 螺旋本被双线划改（`Holding open...`）→ 00:32 桌地增至 8+ 张带 X 废纸 → 00:40–00:49 & 01:44–01:56 膨胀为无边倒置废纸海洋与 11 孔活页贴满暗柱 → P02 转为清晰印刷的成品《Stellar Stellar》棚录歌词页（1/2）；② 高跟靴闭环：00:30 穿靴坐窗前 → 00:32 疲惫踢脱高跟短靴叠弃床边、光脚蜷卧 → 02:51.9–02:55.6（Shots #57–#58）重新穿戴同款蓝白高跟短靴果断踏离断轨月台、落脚虚空激荡青光绽放绿草黄花。",
+      "quantitative_measurements": {
+        "paper_state_stages": 5,
+        "boots_key_states": 3
+      },
+      "possible_historical_correspondence": "纸稿由“否定划叉的私人草稿”进化为“正式录音棚打印词谱”，靴子由“凌晨溃败踢脱”进化为“主动踏空开路”，构成极具触觉力量的物质成长叙事。",
+      "competing_hypotheses": [
+        "草稿纸同时串联起视觉叙事中的“创作焦虑（室内/暗室）”与“舞台兑现（棚录/演艺）”两极。"
+      ],
+      "evidence_grade": "S",
+      "confidence": 0.98
+    },
+    {
+      "id": "GA-34",
+      "workstream": "WS10",
+      "title": "跨场景道具追踪⑤：星纹蓝精装书与长翅膀灰猫玩偶的“三重现实—虚构桥接”",
+      "phase1_status": "new_discovery",
+      "timestamp_range": "00:20.0–02:12.5",
+      "exact_timestamp_s": 132.1,
+      "source_frames": [
+        "uhd_00m20s", "uhd_00m30s", "uhd_00m31s", "uhd_00m32s", "f1815", "uhd_02m12s_photo13"
+      ],
+      "crop_paths": [
+        "research/phase2/crops/group_A/ws2_bed_cat_plushie_enh.png",
+        "research/phase2/crops/group_A/ws4_bed_boots_cat_t3_enh.png",
+        "research/phase2/crops/group_A/ws7_p13_silver_plaque_enh.png",
+        "research/phase2/crops/group_A/ws6_train_int_f1815_enh.png"
+      ],
+      "observable_facts": "两件极易被忽视的日常小物件出人意料地贯通了全片本应隔离的三大叙事层：① **长翅膀灰猫玩偶**：同时出现在 00:20（2026 现时 Pajama Party 现实卧室床侧）与 00:30–00:32（复古星象卧室≡银河列车床面，并随动作从床中央移至床尾）；② **深蓝菱星纹精装书**：同时出现在 00:20 现时床头柜下格、00:30–00:32 卧室圆桌/电脑桌/床头柜（4 册）、01:15 银河列车窗台（弯月精装书）、以及 **P13（02:12 十万银盾真实档案写真）的左下书架**！",
+      "quantitative_measurements": {
+        "winged_cat_realms_bridged": 2,
+        "star_books_realms_bridged": 4
+      },
+      "possible_historical_correspondence": "证明 MV 的“2026 居家卧室”、“奇幻银河列车卧室”与“2020 获颁十万银盾的真实档案房间”共享同一套底层生活物件密码——虚构的宇宙神话从未脱离她真实居住过的房间。",
+      "competing_hypotheses": [
+        "亦反映美术总监与背景团队为维持全片统一世界观色板（深蓝、金星、木色），在不同场景背景中刻意复用核心生活母题道具。"
+      ],
+      "evidence_grade": "A",
+      "confidence": 0.95
+    }
+  ],
+  "cross_scene_prop_continuity": [
+    {
+      "prop": "智能手机 (Smartphone)",
+      "appearances": [
+        {"ts": "00:20.0", "shot": "#6", "state": "横向双摄背面，底插白色有线耳机，仰躺刷听"},
+        {"ts": "00:23.1–00:27.8", "shot": "#7", "state": "银框宽刘海屏，无封面播放『だって僕は』，-2:39→-2:36（31帧/跳）"},
+        {"ts": "00:32.5", "shot": "#11", "state": "凌晨俯拍卧床，亮白屏幕置枕边"},
+        {"ts": "00:34.5", "shot": "#12", "state": "拔掉耳机，屏幕呈纯白无字泛光（RGB 233/239/240）"},
+        {"ts": "02:01.2", "shot": "#38 (P05)", "state": "升级为灵动岛机型，显示红警『診断結果』折线与 31 格日历"}
+      ]
+    },
+    {
+      "prop": "蓝色书写笔 (Blue Dip/Fountain Pen)",
+      "appearances": [
+        {"ts": "00:05.4", "shot": "#1", "state": "宝蓝杆钢尖蘸水笔，静置羊皮星图与 ink 瓶间"},
+        {"ts": "00:27.8–00:28.6", "shot": "#8", "state": "宝蓝杆金尖钢笔，给英文手稿补画第 2 条删除线"},
+        {"ts": "00:31.0", "shot": "#10", "state": "深夜握于右手在电脑桌螺旋本书写"},
+        {"ts": "01:15.6", "shot": "#22", "state": "静插于银河列车窗台木笔筒内"}
+      ]
+    },
+    {
+      "prop": "八徽羊皮星图 (8-Medallion Parchment Star Chart)",
+      "appearances": [
+        {"ts": "00:02.0–00:06.8", "shot": "#1–#2", "state": "铺展书桌正中，阳光斜扫并自中心迸发星芒"},
+        {"ts": "00:29.0–00:33.4", "shot": "#9–#11", "state": "已钉于卧室床头软木板正中"},
+        {"ts": "01:57.0", "shot": "#32", "state": "空软木板特写核心，四周仅有抽象星图与票根"},
+        {"ts": "02:04.1–02:09.4", "shot": "#42", "state": "化作波浪分屏右半底图"},
+        {"ts": "03:52.8–04:00.3", "shot": "#72", "state": "被 16+1 张真实生涯照片彻底覆压为底座"}
+      ]
+    },
+    {
+      "prop": "浑天仪 / 平面星盘 (Armillary Sphere & Astrolabe)",
+      "appearances": [
+        {"ts": "00:05.4", "shot": "#1", "state": "书桌左侧平面黄铜星盘"},
+        {"ts": "00:30.0–00:32.5", "shot": "#9–#11", "state": "卧室天花板 4 盏黄铜浑天仪吊灯由全灭→全亮"},
+        {"ts": "01:04.2", "shot": "#18", "state": "银河列车车厢内同款发光浑天仪吊灯"},
+        {"ts": "02:07.1", "shot": "#42", "state": "星街戴手套跨屏拎起纯金无指针平面星盘"},
+        {"ts": "02:20.6–02:24.0", "shot": "#52", "state": "经 5 帧次照片残影催生为巨型 3D 发光星际浑天仪"}
+      ]
+    },
+    {
+      "prop": "蓝色钻晶原石 (Blue Faceted Crystals)",
+      "appearances": [
+        {"ts": "00:05.4", "shot": "#1", "state": "散落书桌 9 颗切面小蓝钻 + 左下 1 颗巨型青蓝原晶"},
+        {"ts": "00:11.0", "shot": "#4", "state": "双手手套轻捧微弱青白八芒星火"},
+        {"ts": "02:48.0", "shot": "#56", "state": "单掌主动绽放炽热暖金八芒星"},
+        {"ts": "03:49.0 & 03:55.0", "shot": "#71 & #72", "state": "定型为定制星形麦克风球笼核心的 3D 青蓝八芒星晶"}
+      ]
+    },
+    {
+      "prop": "耳机与监听设备 (Earphones & Studio Headphones)",
+      "appearances": [
+        {"ts": "00:20.0", "shot": "#6", "state": "白色有线手机耳机（Y 形分线器、底口直插）"},
+        {"ts": "01:59.2", "shot": "#35 (P02)", "state": "录音棚黑色全包耳监听耳机"},
+        {"ts": "02:13.9", "shot": "#49 (P15)", "state": "后台折叠椅膝上红环 Sony MDR-CD900ST 棚录监听耳机"}
+      ]
+    },
+    {
+      "prop": "草稿纸与歌词页 (Draft Papers & Lyric Sheets)",
+      "appearances": [
+        {"ts": "00:05.4", "shot": "#1", "state": "整洁 COMET 人台草图与罗盘下英文残页"},
+        {"ts": "00:27.8–00:32.5", "shot": "#8, #10–#11", "state": "螺旋本英文双线划改，废纸从 0 激增至 8+ 张带 X 散落桌面地板"},
+        {"ts": "00:40.0–00:49.5", "shot": "#14", "state": "180° 倒置无边无语义草书废稿与折纸团海洋"},
+        {"ts": "01:44.4–01:56.9", "shot": "#29–#31", "state": "暗室地面废纸海与暗柱粘帖的 11 孔螺旋活页/划叉便签"},
+        {"ts": "01:59.2 & 02:00.5", "shot": "#35 (P02), #37 (P04)", "state": "正式打印『Stellar Stellar』(1/2) 棚录词谱 & 桌边『comet』英文素材信"}
+      ]
+    },
+    {
+      "prop": "木框软木板 (Corkboard)",
+      "appearances": [
+        {"ts": "00:29.0–00:33.4", "shot": "#9–#11", "state": "卧室床头墙面提前埋设，贴片与 01:57 完全一致"},
+        {"ts": "01:57.0", "shot": "#32", "state": "正面特写：星图+票根+YouTube 截图+空夜景，无人物照片"},
+        {"ts": "03:52.8–04:00.3", "shot": "#72", "state": "终场静默：覆满 16 张记忆+九宫格蓝天+排期表+中央 P17 新舞台主照"}
+      ]
+    },
+    {
+      "prop": "蓝白高跟短靴 (Blue-White Heeled Boots)",
+      "appearances": [
+        {"ts": "00:30.0", "shot": "#9", "state": "穿戴整齐倚窗远眺云海"},
+        {"ts": "00:32.5", "shot": "#11", "state": "疲惫脱弃叠倒于床边地板，主角光脚卧床"},
+        {"ts": "02:51.9–02:55.6", "shot": "#57–#58", "state": "重新踏出断轨月台边缘，落足虚空生出绿草黄花"}
+      ]
+    },
+    {
+      "prop": "长翅膀灰猫玩偶 & 星纹精装书 (Winged Gray Cat Plushie & Star Books)",
+      "appearances": [
+        {"ts": "00:20.0", "shot": "#6", "state": "2026 现时卧室枕边躺卧（四瓣蓝翼清晰），床头柜藏星纹书"},
+        {"ts": "00:30.0–00:32.5", "shot": "#9–#11", "state": "同款长翼灰猫卧于列车卧室床中→被挤至床尾；星纹书由圆桌搬至电脑桌"},
+        {"ts": "01:15.6", "shot": "#22", "state": "弯月精装书陈列于银河列车窗台提灯旁"},
+        {"ts": "02:12.1", "shot": "#47 (P13)", "state": "同款深蓝菱星纹精装书赫然现身 2020 十万银盾写真背景书架"}
+      ]
+    }
+  ]
+}

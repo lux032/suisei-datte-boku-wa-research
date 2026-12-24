@@ -1,0 +1,948 @@
+{
+  "metadata": {
+    "research_group": "Group F — Animation Director, Key Animators & Production Studio Research Specialist",
+    "project": "Hoshimachi Suisei 'Datte Boku wa' (だって僕は) Phase II Deep Research",
+    "work": {
+      "title_jp": "だって僕は",
+      "title_romaji": "Datte Boku wa",
+      "official_en_tag": "Because I Am...",
+      "artist_jp": "星街すいせい",
+      "artist_en": "Hoshimachi Suisei",
+      "youtube_id": "vPuFd6XJcM4",
+      "release_date": "2026-12-09",
+      "label": "Echoes (Sony Music Labels)",
+      "management_and_agency": "Studio STELLAR (operated by NERD Inc. / 株式会社NERD, with COVER Corp. equity & joint-business partnership)",
+      "official_piapro_instrumental_url": "https://piapro.jp/t/m4r_",
+      "official_instrumental_policy": "商業利用を除き、ご自由にお使いください。 (Free for non-commercial use / utattemita covers)",
+      "hololive_minors_notice_url": "https://hololivepro.com/request-to-minors/",
+      "realtime_youtube_snapshot_2026_12_24": {
+        "view_count": 3004696,
+        "like_count": 84467,
+        "channel_follower_count": 2940000
+      }
+    },
+    "audit_date": "2026-12-24",
+    "primary_credit_sources": [
+      "research/shots/narrative_uhd/uhd_03m49s_credits_full.png (Layer 1: 4K on-screen MV end-credit slate)",
+      "research/phase2/data/youtube_official_meta.json (Layer 2: Official YouTube video description — full Executive/NERD/Recording/Brass credits)"
+    ],
+    "phase1_reference_snapshot": "research/phase1_snapshot/data/discography_credits.json",
+    "evidence_grading_rubric": {
+      "S": "Direct primary evidence: official YouTube description (youtube_official_meta.json), 4K frame/credit verification, official press release, verified direct artist/creator interview quote, or lossless forensic measurement.",
+      "A": "Verified secondary-primary triangulation: creator's official portfolio/agency bio (wakumoto.work, epoch-inc.jp, noonsyo5.com, studio-atmos.jp, nerd-creation.com, lit.link, obake.blue, toki.work), verified cross-work credits on official channels/databases, or direct craft interview on prior works.",
+      "B": "Strong stylistic/structural triangulation across multiple confirmed prior works and direct 4K frame forensics of the MV, without an explicit creator quote naming the specific cut.",
+      "C": "Plausible working hypothesis / structural correlation lacking direct production log or creator confirmation.",
+      "D": "Unverified secondary web claim, rejected machine-translation artifact, or X-platform login-wall blindspot."
+    }
+  },
+  "dual_layer_credit_audit_and_phase1_errata": [
+    {
+      "erratum_id": "E01",
+      "phase1_source": "research/phase1_snapshot/reports/06_career_biography_analysis.md (L105) vs. 4K end-credit slate vs. YouTube official description",
+      "phase1_claim": "星街本人以执行制作人深度介入创意沟通 (without citing an official Executive Producer credit)",
+      "group_f_resolution": "S-GRADE CONFIRMED & ANALYTICALLY REFINED: While the 4K on-screen MV end-credit slate (uhd_03m49s_credits_full.png) lists Suisei solely under VOCAL and LYRICS, the newly retrieved official YouTube description (youtube_official_meta.json) explicitly credits 'Executive Producer：Hoshimachi Suisei' at the apex of the 7-person NERD Inc. agency block (above Creative Producer Masaki Takahashi and Creative Director Sohta Ozawa). Thus her formal Executive Producer authority is S-grade FACT, while analytical rigor still requires distinguishing executive governance (Tier 1) & NERD creative direction (Tier 2) from Wakumoto's storyboard, syo5's drawing craft, Studio Harutonari's pipeline, and TAKU INOUE × Hironao Nagayama's orchestration (Tiers 3–4).",
+      "evidence_grade": "S"
+    },
+    {
+      "erratum_id": "E02",
+      "phase1_source": "research/phase1_snapshot/data/discography_credits.json (key_creator_profiles)",
+      "phase1_claim": "Kazuhiro Niwa (丹羽一広)",
+      "group_f_resolution": "Kanji '丹羽一広' (as well as '丹羽和博', '丹羽和宏', '丹羽一浩', '丹羽一裕', '丹羽和広' found in AI summaries) is NOT verified in any primary Japanese credit. Across youtube_official_meta.json, uhd_03m49s_credits_full.png, obake.blue, signif.jp, falcema.com, ribbon-world.art, demoreel.mov, and RADWIMPS 'You, Like a Star', he is credited exclusively in Latin script as 'Kazuhiro Niwa'. Standardized to 'Kazuhiro Niwa (official romaji credit; kanji unverified in primary sources)'.",
+      "evidence_grade": "S"
+    },
+    {
+      "erratum_id": "E03",
+      "phase1_source": "research/phase1_snapshot/data/discography_credits.json (video_staff.ANIMATOR & COLORIST)",
+      "phase1_claim": "Listed GRAPH77 inline among individual animators and colorists without studio distinction",
+      "group_f_resolution": "GRAPH77 is NOT an individual freelancer; it is 'STUDIO GRAPH77' (graph77.com), a commercial animation studio established by FLAGSHIP LINE specializing in in-between/key animation and finishing/paint—explaining its dual credit under both ANIMATOR and COLORIST.",
+      "evidence_grade": "A"
+    },
+    {
+      "erratum_id": "E04",
+      "phase1_source": "research/phase1_snapshot/data/discography_credits.json (key_creator_profiles.syo5)",
+      "phase1_claim": "Tokyo University of the Arts (Design) graduate",
+      "group_f_resolution": "Incomplete academic lineage. Verified via noonsyo5.com and geidai.ac.jp that syo5 graduated from Tokyo University of the Arts (Design Dept.) AND completed her MFA at the Graduate School of Film and New Media, Dept. of Animation (大学院映像研究科アニメーション専攻修了), creating the indie short '微睡みのヴェヴァラ'.",
+      "evidence_grade": "A"
+    },
+    {
+      "erratum_id": "E05",
+      "phase1_source": "research/phase1_snapshot/data/discography_credits.json (key_creator_profiles.Wakumoto)",
+      "phase1_claim": "General mention of THINKR / FLAT STUDIO / EPOCH without major career-defining credits",
+      "group_f_resolution": "Critical filmography gap filled: Wakumoto was Director of Photography (撮影監督) of loundraw / FLAT STUDIO's theatrical anime 'Summer Ghost' (2021) and photographer on Z-Kai's '一番近くて遠い星' (2021), Visual Director / Live Part Director on Toei Animation's 'Girls Band Cry' (2024), and director of VTuber MVs for KAF ('物語を君へ', 'ありふれてたい'), Harusaruhi ('神作', '逆転', '台風の眼'), and ChroNoiR ('Torpor'). Joined EPOCH / OSERU IMG. in June 2025.",
+      "evidence_grade": "A"
+    },
+    {
+      "erratum_id": "E06",
+      "phase1_source": "Secondary web credit scrapers (dosyahaber.com / scrapbox.io)",
+      "phase1_claim": "Machine back-translations: '脇本知拓', 'スタジオハルカニ', '佐香綾香/迫絢香', '新井蕾/新井香奈/新井伽奈', 'go-shu = シュウ浩嵩'",
+      "group_f_resolution": "All rejected after primary verification: Director = 涌元トモタカ (wakumoto.work); Studio = スタジオ春となり; Ayaka Sakoh = 酒向彩香 (verified in '藍の約束' credits & Tohoku Univ. of Art and Design Nihonga exhibition records); Arai Kana(studioAtmos) [confirmed verbatim in youtube_official_meta.json] = 新井佳奈, Founder of anime background studio Studio Atmos (studio-atmos.jp, distinct from Osaka interior firm studioatmos.jp); go-shu = Tama Art University Media Art graduate ('Defonima'), Coloso Blender×2D instructor, and Studio Harutonari '夏でした。' staff (NOT Zhou Haosong / シュウ浩嵩).",
+      "evidence_grade": "S"
+    },
+    {
+      "erratum_id": "E07",
+      "phase1_source": "research/phase1_snapshot/data/discography_credits.json (Yuika Koyama & Kazuhiro Niwa)",
+      "phase1_claim": "No institutional link noted to prior Suisei/MGO projects",
+      "group_f_resolution": "Major institutional continuity discovered: Yuika Koyama (小山唯香 / KAKE) served as Art Director of Hoshimachi Suisei Arena Tour 2026 'Once Upon a Stellar', and Kazuhiro Niwa served as Motion Graphics Designer on Midnight Grand Orchestra 1st LIVE 'Midnight Mission' (obake.blue / SIGNIF / FALCEMA).",
+      "evidence_grade": "A"
+    },
+    {
+      "erratum_id": "E08",
+      "phase1_source": "research/phase1_snapshot/data/discography_credits.json (tier_3_discrepancies: '斎藤葵')",
+      "phase1_claim": "Excluded alleged second brass player '斎藤葵' as unverified secondary artifact",
+      "group_f_resolution": "S-GRADE RESOLVED & RESTORED: Official YouTube description (youtube_official_meta.json) confirms there ARE TWO trumpeters: 'Trumpet：Tatsuhiko Yoshizawa' (吉澤達彦) AND 'Trumpet：Rintaro Saito' (斎藤凜太郎, Kunitachi College of Music / Newtide Jazz Orchestra lead trumpet alumni). The Phase I snippet '斎藤葵' was a garbled misreading of 斎藤凜太郎.",
+      "evidence_grade": "S"
+    },
+    {
+      "erratum_id": "E09",
+      "phase1_source": "research/phase1_snapshot/data/discography_credits.json & 04_lyrics_intertextuality.md",
+      "phase1_claim": "Tenor Saxophone: 橋本和也 (Kazuya Hashimoto)",
+      "group_f_resolution": "S-GRADE INSTRUMENT CORRECTION: Official YouTube description (youtube_official_meta.json) explicitly credits 'Alto Saxophone：Kazuya Hashimoto' (NOT Tenor Saxophone). Brass/reed quartet is 2 Trumpets + 1 Trombone + 1 Alto Saxophone.",
+      "evidence_grade": "S"
+    },
+    {
+      "erratum_id": "E10",
+      "phase1_source": "Phase I credits (omitted agency & studio engineering layers)",
+      "phase1_claim": "Omitted NERD Inc. 7-person creative/music/business team & Aobadai studio recording team",
+      "group_f_resolution": "S-GRADE ADDITION: Official YouTube description reveals full Studio STELLAR / NERD Inc. governance block (Executive Producer Hoshimachi Suisei; Creative Producer Masaki Takahashi; Creative Director Sohta Ozawa; Music Directors Takuya Nakayama & Toru Iwano; Business Producers Asumi Nishiki, Riko Takahashi, Masafumi Sato) AND full acoustic recording chain at Aobadai studio (Minori Ishikawa, Momone Watanabe) → ex-Aobadai mixing engineer Ayaka Toki (BLOCKPARTY LLC.) → Tsubasa Yamazaki (Flugel Mastering).",
+      "evidence_grade": "S"
+    }
+  ],
+  "four_tier_governance_and_production_ecosystem": {
+    "summary": "'Datte Boku wa' operates via a 4-tier collaborative architecture uniting Hoshimachi Suisei's formal Executive Producer authority, NERD Inc.'s agency creative/music direction (the team behind 'Bibbidiba' and MGO), three intersecting visual/musical auteur networks, and high-precision animation/recording studio pipelines.",
+    "tiers": [
+      {
+        "tier_id": "Tier_1",
+        "name": "Executive & Conceptual Governance",
+        "members": ["Hoshimachi Suisei — Executive Producer, Vocal, Co-Lyricist (Title creator & 4-year Echoes negotiation lead)"],
+        "structural_role": "Formal project sign-off, biographical/artistic direction, utattemita Piapro free-inst policy, and hololive identity continuity."
+      },
+      {
+        "tier_id": "Tier_2",
+        "name": "Studio STELLAR / NERD Inc. Agency Creative & Music Direction",
+        "members": [
+          "Masaki Takahashi / 髙橋政記 (NERD CEO) — Creative Producer (previously EP on MGO; producer of 'Bibbidiba' & PARCO)",
+          "Sohta Ozawa / 大澤創太 (NERD COO, ex-CHOCOLATE Inc.) — Creative Director (CD of 'Bibbidiba', MGO 'Hyper Vip', PARCO)",
+          "Takuya Nakayama / 中山卓哉 (NERD) — Music Director",
+          "Toru Iwano / 岩野徹 (NERD) — Music Director",
+          "Asumi Nishiki / 西輝明日実 (NERD) — Business Producer",
+          "Riko Takahashi / 高橋理子 (NERD) — Business Producer",
+          "Masafumi Sato (NERD) — Business Producer"
+        ],
+        "structural_role": "Professional intermediary layer translating Suisei's executive vision into Echoes label strategy, cross-media brand consistency, and director/studio commissioning."
+      },
+      {
+        "tier_id": "Tier_3",
+        "name": "Intersecting Visual & Musical Auteur Networks (Networks A + B)",
+        "members": [
+          "Network A (Suisei/MGO/Tour Continuity): TAKU INOUE, 永山ひろなお (Hironao Nagayama), Yuika Koyama / 小山唯香 (KAKE — 'Once Upon a Stellar' Art Director), Kazuhiro Niwa (MGO 1st Live MG Designer)",
+          "Network B (THINKR/FLAT STUDIO/KAMITSUBAKI/EPOCH Auteurs): 涌元トモタカ / Tomotaka Wakumoto (Director / Storyboard / Co-Compositor), syo5 (Character Design / CAD / Cover Art), Milk scope (Blender CG)"
+        ],
+        "structural_role": "Independent cinematic, graphic, character-acting, and symphonic-pop authorship."
+      },
+      {
+        "tier_id": "Tier_4",
+        "name": "Production Execution Pipelines (Network C Animation + Aobadai Acoustic Chain)",
+        "members": [
+          "Animation Production: Studio Harutonari (TIMTOM + MatsuSora, go-shu, 酒向彩香, Massy, Ai Yoneto, Tonio, Seikatsuon, sarilita, Harunosuke) + Danemaru / だねまる (A-1/CloverWorks AD) + Studio Atmos / 新井佳奈 + STUDIO GRAPH77 + Hololive/Commercial Sakuga Ring (huamichiki, gashika, kanda you, usahori, higoAraki, NENU, Ray)",
+          "Acoustic Recording & Post Chain: Aobadai studio (Minori Ishikawa / 石川実乃里, Momone Watanabe) + live session ensemble (BOBO, 佐藤帆乃佳, 三品芽生, 渡邉雅弦, 多久潤一朗, 吉澤達彦, 斎藤凜太郎, 高井天音, 橋本和也) → Ayaka Toki / 土岐彩香 (BLOCKPARTY LLC., ex-Aobadai studio) → Tsubasa Yamazaki / 山崎翼 (Flugel Mastering)"
+        ],
+        "structural_role": "High-craft execution balancing indie animation emotional density with commercial studio QA and audiophile orchestral recording."
+      }
+    ]
+  },
+  "executive_and_agency_leadership_nerd": {
+    "company_name_jp": "株式会社NERD (NERD Inc.)",
+    "official_domain": "nerd-creation.com",
+    "founded": "2025-08 (co-founded by Masaki Takahashi & Sohta Ozawa)",
+    "relationship_to_suisei_and_cover": "Operates and manages Hoshimachi Suisei's personal agency 'Studio STELLAR' (announced 2026-03-22) and acts as artist agent for Midnight Grand Orchestra. COVER Corp. (hololive production) invested in NERD Inc. and executed a joint business contract (cover-corp.com, gamebiz.jp, hololivepro.com).",
+    "members_credited_on_datte_boku_wa": [
+      {
+        "credit_name": "Hoshimachi Suisei",
+        "role": "Executive Producer (also Vocal & Co-Lyricist)",
+        "significance": "Notably holds the sole Executive Producer credit on 'Datte Boku wa' (whereas NERD CEO Masaki Takahashi held EP on earlier MGO projects like 'Hyper Vip' and moves here to Creative Producer)—confirming Suisei's formal executive sovereignty over her Echoes major debut.",
+        "evidence_grade": "S"
+      },
+      {
+        "credit_name": "Masaki Takahashi (NERD)",
+        "canonical_jp_name": "髙橋政記",
+        "role": "Creative Producer (NERD Inc. Representative Director / CEO)",
+        "prior_suisei_works": ["星街すいせい『ビビデバ』MV (Producer)", "PARCO『SPECIAL IN YOU.』", "Midnight Grand Orchestra projects"],
+        "evidence_grade": "S"
+      },
+      {
+        "credit_name": "Sohta Ozawa (NERD)",
+        "canonical_jp_name": "大澤創太",
+        "role": "Creative Director (NERD Inc. Co-founder & COO)",
+        "profile": "Born 1996; raised in California & New Jersey; joined CHOCOLATE Inc. during university as Creative Director on global ad/video campaigns before co-founding NERD Inc. in Aug 2025. Frequently collaborates with P.I.C.S. (pics.tokyo).",
+        "prior_suisei_works": ["星街すいせい『ビビデバ』MV (Creative Director)", "PARCO『SPECIAL IN YOU.』", "Midnight Grand Orchestra『Hyper Vip』MV (Creative Director)"],
+        "significance": "Crucial creative intermediary bridging Executive Producer Hoshimachi Suisei and MV Director Tomotaka Wakumoto / Designer Yuika Koyama.",
+        "evidence_grade": "S"
+      },
+      {
+        "credit_name": "Takuya Nakayama (NERD)",
+        "canonical_jp_name": "中山卓哉",
+        "role": "Music Director",
+        "prior_suisei_works": ["Midnight Grand Orchestra『Hyper Vip』/ Studio STELLAR music direction"],
+        "evidence_grade": "S"
+      },
+      {
+        "credit_name": "Toru Iwano (NERD)",
+        "canonical_jp_name": "岩野徹",
+        "role": "Music Director",
+        "prior_suisei_works": ["Midnight Grand Orchestra『Hyper Vip』(Assistant Music Director) / Studio STELLAR music direction"],
+        "evidence_grade": "S"
+      },
+      {
+        "credit_name": "Asumi Nishiki (NERD)",
+        "canonical_jp_name": "西輝明日実",
+        "role": "Business Producer",
+        "prior_suisei_works": ["Midnight Grand Orchestra / Studio STELLAR business production"],
+        "evidence_grade": "S"
+      },
+      {
+        "credit_name": "Riko Takahashi (NERD)",
+        "canonical_jp_name": "高橋理子",
+        "role": "Business Producer",
+        "prior_suisei_works": ["Midnight Grand Orchestra / Studio STELLAR business production"],
+        "evidence_grade": "S"
+      },
+      {
+        "credit_name": "Masafumi Sato (NERD)",
+        "canonical_jp_name": "Masafumi Sato (primary kanji unverified on open web)",
+        "role": "Business Producer",
+        "evidence_grade": "S"
+      }
+    ]
+  },
+  "core_creators": [
+    {
+      "id": "C01",
+      "credit_name_4k": "Tomotaka Wakumoto",
+      "canonical_jp_name": "涌元トモタカ",
+      "aliases": ["WAQ (DJ alias)"],
+      "rejected_misspellings": ["枠元透孝", "和久本智隆", "脇本知拓", "湧本智也", "湧元トモタカ"],
+      "roles_in_work": ["DIRECTOR", "STORYBOARD", "COMPOSITOR (co-credited with Massy)"],
+      "birth_and_education": "Born 1991, Osaka Prefecture; B.F.A. in Oil Painting, Aichi University of the Arts (愛知県立芸術大学 美術学部 油画科専攻卒業).",
+      "career_trajectory": [
+        "Started career as photography/compositing staff (撮影スタッフ) at a Tokyo anime studio, mastering camera work, compositing, and optical effects.",
+        "Worked at creative production company THINKR and loundraw's animation studio FLAT STUDIO.",
+        "Independent freelance video director (2022–2025); selected for '映像作家100人 (Eizo Sakka 100)' (2023, 2024).",
+        "Joined creative company EPOCH Inc. (and its character/illustration studio OSERU IMG.) in June 2025."
+      ],
+      "verified_filmography": [
+        {"year": "2020–2021", "work": "花譜 2nd ONE-MAN LIVE「不可解弐Q1」ED Animation『物語を君へ』", "role": "Co-Director (with asano66, FLAT STUDIO)", "relevance": "Early VTuber concert-climax narrative animation."},
+        {"year": "2021", "work": "Z会 × loundraw『一番近くて遠い星』", "role": "Photography (撮影)", "relevance": "Direct visual precursor: starry sky, youthful isolation, translucent light & dawn hope."},
+        {"year": "2021", "work": "短編劇場アニメ『サマーゴースト (Summer Ghost)』(dir. loundraw, FLAT STUDIO)", "role": "Director of Photography (撮影監督)", "relevance": "Signature mastery of 透過光 (transmitted light), horizontal lens flares, twilight-to-night indigo atmospheric depth, and sparkler/starlight particle bloom."},
+        {"year": "2022", "work": "TVアニメ『てっぺんっ!!!!!!!!!!!!!!!』OP", "role": "Compositor", "relevance": "Commercial anime OP compositing."},
+        {"year": "2024", "work": "TVアニメ『ガールズバンドクライ (Girls Band Cry)』(Toei Animation)", "role": "Visual Director / Live Part Direction (ビジュアルディレクター / ライブパート演出)", "relevance": "Hybrid 3D/2D musical emotion & performance framing; also contributed to Togenashi Togeari MVs ('爆ぜて咲く', '極私的極彩色アンサー')."},
+        {"year": "2024", "work": "ChroNoiR (叶・葛葉)『Torpor』MV (music: Tatsuya Kitani)", "role": "Director / Direction / Compositor", "relevance": "High-contrast VTuber psychological MV blending neon lighting, dark negative space, and motion graphics."},
+        {"year": "2024–2025", "work": "春猿火『神作』『逆転』『台風の眼』 / そらるとりぶ『ユウマガドキ』 / i☆Ris『Let you know!』 / te'resa『#01 Drippin'』 / 苺りなはむ『楽煙』『存分』", "role": "Director / Compositor", "relevance": "Cross-genre mastery spanning KAMITSUBAKI virtual singers, idols, and utaite."},
+        {"year": "2025", "work": "花譜『ありふれてたい』MV (TVアニメ『アルマちゃんは家族になりたい』ED)", "role": "Director", "relevance": "Warm domestic window-light, floating light motes, and everyday intimacy rendered through clean compositing—directly echoed in 'Datte Boku wa' Verse 1 bedroom & finale."}
+      ],
+      "signature_visual_grammar": [
+        "FLAT STUDIO-lineage optical compositing: razor-sharp horizontal anamorphic lens flares (uhd_03m21s, uhd_03m42s), soft atmospheric 透過光 (transmitted light) wrapping silhouettes, and luminous stardust bloom.",
+        "Ultra-clean digital substrate: zero synthetic film grain (forensic AV1 film_grain_flag = 0) and 21.36% pixel-identical holds without artificial camera jitter.",
+        "Seamless hybrid 2D/3D/MG choreography: 24fps 3D camera pans and orbital pull-backs (Shot #69: 19.542s continuous pull-back, 87.2% on 1s) integrated cleanly with 2s/3s cel animation.",
+        "Graphic split-screen & spatial transitions: organic S-curve split-screen (uhd_02m07s) and locomotive horizontal wipe transitions (Shot #33, #34).",
+        "Nocturnal indigo-cyan vs. golden dawn thermal polarity derived from oil-painting color theory and anime DoP training."
+      ],
+      "dec_2026_post_release_comment_status": "No public post-release director's note or storyboard breakdown indexed on open web (wakumoto.work / epoch-inc.jp / news media) as of 2026-12-24; X account posts are gated behind X login wall (logged as Blindspot B01).",
+      "evidence_grade": "A",
+      "sources": ["wakumoto.work", "epoch-inc.jp", "eizo100.jp", "flatstudio.jp", "loundraw.jp", "allcinema.net", "prtimes.jp"]
+    },
+    {
+      "id": "C02",
+      "credit_name_4k": "syo5",
+      "canonical_jp_name": "syo5",
+      "aliases": [],
+      "roles_in_work": ["CHARACTER DESIGNER", "CHIEF ANIMATION DIRECTOR", "SINGLE COVER ART ILLUSTRATION"],
+      "birth_and_education": "B.F.A. in Design & M.F.A. in Animation, Graduate School of Film and New Media, Tokyo University of the Arts (東京藝術大学デザイン科卒業・大学院映像研究科アニメーション専攻修了).",
+      "career_trajectory": [
+        "Created graduation/student short animation '微睡みのヴェヴァラ' at Tokyo Geidai, establishing a narrative worldbuilding ethos.",
+        "Active across novel cover illustration (e.g., 『道然寺さんの双子探偵』, interviewed in depth by bookwall.jp) and music-video animation direction.",
+        "Selected in '映像作家100人 (eizo100.jp)'; became a go-to auteur for introspective idol and virtual-singer animated MVs (2021–2026)."
+      ],
+      "verified_filmography": [
+        {"year": "Student/Indie", "work": "『微睡みのヴェヴァラ』", "role": "Director / Animation", "relevance": "Geidai animation foundation emphasizing temporal flow and quiet atmosphere."},
+        {"year": "2021-06", "work": "カンザキイオリ『不器用な男』MV", "role": "Animation Director", "relevance": "Emotional fragility and KAMITSUBAKI/VOCALOID-adjacent storytelling."},
+        {"year": "2022", "work": "V.W.P『再会』MV (TVアニメ『マブラヴ オルタネイティヴ』2期ED)", "role": "Animation Director", "relevance": "Direct KAMITSUBAKI virtual-singer group MV lineage (shared network with Wakumoto)."},
+        {"year": "2024–2025", "work": "TAK『numb numb』MV", "role": "Character Design / Chief Animation Director", "relevance": "Exact same dual credit (Char. Design / CAD) held in 'Datte Boku wa'."},
+        {"year": "2025-06", "work": "アイドルマスター シャイニーカラーズ『Pioneer Impact』(アンティーカ×シーズ) 2DMV", "role": "Illustration & Animation", "relevance": "High-impact idol narrative 2D MV."},
+        {"year": "2026-01", "work": "初星学園 / 月村手毬『一体いつから』Official MV (学園アイドルマスター)", "role": "Director / Illustration / Animation", "relevance": "Crucial same-year stylistic control sample: introspective idol MV depicting vulnerability, cold shadow vs. piercing hope light, and emotional micro-acting."}
+      ],
+      "signature_visual_grammar": [
+        "Verified craft philosophy (bookwall.jp interview): deliberately favors 'a slightly wistful expression, with a hint of shadow yet hope shining through' (少し憂いの表情、少し影がありつつも希望がさしてくるようなイメージ) over simplistic bright optimism.",
+        "Delicate colored lineart (色トレス): verified in 4K frames (uhd_00m45s, uhd_03m13s) — zero harsh black outlines; hair traced in deep slate-cerulean, skin/jawline traced in warm rose-terracotta/umber that dissolves softly under backlit bloom.",
+        "Signature cheek blush hatching: verified in uhd_03m13s_running_dawn_smile.png — 7–9 fine near-vertical diagonal pencil-like blush strokes rather than airbrushed ovals.",
+        "Signature iris microstructure: verified in uhd_00m54s_eye_star_tear.png — fine radial/vertical tick-hatching along the lower luminous iris crescent, layered star catchlights, and sparse delicate lower eyelashes.",
+        "Unified print-to-motion character acting: serving as Cover Art Illustrator + Character Designer + Chief Animation Director ensures total visual continuity between the single jacket and MV."
+      ],
+      "dec_2026_post_release_comment_status": "Official press releases (ototoy.jp, lisani.jp) confirm syo5's newly drawn cover art; no public Dec 2026 design notes or character model sheets indexed outside X login wall (logged as Blindspot B02).",
+      "evidence_grade": "A",
+      "sources": ["noonsyo5.com", "bookwall.jp", "geidai.ac.jp", "eizo100.jp", "kai-you.net", "ototoy.jp", "lisani.jp", "sgasakura.com"]
+    },
+    {
+      "id": "C03",
+      "credit_name_4k": "Studio Harutonari / TIMTOM",
+      "canonical_jp_name": "スタジオ春となり / TIMTOM",
+      "aliases": ["ティムトム"],
+      "roles_in_work": ["ANIMATION PRODUCTION (Studio Harutonari)", "ANIMATION PRODUCER (TIMTOM)"],
+      "profile": "Indie animation collective founded around director Arato Tsumori (新渡つもり) and music composer/producer TIMTOM, uniting aspiring student animators and frontline commercial creators via crowdfunded and artist-collaborative pipelines.",
+      "verified_filmography": [
+        {"year": "2024-09", "work": "自主制作短編アニメ『藍の約束 (The Boy and the Witch)』(~16 min)", "role": "Production / Producer & Music (TIMTOM)", "relevance": "Flagship indie anime establishing the studio's painterly 3D-retouch and light-heavy digital cel workflow. Direct staff overlap with 'Datte Boku wa': TIMTOM, MatsuSora, 酒向彩香 (Ayaka Sakoh), まっしー (Massy), よねとあい (Ai Yoneto)."},
+        {"year": "2025-09", "work": "オリジナルアニメーションMV『夏でした。』(Vocal: 力石好乃)", "role": "Production / Co-Director & Music (TIMTOM) with MatsuSora", "relevance": "Direct commercial-grade MV proving ground. Direct staff overlap with 'Datte Boku wa': TIMTOM, MatsuSora, go-shu, Tonio, sarilita, Harunosuke."},
+        {"year": "2024–2025", "work": "劇中歌スペシャルMV『群青』 & 関連MV (e.g. Shooting Star)", "role": "Production / Editing (Massy) / Animation (Seikatsuon)", "relevance": "Additional confirmation of recurring Harutonari contributor pool."}
+      ],
+      "signature_workflow_grammar": [
+        "3D-base matte painterly retouching ('3D素材のレタッチ'): documented in animeanime.jp interview on '藍の約束' — interior scenes and complex props (e.g., bedroom, vintage Art Deco train in uhd_02m39s) start from 3D geometry (Blender) and are heavily overpainted/retouched so backgrounds harmonize seamlessly with cel colors.",
+        "Light-integrated key animation: documented in animeanime.jp — highlights, bounce light (照り返し), and rim light (リムライト) are drawn directly at the genga stage with full color-composite awareness.",
+        "Unified digital pipeline (LO/genga-to-douga reuse) enabling indie-scale teams to deliver high-sheet-count climactic cuts ('激重カット') while clean-up stages add nuance to facial acting.",
+        "Decoupled 24fps compositing + 2s/3s cel cadence: quantitatively proven in 'Datte Boku wa' (visual_summary.json) — 43.61% of frames are 1s CG/camera moves, 23.19% on 2s, 11.18% on 3s, yielding an effective non-CG cel redraw rate of 8.60 fps inside a silky 24.000 fps CFR container."
+      ],
+      "dec_2026_post_release_comment_status": "Studio Harutonari & TIMTOM are credited across MV, YouTube official description, and press coverage; no dedicated Dec 2026 making-of article published yet as of 2026-12-24 (logged as Blindspot B03).",
+      "evidence_grade": "A",
+      "sources": ["animeanime.jp", "branc.jp", "creators-station.jp", "camp-fire.jp", "tunecore.co.jp", "animestyle.jp", "youtube.com"]
+    },
+    {
+      "id": "C04",
+      "credit_name_4k": "Danemaru",
+      "canonical_jp_name": "だねまる",
+      "rejected_misspellings": ["種丸", "丹羽丸"],
+      "roles_in_work": ["ANIMATION DIRECTOR (作画監督)"],
+      "profile": "Freelance commercial anime animator primarily active at A-1 Pictures and CloverWorks; explicitly lists '星街すいせい『だって僕は』MV（作画監督）' on official lit.link portfolio.",
+      "verified_filmography": [
+        {"year": "2023–2026", "work": "『Fate/strange Fake』(A-1 Pictures)", "role": "Sub Character Design / Animation Director / Chief Animation Director", "relevance": "High-spec commercial character correction (作監修正) credentials."},
+        {"year": "Various", "work": "『Fate/Grand Order』関連アニメーション", "role": "Key Animation / Animation Direction", "relevance": "Precision cel drawing under dense effects."},
+        {"year": "2026-12", "work": "星街すいせい『だって僕は』MV", "role": "Animation Director", "relevance": "Acts as crucial technical bridge translating syo5's delicate illustration-derived character sheets across 12 diverse indie/web-gen animators."}
+      ],
+      "evidence_grade": "S",
+      "sources": ["lit.link", "keyframe-staff-list.com", "uhd_03m49s_credits_full.png", "youtube_official_meta.json"]
+    },
+    {
+      "id": "C05",
+      "credit_name_4k": "Milk scope",
+      "canonical_jp_name": "Milk scope",
+      "roles_in_work": ["CG ARTIST"],
+      "profile": "Blender-based 3DCG artist, animator, and compositor featured in '映像作家100人 (eizo100.jp)' and ichiziku.co; handles modeling, 3D animation, and compositing across music videos.",
+      "verified_filmography": [
+        {"year": "2024–2025", "work": "星野源『Glitch』MV", "role": "Character Modeling", "relevance": "Major-label Japanese pop MV 3D modeling."},
+        {"year": "2024–2025", "work": "原因は自分にある。『ニヒリズムプリズム』MV", "role": "CG Designer", "relevance": "Stylized MV CGI design."},
+        {"year": "2026-12", "work": "星街すいせい『だって僕は』MV", "role": "CG Artist", "relevance": "Responsible for core 3D assets (astronomical train, bedroom/platform camera-base geometry, astrolabe/armillary sphere sequences such as Shot #52) integrated into Harutonari's painterly retouch pipeline."}
+      ],
+      "evidence_grade": "A",
+      "sources": ["eizo100.jp", "ichiziku.co", "namu.wiki", "uhd_03m49s_credits_full.png", "youtube_official_meta.json"]
+    },
+    {
+      "id": "C06",
+      "credit_name_4k": "Massy",
+      "canonical_jp_name": "まっしー (Massy)",
+      "roles_in_work": ["COMPOSITOR (co-credited with Tomotaka Wakumoto)"],
+      "profile": "Compositor and video editor embedded in Studio Harutonari's production roster.",
+      "verified_filmography": [
+        {"year": "2024-09", "work": "スタジオ春となり『藍の約束』", "role": "Photography / Compositing (撮影 — lead position in credit list)", "relevance": "Direct Studio Harutonari compositing lead."},
+        {"year": "2024–2025", "work": "スタジオ春となり劇中歌スペシャルMV関連", "role": "Editing / Compositing", "relevance": "Recurring Studio Harutonari MV post-production."},
+        {"year": "2026-12", "work": "星街すいせい『だって僕は』MV", "role": "Compositor (with Tomotaka Wakumoto)", "relevance": "Executes compositing workflow alongside Director/Co-Compositor Wakumoto."}
+      ],
+      "evidence_grade": "A",
+      "sources": ["youtube.com", "uhd_03m49s_credits_full.png", "youtube_official_meta.json"]
+    },
+    {
+      "id": "C07",
+      "credit_name_4k": "Kazuhiro Niwa",
+      "canonical_jp_name": "Kazuhiro Niwa (公式クレジットは英語表記；一次漢字表記未確定)",
+      "unverified_secondary_kanji_variants": ["丹羽一広 (Phase I)", "丹羽和博", "丹羽和宏", "丹羽一浩", "丹羽一裕", "丹羽和広"],
+      "roles_in_work": ["LYRIC DESIGNER"],
+      "profile": "Japanese Motion Graphics Designer and Title/Lyric Designer collaborating with Tokyo creative teams RIBBON (ribbon-world.art), SIGNIF / FALCEMA (obake.blue), and CEKAI (demoreel.mov).",
+      "verified_filmography": [
+        {"year": "2024", "work": "Midnight Grand Orchestra 1st LIVE『Midnight Mission』", "role": "Motion Graphics Designer", "relevance": "MAJOR CONTINUITY FINDING: Prior visual collaborator inside the Hoshimachi Suisei × TAKU INOUE (MGO) production circle!"},
+        {"year": "2024–2026", "work": "HUMAN MADE × SHAKE SHACK PV / Kao 'MEMEME' / i.Adore 'IDOLIZE' MV (via RIBBON)", "role": "Motion Designer", "relevance": "High-fashion/minimalist motion typography & graphic restraint."},
+        {"year": "2024–2025", "work": "CES HD Hyundai / Porsche × L'Art De L'Automobile (with CEKAI / Kazuhiko Hiramaki)", "role": "Motion Designer", "relevance": "Sleek architectural/editorial spatial motion graphics."},
+        {"year": "2026-10", "work": "RADWIMPS『汝、星のごとく (You, Like a Star)』Official MV", "role": "Title Design", "relevance": "Published two months before 'Datte Boku wa'; confirms specialization in literary/star-themed cinematic title & typography design."},
+        {"year": "2026-12", "work": "星街すいせい『だって僕は』MV", "role": "Lyric Designer", "relevance": "Orchestrated the MV's ultra-thin luminous white Mincho typography, L/R negative-space spatial bracketing (11 zones), and exactly 4 structural vertical-text (縦書き) narrative pivots (L03, L21, L27–28, L31–32), including overriding database line-breaks at L20–L21 to match Suisei's vocal breath."}
+      ],
+      "typography_attribution_verdict": "High-fashion minimalist editorial restraint and negative-space lyric choreography reflect Niwa's established RIBBON/CEKAI/SIGNIF design grammar (Category III), while the exact 4-point vertical hinge placement—especially splitting L21 'だからいまもここにいる' along Wakumoto's S-curve seam (uhd_02m07s)—is bespoke shot-locked collaboration with Wakumoto's storyboard (Category II). Frame-level comparison against RADWIMPS 'You, Like a Star' remains an open verification item (Blindspot B05).",
+      "evidence_grade": "A",
+      "sources": ["obake.blue", "falcema.com", "signif.jp", "ribbon-world.art", "demoreel.mov", "youtube.com", "uhd_03m49s_credits_full.png", "youtube_official_meta.json"]
+    },
+    {
+      "id": "C08",
+      "credit_name_4k": "Yuika Koyama (KAKE)",
+      "canonical_jp_name": "小山唯香 (KAKE)",
+      "rejected_misspellings": ["小山唯花"],
+      "roles_in_work": ["DESIGNER"],
+      "profile": "Japanese Graphic Designer and Art Director associated with creative label/collective KAKE; works across music-video graphics, live tour branding, corporate identity, and spatial design (eizo100.jp, wantedly.com, noren-showcase.jp).",
+      "verified_filmography": [
+        {"year": "2026-09 to 2026-11", "work": "HOSHIMACHI SUISEI ARENA TOUR 2026 'Once Upon a Stellar'", "role": "Art Director", "relevance": "MAJOR CONTINUITY FINDING: Served as Art Director for the very arena tour at whose Fukuoka finale 'Datte Boku wa' was announced—ensuring cohesive brand/emblem design from tour to major-debut single."},
+        {"year": "Various", "work": "Cainz MV / commercial design, manimani branding, Kyoto Komamehan / Nakamura spatial graphics", "role": "Art Director / Graphic Designer", "relevance": "Broad typographic, logo, and tactile graphic craft."},
+        {"year": "2026-12", "work": "星街すいせい『だって僕は』MV", "role": "Designer", "relevance": "Responsible for graphic design assets including the luminous comet-flourish calligraphic title emblem 'だって僕は' (uhd_00m16s, uhd_03m49s) and swash-initial serif end-credit layout."}
+      ],
+      "evidence_grade": "A",
+      "sources": ["wikipedia.org", "eizo100.jp", "wantedly.com", "noren-showcase.jp", "keyframe-staff-list.com", "uhd_03m49s_credits_full.png", "youtube_official_meta.json"]
+    },
+    {
+      "id": "C09",
+      "credit_name_4k": "TAKU INOUE",
+      "canonical_jp_name": "TAKU INOUE",
+      "roles_in_work": ["LYRICS (co-credited with Hoshimachi Suisei)", "MUSIC", "ARRANGEMENT (co-credited with Hironao Nagayama)", "SOUND PRODUCE", "GUITAR & BASS"],
+      "profile": "Composer, arranger, sound producer, and DJ; core musical collaborator of Hoshimachi Suisei since 2021 ('3時12分', 'Stellar Stellar', Midnight Grand Orchestra, '綺麗事').",
+      "cross_work_musical_signatures": [
+        "Fast-tempo rock/dance-orchestra drive (~176–178 BPM: 'Stellar Stellar' 178 BPM, 'Datte Boku wa' 176.000 BPM).",
+        "Ambivalent maj7 / add9 tension voicings and unresolved floating cadences (documented across 'Stellar Stellar', '3時12分', and iDOLM@STER Cinderella Girls compositions) — proving the unresolved Dbmaj7 outro in 'Datte Boku wa' is part of his broader harmonic lexicon, purposefully re-contextualized here for 'unfinished journey' meaning.",
+        "Trademark 'トメハネ (tome-hane)' crisp release/editing philosophy: in a Real Sound Ableton Live interview, TAKU INOUE stated he boldly chops/edits even live-recorded string waveforms for razor-sharp rhythmic stops and flicks.",
+        "Explicit delegation of labyrinthine symphonic complexity ('複雑怪奇にしてほしい') to longtime arranger partner Hironao Nagayama."
+      ],
+      "evidence_grade": "S",
+      "sources": ["realsound.jp", "natalie.mu", "barks.jp", "thefirsttimes.jp", "music.apple.com", "uta-net.com", "youtube_official_meta.json"]
+    },
+    {
+      "id": "C10",
+      "credit_name_4k": "Hironao Nagayama",
+      "canonical_jp_name": "永山ひろなお",
+      "roles_in_work": ["ARRANGEMENT (co-credited with TAKU INOUE)", "PIANO"],
+      "profile": "Keyboardist, arranger, and strings arranger; institutional orchestral-pop partner of TAKU INOUE across 2022–2026 projects both inside and OUTSIDE the Hoshimachi Suisei catalog.",
+      "verified_cross_artist_collaborations_with_taku_inoue": [
+        {"year": "2022", "work": "Midnight Grand Orchestra『Highway』(Overture)", "role": "Strings Arrangement (+ Live Keyboard)"},
+        {"year": "2023", "work": "Midnight Grand Orchestra『Midnight Mission』/『Starpeggio』", "role": "Strings Arrangement & Piano / Co-Composer"},
+        {"year": "2023–2024", "work": "kz × TAKU INOUE『クロスロード』", "role": "Strings Arrangement"},
+        {"year": "2024–2025", "work": "さくらみこ『PON-DERFUL!!!』", "role": "Co-Arrangement / Orchestration with TAKU INOUE"},
+        {"year": "2026-05", "work": "Orangestar『Petals / 花筏』(TVアニメ『春夏秋冬代行者 春の舞』主題歌)", "role": "Co-Arrangement with TAKU INOUE (confirmed in natalie.mu interview)"},
+        {"year": "2026", "work": "『ray 超かぐや姫！Version』(アニメ映画『超かぐや姫！』ED, ニコニコ動画アワード2026大賞)", "role": "Strings Arrangement (Arrangement: TAKU INOUE; Strings: CHICA Strings)"},
+        {"year": "2026-12", "work": "星街すいせい『だって僕は』", "role": "Co-Arrangement & Piano (leading live strings, dual-trumpet + trombone + alto-sax horn quartet, and flute session at Aobadai studio)"}
+      ],
+      "evidence_grade": "S",
+      "sources": ["realsound.jp", "natalie.mu", "denfaminicogamer.jp", "music.apple.com", "uta-net.com", "youtube_official_meta.json"]
+    }
+  ],
+  "extended_crew_roster": {
+    "animators_12": [
+      {
+        "credit_name": "go-shu",
+        "entity_type": "individual",
+        "network_cluster": "Network_C (Studio Harutonari regular)",
+        "verified_profile_and_works": "Tama Art University (多摩美術大学 Information Design / Media Art) graduate ('Defonima', excellence award); Coloso instructor ('Blender×2D: 3D空間で魅了するアクションアニメーション演出術'); Character Draft, Storyboard, 1st Key Animation & 3D on Studio Harutonari's '夏でした。' (2025.09). NOT Zhou Haosong (シュウ浩嵩).",
+        "harutonari_overlap": true,
+        "hololive_prior_overlap": false,
+        "dec_2026_part_attribution_status": "Not publicly indexed on open web (X login-wall blindspot).",
+        "evidence_grade": "A",
+        "sources": ["coloso.jp", "tamabi.ac.jp", "youtube.com"]
+      },
+      {
+        "credit_name": "MatsuSora",
+        "entity_type": "individual",
+        "network_cluster": "Network_C (Studio Harutonari core)",
+        "verified_profile_and_works": "Animator, 3DCG artist, and director; Co-Director (with TIMTOM) of Studio Harutonari's '夏でした。' (2025.09), and 2nd Key Animator / In-betweener / Paint on Studio Harutonari's '藍の約束' (2024.09).",
+        "harutonari_overlap": true,
+        "hololive_prior_overlap": false,
+        "dec_2026_part_attribution_status": "Not publicly indexed on open web (X login-wall blindspot).",
+        "evidence_grade": "A",
+        "sources": ["youtube.com", "animestyle.jp", "keyframe-staff-list.com"]
+      },
+      {
+        "credit_name": "gashika",
+        "entity_type": "individual",
+        "network_cluster": "Network_C (Hololive & Indie MV ring)",
+        "verified_profile_and_works": "Indie/MV animator ('がしか'); credited on hololive dreams '怪宴スペクタクル (KaienSpectacle)' MV alongside huamichiki.",
+        "harutonari_overlap": false,
+        "hololive_prior_overlap": true,
+        "dec_2026_part_attribution_status": "Not publicly indexed on open web (X login-wall blindspot).",
+        "evidence_grade": "A",
+        "sources": ["keyframe-staff-list.com"]
+      },
+      {
+        "credit_name": "kanda you",
+        "canonical_jp_name": "神多洋",
+        "entity_type": "individual",
+        "network_cluster": "Network_B/C bridge (Commercial anime + KAMITSUBAKI + Gakuen iDOLM@STER)",
+        "verified_profile_and_works": "Commercial & MV animator; credits include TV anime '【推しの子】' S3, '光が死んだ夏', '神の庭付き楠木邸' (OP KA), 'きみが死ぬまで恋をしたい' (2KA), 'Fate/Grand Order' 10th Anniversary Movie (KA & Color Design — overlaps with Arai Kana), KAMITSUBAKI Harusaruhi '心獣' illustration, and Gakuen iDOLM@STER MV.",
+        "harutonari_overlap": false,
+        "hololive_prior_overlap": false,
+        "dec_2026_part_attribution_status": "Not publicly indexed on open web (X login-wall blindspot).",
+        "evidence_grade": "A",
+        "sources": ["bangumi.tv", "andraft.com", "kimishinu-anime.com", "kamitsubaki.jp"]
+      },
+      {
+        "credit_name": "huamichiki",
+        "canonical_jp_name": "ふあみちき",
+        "entity_type": "individual",
+        "network_cluster": "Network_C (Hololive MV ring)",
+        "verified_profile_and_works": "Hololive & indie MV key animator; credited on Omaru Polka '燦然燃焼' MV (Key Animation) and hololive dreams '怪宴スペクタクル' MV (Animator).",
+        "harutonari_overlap": false,
+        "hololive_prior_overlap": true,
+        "dec_2026_part_attribution_status": "Not publicly indexed on open web (X login-wall blindspot).",
+        "evidence_grade": "A",
+        "sources": ["keyframe-staff-list.com", "bangumi.tv", "seesaawiki.jp", "youtube.com"]
+      },
+      {
+        "credit_name": "Tonio",
+        "entity_type": "individual",
+        "network_cluster": "Network_C (Studio Harutonari circle)",
+        "verified_profile_and_works": "Dual-credited as BOTH Animator and Colorist in 'Datte Boku wa'; active within Studio Harutonari's indie animation MV circle ('夏でした。' / '藍の約束' orbit).",
+        "harutonari_overlap": true,
+        "hololive_prior_overlap": false,
+        "dec_2026_part_attribution_status": "Not publicly indexed on open web (X login-wall blindspot).",
+        "evidence_grade": "B",
+        "sources": ["youtube.com", "uhd_03m49s_credits_full.png"]
+      },
+      {
+        "credit_name": "Seikatsuon",
+        "canonical_jp_name": "生活音",
+        "entity_type": "individual",
+        "network_cluster": "Network_C (Studio Harutonari collaborator)",
+        "verified_profile_and_works": "Indie animator collaborating on Studio Harutonari-linked animated MVs (e.g., 'Shooting Star (MV)' on keyframe-staff-list.com).",
+        "harutonari_overlap": true,
+        "hololive_prior_overlap": false,
+        "dec_2026_part_attribution_status": "Not publicly indexed on open web (X login-wall blindspot).",
+        "evidence_grade": "A",
+        "sources": ["keyframe-staff-list.com"]
+      },
+      {
+        "credit_name": "NENU",
+        "entity_type": "individual",
+        "network_cluster": "Network_C (Commercial & indie freelance sakuga)",
+        "verified_profile_and_works": "Freelance animator credited for Key Animation and 2nd Key Animation across domestic/international commercial and indie anime (bangumi.tv).",
+        "harutonari_overlap": false,
+        "hololive_prior_overlap": false,
+        "dec_2026_part_attribution_status": "Not publicly indexed on open web (X login-wall blindspot).",
+        "evidence_grade": "B",
+        "sources": ["bangumi.tv", "uhd_03m49s_credits_full.png"]
+      },
+      {
+        "credit_name": "GRAPH77",
+        "canonical_jp_name": "STUDIO GRAPH77 (FLAGSHIP LINE)",
+        "entity_type": "studio",
+        "network_cluster": "Network_C (Commercial animation studio support)",
+        "verified_profile_and_works": "Commercial animation studio established by FLAGSHIP LINE (graph77.com); specializes in in-between/key animation and finishing/paint for TV anime (e.g. '勇者パーティを追い出された器用貧乏' OP) and MVs. Dual-credited under ANIMATOR and COLORIST.",
+        "harutonari_overlap": false,
+        "hololive_prior_overlap": false,
+        "dec_2026_part_attribution_status": "Studio-level credit; no cut breakdown published.",
+        "evidence_grade": "A",
+        "sources": ["graph77.com", "uhd_03m49s_credits_full.png"]
+      },
+      {
+        "credit_name": "usahori",
+        "canonical_jp_name": "ウサホリ",
+        "entity_type": "individual",
+        "network_cluster": "Network_C (Web-gen / eizo100 indie sakuga)",
+        "verified_profile_and_works": "Selected in '映像作家100人 (eizo100.jp)'; acclaimed for indie Touhou Project animations ('鬼は逃走', 'hitohira') and climax-scene key animation on Genshin Impact Official PV '満ちる月影の彼方'.",
+        "harutonari_overlap": false,
+        "hololive_prior_overlap": false,
+        "dec_2026_part_attribution_status": "Not publicly indexed on open web (X login-wall blindspot).",
+        "evidence_grade": "A",
+        "sources": ["eizo100.jp", "fanbox.cc"]
+      },
+      {
+        "credit_name": "Ray",
+        "entity_type": "individual",
+        "network_cluster": "Network_C (Unverified independent bio due to common Latin handle)",
+        "verified_profile_and_works": "Verified in 4K MV end credits & YouTube official description as Animator; due to generic 3-letter handle 'Ray' and X login wall, independent filmography could not be unambiguously disambiguated without risking false conflation.",
+        "harutonari_overlap": null,
+        "hololive_prior_overlap": null,
+        "dec_2026_part_attribution_status": "Disambiguation blindspot (Blindspot B04).",
+        "evidence_grade": "D",
+        "sources": ["uhd_03m49s_credits_full.png", "youtube_official_meta.json"]
+      },
+      {
+        "credit_name": "higoAraki",
+        "entity_type": "individual",
+        "network_cluster": "Network_C (Theatrical & MV freelance sakuga)",
+        "verified_profile_and_works": "Commercial & MV key animator credited on theatrical film '劇場版モノノケ 唐傘 (Mononoke the Movie: Phantom in the Rain, 2024)' (keyframe-staff-list.com).",
+        "harutonari_overlap": false,
+        "hololive_prior_overlap": false,
+        "dec_2026_part_attribution_status": "Not publicly indexed on open web (X login-wall blindspot).",
+        "evidence_grade": "A",
+        "sources": ["keyframe-staff-list.com"]
+      }
+    ],
+    "background_artists_5": [
+      {
+        "credit_name": "Sanmen",
+        "canonical_jp_name": "Sanmen",
+        "verified_profile_and_works": "Verified 4K & YouTube official credit as Background Artist; independent commercial anime filmography not publicly indexed beyond artist/illustration handles (X login-wall blindspot).",
+        "evidence_grade": "D",
+        "sources": ["uhd_03m49s_credits_full.png", "youtube_official_meta.json"]
+      },
+      {
+        "credit_name": "Mizuki Hoshino",
+        "canonical_jp_name": "星野瑞樹 (probable reading; unverified in primary portfolio)",
+        "verified_profile_and_works": "Verified 4K & YouTube official credit as Background Artist; primary Japanese portfolio / prior anime BG filmography not publicly indexed on open web as of 2026-12-24.",
+        "evidence_grade": "D",
+        "sources": ["uhd_03m49s_credits_full.png", "youtube_official_meta.json"]
+      },
+      {
+        "credit_name": "Ayaka Sakoh",
+        "canonical_jp_name": "酒向彩香",
+        "rejected_misspellings": ["佐香綾香", "迫絢香"],
+        "verified_profile_and_works": "Tohoku University of Art & Design Nihonga (Japanese painting / 日本画コース) graduate; Background Artist on Studio Harutonari's '藍の約束' (2024.09) and background/paint collaborator on Yoshitoshi Shinomiya (四宮義俊)-related anime projects.",
+        "harutonari_overlap": true,
+        "evidence_grade": "A",
+        "sources": ["turn-around.jp", "youtube.com", "main.jp"]
+      },
+      {
+        "credit_name": "Arai Kana(studioAtmos)",
+        "canonical_jp_name": "新井佳奈 (Studio Atmos 代表)",
+        "rejected_misspellings": ["新井蕾", "新井香奈", "新井伽奈"],
+        "verified_profile_and_works": "Official YouTube description explicitly confirms affiliation 'Arai Kana(studioAtmos)'. Founder/CEO of anime background studio 'Studio Atmos' (studio-atmos.jp); Art Director of ReGLOSS 'Midsummer Citrus' MV (hololive DEV_IS!), 'ざつ旅-That's Journey-', NIKKE 2026 Summer Event PV; Assistant Art Director on 'ブルーロック' Ep. 13–23 & 'てんぷる'; Background Art on 'Fate/Grand Order' 10th Anniversary PV & Aqours Finale Live KV.",
+        "hololive_prior_overlap": true,
+        "evidence_grade": "S",
+        "sources": ["youtube_official_meta.json", "studio-atmos.jp"]
+      },
+      {
+        "credit_name": "Yoakeno",
+        "canonical_jp_name": "Yoakeno",
+        "verified_profile_and_works": "Verified 4K & YouTube official credit as Background Artist; independent portfolio/prior anime BG filmography not publicly indexed outside X login wall.",
+        "evidence_grade": "D",
+        "sources": ["uhd_03m49s_credits_full.png", "youtube_official_meta.json"]
+      }
+    ],
+    "colorists_5": [
+      {"credit_name": "sarilita", "notes": "Studio Harutonari finishing/paint circle (MV & indie anime paint credits).", "harutonari_overlap": true, "evidence_grade": "B"},
+      {"credit_name": "Ai Yoneto", "notes": "Studio Harutonari paint/finishing contributor ('藍の約束' 仕上げ credit 'よねと / あい' & '夏でした。' orbit).", "harutonari_overlap": true, "evidence_grade": "A"},
+      {"credit_name": "GRAPH77", "notes": "STUDIO GRAPH77 (FLAGSHIP LINE) commercial paint/finishing team.", "harutonari_overlap": false, "evidence_grade": "A"},
+      {"credit_name": "Tonio", "notes": "Dual-credited Animator & Colorist in Studio Harutonari circle.", "harutonari_overlap": true, "evidence_grade": "B"},
+      {"credit_name": "Harunosuke", "notes": "Studio Harutonari finishing/paint contributor (はるのすけ / 春之助).", "harutonari_overlap": true, "evidence_grade": "B"}
+    ],
+    "s_grade_verified_music_performers_and_audio_engineering": {
+      "verification_source": "research/phase2/data/youtube_official_meta.json (official YouTube description)",
+      "rhythm_and_keys": [
+        {"role": "Guitar & Bass", "credit": "TAKU INOUE"},
+        {"role": "Drum", "credit": "BOBO"},
+        {"role": "Piano", "credit": "Hironao Nagayama (永山ひろなお)"}
+      ],
+      "woodwinds_and_strings": [
+        {"role": "Flute (YouTube credit: Flute; Apple Music also notes Piccolo)", "credit": "Junichiro Taku (多久潤一朗)"},
+        {"role": "Violin", "credit": "Honoka Sato (佐藤帆乃佳)"},
+        {"role": "Viola", "credit": "Mei Mishina (三品芽生)"},
+        {"role": "Cello", "credit": "Masao Watanabe (渡邉雅弦)"}
+      ],
+      "horn_section_4piece_corrected": [
+        {"role": "Trumpet (1st)", "credit": "Tatsuhiko Yoshizawa (吉澤達彦)"},
+        {"role": "Trumpet (2nd) [S-GRADE RESTORED — resolves Phase I '斎藤葵' error]", "credit": "Rintaro Saito (斎藤凜太郎)", "profile": "Kunitachi College of Music graduate; former lead trumpet of Newtide Jazz Orchestra; studio horn player (Toko Furuuchi Billboard Live, DIALOGUE+ 'NOVEL+', Shironeko Project)."},
+        {"role": "Trombone", "credit": "Amane Takai (高井天音)"},
+        {"role": "Alto Saxophone [S-GRADE CORRECTED from Phase I 'Tenor Saxophone']", "credit": "Kazuya Hashimoto (橋本和也)"}
+      ],
+      "recording_mixing_mastering_chain": [
+        {"role": "Recording Studio", "credit": "Aobadai studio (青葉台スタジオ)"},
+        {"role": "Recording Engineer", "credit": "Minori Ishikawa (石川実乃里 / Aobadai studio)"},
+        {"role": "Recording Assistant Engineer", "credit": "Momone Watanabe (Aobadai studio)"},
+        {"role": "Mixed by", "credit": "Ayaka Toki / 土岐彩香 (BLOCKPARTY LLC. — former Aobadai studio engineer, toki.work; frequent Suisei & TAKU INOUE mix engineer)"},
+        {"role": "Mastering", "credit": "Tsubasa Yamazaki / 山崎翼 (Flugel Mastering — tsubasayamazaki.jp; recurring Suisei & TAKU INOUE mastering engineer)"}
+      ]
+    }
+  },
+  "tripartite_attribution_matrix": [
+    {
+      "item_id": "A01",
+      "element": "Executive Producer Sovereignty ('Executive Producer：Hoshimachi Suisei') & Major-Debut Concept",
+      "category": "I_artist_originated",
+      "primary_owner": "星街すいせい (Hoshimachi Suisei — Executive Producer)",
+      "evidence_grade": "S",
+      "mv_reference": "Official YouTube description (youtube_official_meta.json) + Studio STELLAR / Echoes launch",
+      "supporting_evidence": "S-grade confirmed verbatim in youtube_official_meta.json: Hoshimachi Suisei holds the sole 'Executive Producer' credit at the apex of the NERD Inc. agency block (while NERD CEO Masaki Takahashi steps to Creative Producer). Confirms her formal executive sign-off over the entire release.",
+      "overinterpretation_pitfall_debunked": "Being Executive Producer proves top-level creative governance and approval—NOT that Suisei personally storyboarded camera moves, drew visual ciphers, or dictated individual animators' optical/typographic habits."
+    },
+    {
+      "item_id": "A02",
+      "element": "Song Title 'だって僕は' ('Because I Am...') & Delayed Answer Concept to 'Stellar Stellar'",
+      "category": "I_artist_originated",
+      "primary_owner": "星街すいせい (Hoshimachi Suisei)",
+      "evidence_grade": "S",
+      "mv_reference": "00:16 Title emblem; 03:20–03:25 L40 'だって僕は星だから'; YouTube tag 'Because I Am...'",
+      "supporting_evidence": "Confirmed directly across natalie.mu, ototoy.jp, barks.jp, and YouTube official metadata: Suisei conceived the title herself and anchored the song as an answer to 'Stellar Stellar' ('本当に大切なものは目に見えないみたいなんだ' → what is that precious thing?).",
+      "overinterpretation_pitfall_debunked": "None — solidly primary-verified artist intent."
+    },
+    {
+      "item_id": "A03",
+      "element": "Co-Lyricist Autobiographical Voice (~50% lyrics) & Anti-'綺麗事' Continuity",
+      "category": "I_artist_originated",
+      "primary_owner": "星街すいせい (with TAKU INOUE co-editing)",
+      "evidence_grade": "S",
+      "mv_reference": "All 42 lyric lines; especially L20 '綺麗な言葉じゃ足りないこと', L26 '僕だけの「らしい」答えを'",
+      "supporting_evidence": "Confirmed by YouTube official description, Uta-Net, Apple Music co-lyric credits, and Suisei's own release commentary stating she wrote roughly half the lyrics reflecting her candid post-Budokan/Studio STELLAR doubts and resolve.",
+      "overinterpretation_pitfall_debunked": "Avoid attributing 100% of every lexical phrase solely to Suisei; TAKU INOUE is equal co-lyricist and structured the rhythmic phrasing and 'Stellar Stellar' parallel hooks."
+    },
+    {
+      "item_id": "A04",
+      "element": "Retaining VTuber Identity & Defending Utattemita/Fan-Cover Culture (Piapro Free Inst + Hololive Notice)",
+      "category": "I_artist_originated",
+      "primary_owner": "星街すいせい (4-year negotiation with Sony Music / Echoes + COVER/NERD joint agreement)",
+      "evidence_grade": "S",
+      "mv_reference": "YouTube description: 'Inst：https://piapro.jp/t/m4r_ 商業利用を除き、ご自由にお使いください。' & 'https://hololivepro.com/request-to-minors/'",
+      "supporting_evidence": "Double S-grade confirmation: both her interview testimony (4-year Echoes negotiation to keep utattemita/derivative works unrestricted) AND direct material proof in the official YouTube description publishing the free Piapro instrumental alongside the hololivepro.com link.",
+      "overinterpretation_pitfall_debunked": "Grounds the major-debut anime MV format in concrete institutional policy rather than vague speculation."
+    },
+    {
+      "item_id": "A05",
+      "element": "Agency Creative & Music Direction Layer (NERD Inc.: Sohta Ozawa CD / Masaki Takahashi CP / Nakayama & Iwano MDs)",
+      "category": "hybrid_I_plus_II",
+      "primary_owner": "株式会社NERD (Sohta Ozawa, Masaki Takahashi, Takuya Nakayama, Toru Iwano) operating under Executive Producer Hoshimachi Suisei",
+      "evidence_grade": "S",
+      "mv_reference": "Official YouTube description NERD 7-person block",
+      "supporting_evidence": "S-grade confirmed via youtube_official_meta.json, nerd-creation.com, and tech.ac.jp: the exact same Creative Director (Sohta Ozawa) and Creative Producer (Masaki Takahashi) who engineered 2024's 'Bibbidiba' MV & MGO 'Hyper Vip' steer the brand/creative bridge between Suisei and the external MV/music specialists.",
+      "overinterpretation_pitfall_debunked": "Closes a major blindspot in fan criticism: creative choices are mediated through a seasoned Tokyo creative agency (NERD), not transmitted telepathically from singer to key animators."
+    },
+    {
+      "item_id": "A06",
+      "element": "Asymmetric Grey Plaid Outfit Preserving Teshima Nari's 2019 Classic Hololive Outfit DNA",
+      "category": "hybrid_I_plus_II",
+      "primary_owner": "星街すいせい / NERD Creative Direction (continuity brief) + syo5 (costume redesign execution)",
+      "evidence_grade": "A",
+      "mv_reference": "00:16, 00:45, 01:04, 02:07, 03:21",
+      "supporting_evidence": "Preserves every iconic anchor of Teshima Nari's Dec 2019 hololive default costume (grey tartan plaid, white shirt, blue tie, beret with crown, star choker, blue side-tail) while syo5 modernizes it with asymmetric flowing hem, twin blue belts, and fingerless gloves.",
+      "overinterpretation_pitfall_debunked": "Do not treat the outfit purely as syo5's invention or purely as Suisei's self-sketch: brand-DNA preservation reflects artist/NERD positioning, while the sculptural silhouette & indigo palette belong to syo5's design craft."
+    },
+    {
+      "item_id": "A07",
+      "element": "Selection of 16 Real Biographical Photo Motifs (Tetris, Stellar Recording, Vocal Surgery/Car, Budokan, etc.)",
+      "category": "hybrid_I_plus_II",
+      "primary_owner": "星街すいせい (EP) & NERD / Studio STELLAR Archive (biographical source curation) + Tomotaka Wakumoto (0.375s rapid-montage & narrative sequencing)",
+      "evidence_grade": "A",
+      "mv_reference": "01:58–02:14 (P01–P16); 03:55 Finale Corkboard",
+      "supporting_evidence": "With Suisei's S-grade Executive Producer credit and NERD Creative Director Sohta Ozawa onboard, archival sourcing/approval clearly involves Suisei & Studio STELLAR; however, the exact 0.375s montage pacing, train-wipe cuts, and juxtaposition remain Wakumoto's directorial storyboard authorship (specific meeting logs remain Blindspot B06).",
+      "overinterpretation_pitfall_debunked": "Replaces binary 'all Suisei' vs 'zero Suisei' with accurate division between executive curation/approval and cinematic montage authorship."
+    },
+    {
+      "item_id": "A08",
+      "element": "Tour-to-Single Visual Identity Bridge ('Once Upon a Stellar' → 'Datte Boku wa' Calligraphic Emblem)",
+      "category": "hybrid_I_plus_II",
+      "primary_owner": "Studio STELLAR / NERD Project Continuity + Yuika Koyama (KAKE)",
+      "evidence_grade": "A",
+      "mv_reference": "00:16 Title logo; 03:49 End-credit star mic & swash serif layout",
+      "supporting_evidence": "Yuika Koyama (KAKE) was Art Director of Arena Tour 2026 'Once Upon a Stellar' and carried directly into the MV as Designer, linking the Cinderella/star-storybook tour universe into the single's calligraphic emblem.",
+      "overinterpretation_pitfall_debunked": "Shows the visual continuity between tour and MV is an institutional Art-Direction pipeline choice managed by Studio STELLAR/NERD, not an accidental coincidence."
+    },
+    {
+      "item_id": "A09",
+      "element": "Spatial Topology: Bedroom ≡ Galactic Express → Broken Rail Terminus → Dawn Meadow → 19.54s Cosmic Pull-Back",
+      "category": "II_auteur_invention",
+      "primary_owner": "涌元トモタカ (Tomotaka Wakumoto — Director & Storyboard)",
+      "evidence_grade": "A",
+      "mv_reference": "00:20–01:08, 02:27–02:44, 02:55–03:42 (Shot #69: 19.542s)",
+      "supporting_evidence": "No lyric mentions a train, broken rails, corkboard, or meadow; Wakumoto is solely credited as DIRECTOR and STORYBOARD. Translating internal career stagnation and major-debut uncertainty into a locomotive whose rails end in mid-air before walking on foot into dawn is pure directorial cinema.",
+      "overinterpretation_pitfall_debunked": "Prevents projecting Kenji Miyazawa ('Night on the Galactic Railroad') as an intentional lyric citation by Suisei—the railway metaphor is Wakumoto's visual storyboard translation of her 'star/journey' lyrics."
+    },
+    {
+      "item_id": "A10",
+      "element": "Memory-Container Framing: Star-Chart Desk, Astrolabe Pocket Watch, and Final Silent Corkboard",
+      "category": "II_auteur_invention",
+      "primary_owner": "涌元トモタカ (Storyboard) + syo5 / Studio Harutonari BG team",
+      "evidence_grade": "B",
+      "mv_reference": "00:05, 01:57, 02:07, 03:55 (7.14s silent corkboard)",
+      "supporting_evidence": "Visual bookending (desk starchart → corkboard → pocket watch → silent corkboard) belongs to Wakumoto's storyboarding and visual-architecture authorship; absent from audio lyrics.",
+      "overinterpretation_pitfall_debunked": "Must be analyzed as Wakumoto's narrative framing device rather than literal documentary photography from Suisei's room."
+    },
+    {
+      "item_id": "A11",
+      "element": "Organic S-Curve Split-Screen (02:07) Paired with Vertical Lyric Override at L20–L21",
+      "category": "II_auteur_invention",
+      "primary_owner": "涌元トモタカ (Director/Compositor) × Kazuhiro Niwa (Lyric Designer)",
+      "evidence_grade": "S",
+      "mv_reference": "02:07 (uhd_02m07s_split_pocketwatch.png)",
+      "supporting_evidence": "Direct 4K pixel & audio collation proves Kazuhiro Niwa placed 'だからいまもここにいる' vertically along Wakumoto's S-curve seam, breaking L20–L21 differently from UtaTen/Oricon ('綺麗な言葉じゃ足りないことだから / いまもここにいる') to lock directly onto Suisei's vocal breath pause.",
+      "overinterpretation_pitfall_debunked": "Demonstrates active interpretive authorship by the MV director and lyric designer—not passive subtitle burn-in."
+    },
+    {
+      "item_id": "A12",
+      "element": "4-Point Structural Vertical-Text (縦書き) Pivot Architecture in MV Lyrics",
+      "category": "II_auteur_invention",
+      "primary_owner": "Kazuhiro Niwa (Lyric Designer) × 涌元トモタカ (Storyboard)",
+      "evidence_grade": "A",
+      "mv_reference": "L03 (00:28), L21 (02:07), L27–L28 (02:31–02:34), L31–L32 (02:47–02:51)",
+      "supporting_evidence": "Full 42-line audit of lyrics_aligned.json proves vertical Mincho appears at exactly 4 psychological/structural hinges (crossed-out draft, S-curve declaration, ochikabi onset, pre-climax 'ねえ 聞いてよ' whisper).",
+      "overinterpretation_pitfall_debunked": "Distinguishes bespoke narrative typography choreography (Category II) from Niwa's general choice of minimalist thin Mincho font (Category III)."
+    },
+    {
+      "item_id": "A13",
+      "element": "Zero-Modulation Final Chorus Restraint & 200-Second Delayed Title Reveal",
+      "category": "II_auteur_invention",
+      "primary_owner": "TAKU INOUE (Composer/Co-Lyricist) × 星街すいせい (Co-Lyricist)",
+      "evidence_grade": "S",
+      "mv_reference": "S10 Final Chorus (173.6–198.5s, stays in Ab major) → S11 Coda L40 (200.2s)",
+      "supporting_evidence": "Acoustic verification confirms 0-semitone modulation (r=0.962 pitch-class continuity) and exact 200.2s delay before completing 'だって僕は星だから', defying generic J-pop +1 semitone anime-OP clichés.",
+      "overinterpretation_pitfall_debunked": "Compositional architecture crafted specifically for this song's delayed-answer narrative."
+    },
+    {
+      "item_id": "A14",
+      "element": "Cover Art & MV Micro-Acting Tone: 'Wistful Shadow with Hope Shining Through'",
+      "category": "hybrid_II_plus_III",
+      "primary_owner": "syo5 (Character Design / Chief Animation Director / Cover Art)",
+      "evidence_grade": "A",
+      "mv_reference": "00:34, 00:45, 00:54, 03:13, 03:21 & Single Jacket",
+      "supporting_evidence": "Matches syo5's verbatim bookwall.jp interview statement ('少し憂いの表情、少し影がありつつも希望がさしてくるようなイメージ') AND her Jan 2026 Gakuen iDOLM@STER MV '一体いつから' (same bittersweet idol vulnerability).",
+      "overinterpretation_pitfall_debunked": "Debunks claims that the melancholic restraint in Suisei's expressions is a secret distress signal unique to Suisei's 2026 psyche—it is syo5's signature aesthetic sensibility chosen specifically because it resonates with the song."
+    },
+    {
+      "item_id": "A15",
+      "element": "Horizontal Anamorphic Lens Flares, Backlit 透過光 Bloom & Starry Particle Trails",
+      "category": "III_team_craft_grammar",
+      "primary_owner": "涌元トモタカ (Tomotaka Wakumoto — FLAT STUDIO / Summer Ghost DoP lineage)",
+      "evidence_grade": "A",
+      "mv_reference": "01:08, 02:07, 03:13, 03:21, 03:42 (dual horizontal flares)",
+      "supporting_evidence": "Directly continuous with Wakumoto's Director of Photography craft on loundraw's 'Summer Ghost' (2021), Z-Kai '一番近くて遠い星' (2021), and KAF 'ありふれてたい' (2025).",
+      "overinterpretation_pitfall_debunked": "OVER-INTERPRETATION WARNING: Do NOT read every horizontal lens flare or backlit halo as a 'custom comet-tail cipher encoded solely for Suisei'—it is Wakumoto's standard FLAT STUDIO-lineage compositing signature."
+    },
+    {
+      "item_id": "A16",
+      "element": "Ultra-Clean Zero-Grain Digital Substrate (AV1 film_grain_flag = 0; 21.36% Pixel-Exact Holds)",
+      "category": "III_team_craft_grammar",
+      "primary_owner": "涌元トモタカ & Massy (Compositors)",
+      "evidence_grade": "S",
+      "mv_reference": "Full 5,769 frames (forensics_bitstream.json & visual_summary.json)",
+      "supporting_evidence": "Direct bitstream forensics confirm zero synthetic film grain and mathematically clean static holds—standard modern Japanese digital-native anime MV compositing favored by Wakumoto and Studio Harutonari.",
+      "overinterpretation_pitfall_debunked": "OVER-INTERPRETATION WARNING: Avoid claiming the absence of film grain symbolizes 'virtual/digital purity vs. analog human imperfection' without acknowledging it is standard clean digital compositing across Wakumoto's & Harutonari's oeuvre."
+    },
+    {
+      "item_id": "A17",
+      "element": "Colored Lineart (色トレス), Vertical-Hatch Cheek Blush & Radial Iris Tick-Lines",
+      "category": "III_team_craft_grammar",
+      "primary_owner": "syo5 (Character Design / Chief Animation Director) + Danemaru (AD)",
+      "evidence_grade": "A",
+      "mv_reference": "00:45 (warm coral lineart), 00:54 (lower iris tick-hatching), 03:13 (8 diagonal blush strokes)",
+      "supporting_evidence": "Verified in 4K frames and consistent across syo5's cross-work portfolio ('一体いつから', 'Pioneer Impact', '再会', '不器用な男', book covers).",
+      "overinterpretation_pitfall_debunked": "OVER-INTERPRETATION WARNING: Do NOT interpret the iris tick-lines or vertical blush strokes as bespoke symbolic codes unique to 'Datte Boku wa'—they are syo5's recognizable personal drawing handwriting."
+    },
+    {
+      "item_id": "A18",
+      "element": "3D-Base Matte Painterly Retouching ('3D素材のレタッチ') & Genga-Stage Rim/Bounce Light",
+      "category": "III_team_craft_grammar",
+      "primary_owner": "Studio Harutonari (TIMTOM, MatsuSora, go-shu, 酒向彩香) + Milk scope (CG) + Studio Atmos (新井佳奈)",
+      "evidence_grade": "A",
+      "mv_reference": "00:05, 00:30–00:32 bedroom, 01:08 & 02:39 Art Deco train, 03:21 meadow",
+      "supporting_evidence": "Explicitly documented as Studio Harutonari's core production workflow in animeanime.jp & branc.jp interviews on '藍の約束' (2024) and go-shu's Coloso Blender×2D course.",
+      "overinterpretation_pitfall_debunked": "OVER-INTERPRETATION WARNING: The painterly matte 3D look of the bedroom and train is Studio Harutonari's house pipeline (plus Nihonga-trained 酒向彩香 & Studio Atmos BG polish), NOT an allegory of '3D VTuber polygon meets 2D soul'."
+    },
+    {
+      "item_id": "A19",
+      "element": "24fps 3D/Compositing Camera Base (43.61% on 1s) Overlaid with 2s/3s Hand-Drawn Cel (8.60 fps effective)",
+      "category": "III_team_craft_grammar",
+      "primary_owner": "Studio Harutonari + 涌元トモタカ + Milk scope",
+      "evidence_grade": "S",
+      "mv_reference": "Full MV cadence (visual_summary.json: on_1s_camera_cg=43.61%, on_2s=23.19%, on_3s=11.18%)",
+      "supporting_evidence": "Standard modern hybrid Japanese anime/MV production efficiency (and explicitly described in Harutonari's '藍の約束' digital workflow) where smooth 24fps After Effects/Blender camera motion carries 8–12fps expressive character animation.",
+      "overinterpretation_pitfall_debunked": "OVER-INTERPRETATION WARNING: Do NOT over-read the frame-rate decoupling between background camera (24fps) and character acting (on 2s/3s) as a philosophical 'temporal rift between cosmic eternity and human mortality'—it is textbook anime compositing craft."
+    },
+    {
+      "item_id": "A20",
+      "element": "Ultra-Thin White Mincho Font & Minimalist L/R Negative-Space Framing",
+      "category": "III_team_craft_grammar",
+      "primary_owner": "Kazuhiro Niwa (Lyric Designer — RIBBON / SIGNIF / MGO lineage)",
+      "evidence_grade": "B",
+      "mv_reference": "L01, L02, L05–L07, L09–L10, L22–L23, L25–L26, L30, L40",
+      "supporting_evidence": "Consistent with contemporary Japanese prestige anime-MV / fashion-editorial motion typography practiced by RIBBON/CEKAI/SIGNIF designers and Kazuhiro Niwa's literary-cinematic title work (e.g. RADWIMPS 'You, Like a Star', MGO 'Midnight Mission').",
+      "overinterpretation_pitfall_debunked": "OVER-INTERPRETATION WARNING: Thin white Mincho and clean L/R flanking around a centered face are widespread high-end J-pop/editorial lyric-design grammar—NOT a secret 'parenthetical prison' invented exclusively for Suisei (actual literal brackets appear only where lyrics contain 「らしい」 or “大切なもの”)."
+    },
+    {
+      "item_id": "A21",
+      "element": "Live Symphonic Strings + 4-Piece Horn Section (2 Tp + Tb + Alto Sax) + Aobadai Acoustic Chain & 'トメハネ' Editing",
+      "category": "III_team_craft_grammar",
+      "primary_owner": "TAKU INOUE × 永山ひろなお + Aobadai studio (Minori Ishikawa) → Ayaka Toki (ex-Aobadai) → Tsubasa Yamazaki",
+      "evidence_grade": "S",
+      "mv_reference": "Full arrangement & audiophile live room acoustics (youtube_official_meta.json)",
+      "supporting_evidence": "Documented across TAKU INOUE's Real Sound interview ('複雑怪奇にしてほしい' + 'トメハネ' string editing), non-Suisei 2026 releases by the exact same duo (Orangestar 'Petals / 花筏', 'ray 超かぐや姫！Version'), AND the recurring Aobadai studio → ex-Aobadai mixer 土岐彩香 (BLOCKPARTY LLC.) → 山崎翼 (Flugel Mastering) engineering chain across Suisei/TAKU INOUE discography.",
+      "overinterpretation_pitfall_debunked": "OVER-INTERPRETATION WARNING: The symphonic-pop lushness, crisp rhythmic string-stabs, and warm live room clarity represent the established 2022–2026 TAKU INOUE × Hironao Nagayama × Aobadai/Toki/Yamazaki house sound—NOT a one-off orchestration invented solely once for Suisei."
+    },
+    {
+      "item_id": "A22",
+      "element": "Unresolved IVmaj7 (Dbmaj7) Piano Decay Outro & Tension-Rich Harmonic Palette",
+      "category": "hybrid_II_plus_III",
+      "primary_owner": "TAKU INOUE × 永山ひろなお (cross-work harmonic habit deployed for bespoke 'unfinished journey' meaning)",
+      "evidence_grade": "A",
+      "mv_reference": "03:45–03:53 (Outro B solo piano Dbmaj7 decay into 7.14s silence)",
+      "supporting_evidence": "Multiple music-theory analyses of TAKU INOUE's catalog confirm frequent maj7/add9 voicings and floating non-tonic endings as a personal harmonic signature (Category III), here deliberately paired with Hironao Nagayama's upper-register piano arpeggio echoing 'Stellar Stellar's opening piano to signify an open-ended major-debut future (Category II).",
+      "overinterpretation_pitfall_debunked": "Balances poetic interpretation with stylistic reality: it works brilliantly as an open-ended narrative gesture precisely because unresolved maj7 resonance is already in TAKU INOUE's core harmonic toolkit."
+    }
+  ],
+  "x_platform_and_archive_blindspots": [
+    {
+      "blindspot_id": "B01",
+      "target": "涌元トモタカ (Tomotaka Wakumoto) Dec 2026 X posts & storyboard commentary",
+      "reason": "X (x.com) enforces strict login wall; open-web search engines had not indexed his Dec 9–24, 2026 post-release commentary or wakumoto.work update as of 2026-12-24.",
+      "required_verification_path": "Direct authenticated X lookup on Wakumoto's official handle or future EPOCH / wakumoto.work WORKS archive update."
+    },
+    {
+      "blindspot_id": "B02",
+      "target": "syo5 Dec 2026 X posts, character model sheets (設定画), & cover-art concept notes",
+      "reason": "X login wall; noonsyo5.com had not yet published a dedicated Dec 2026 'Datte Boku wa' making-of page indexed by web search.",
+      "required_verification_path": "Direct authenticated X lookup on syo5's account or future noonsyo5.com / magazine interview."
+    },
+    {
+      "blindspot_id": "B03",
+      "target": "12 Animators, 5 BG Artists, 5 Colorists, Danemaru, Milk scope, Massy, TIMTOM — shot-by-shot part attributions (担当カット) and raw genga (原画) uploads",
+      "reason": "Japanese MV animators routinely post genga GIFs and cut attributions exclusively on X right after MV release; search-engine indexing of X posts is blocked, and sakugabooru / keyframe-staff-list.com had only indexed full credit lists (not per-cut breakdowns) as of 2026-12-24.",
+      "required_verification_path": "Direct authenticated X search for 「だって僕は 原画」「だって僕は 担当」「だって僕は 背景」 across each credited handle."
+    },
+    {
+      "blindspot_id": "B04",
+      "target": "Individual filmographies of Ray (Animator), Sanmen, Mizuki Hoshino, Yoakeno (Background Artists), and primary kanji of Masafumi Sato (NERD)",
+      "reason": "Common or lightly indexed handles without public non-X portfolio pages; deliberately left unattributed rather than risking false conflation.",
+      "required_verification_path": "Direct X / Pixiv / ArtStation or NERD corporate profile verification."
+    },
+    {
+      "blindspot_id": "B05",
+      "target": "Frame-by-frame visual comparison of Kazuhiro Niwa's RADWIMPS 'You, Like a Star' (Oct 2026) & MGO 'Midnight Mission' (2024) typography vs. 'Datte Boku wa'",
+      "reason": "Credits are verified (YouTube / obake.blue / SIGNIF), but local video frames of those external works are not in the scratch workspace.",
+      "required_verification_path": "Side-by-side frame capture of RADWIMPS '汝、星のごとく' MV and MGO 1st LIVE Blu-ray/stream."
+    },
+    {
+      "blindspot_id": "B06",
+      "target": "Internal communication logs between Executive Producer Hoshimachi Suisei, Creative Director Sohta Ozawa (NERD), and MV Director Tomotaka Wakumoto regarding the 16 biographical photos",
+      "reason": "While Suisei's Executive Producer credit and Ozawa's Creative Director credit are now S-grade verified, no published production interview details the exact division of photo-picking duties as of 2026-12-24.",
+      "required_verification_path": "Monitor post-release media (CGWORLD, Febri, Natalie, Branc, Suisei commemorative stream)."
+    }
+  ],
+  "open_research_leads": [
+    {
+      "lead_id": "L01",
+      "title": "From 'Bibbidiba' (2024) to 'Datte Boku wa' (2026): NERD Inc. (Sohta Ozawa × Masaki Takahashi) Creative-Direction Evolution",
+      "description": "Compare how NERD's Creative Director Sohta Ozawa & Creative Producer Masaki Takahashi shifted from hyper-kinetic live-action/2D viral choreography ('Bibbidiba') to restrained theatrical anime auteurism ('Datte Boku wa') as Hoshimachi Suisei formally stepped into the Executive Producer seat."
+    },
+    {
+      "lead_id": "L02",
+      "title": "Tour-to-MV Design Continuity via Yuika Koyama (KAKE)",
+      "description": "Compare the typography, star emblems, and Cinderella storybook motifs of Hoshimachi Suisei Arena Tour 2026 'Once Upon a Stellar' (Art Director: Yuika Koyama / KAKE) directly against 'Datte Boku wa's title emblem and end-credit swash serif system."
+    },
+    {
+      "lead_id": "L03",
+      "title": "MGO-to-Solo Motion Typography Continuity via Kazuhiro Niwa",
+      "description": "Audit Midnight Grand Orchestra 1st LIVE 'Midnight Mission' stage motion graphics (where Kazuhiro Niwa was Motion Graphics Designer under SIGNIF/FALCEMA) to test whether thin Mincho spacing and star-field lyric cues migrated directly into 'Datte Boku wa'."
+    },
+    {
+      "lead_id": "L04",
+      "title": "Direct Optical Lineage: loundraw × Wakumoto '一番近くて遠い星' / 'Summer Ghost' → 'Datte Boku wa'",
+      "description": "Conduct side-by-side photometric analysis of Wakumoto's 2021 FLAT STUDIO DoP lighting (horizontal anamorphic flares, dusk-to-dawn indigo/gold LUTs, sparkling light particles) against 'Datte Boku wa' Shots #25, #52, #68–70."
+    },
+    {
+      "lead_id": "L05",
+      "title": "2026 Twin-Idol Introspective MVs by syo5: '一体いつから' (Jan 2026) vs. 'だって僕は' (Dec 2026)",
+      "description": "Bookending 2026, syo5 shaped two major introspective Japanese idol MVs (Gakuen iDOLM@STER Tsukimura Temari '一体いつから' and Hoshimachi Suisei 'だって僕は'); comparative micro-acting analysis cleanly separates syo5's auteur idiom from franchise-specific biography."
+    }
+  ],
+  "sources_registry": [
+    {"id": "F00", "domain": "youtube.com (local S-grade archive)", "title": "Official YouTube Video Metadata & Full Description — だって僕は / 星街すいせい(official) [vPuFd6XJcM4] (research/phase2/data/youtube_official_meta.json)", "checked_date": "2026-12-24", "url": "https://www.youtube.com/watch?v=vPuFd6XJcM4"},
+    {"id": "F01", "domain": "wakumoto.work", "title": "Tomotaka Wakumoto Official Portfolio (涌元トモタカ)", "checked_date": "2026-12-24", "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwcyAbB1WK5G3gr6rFsXqpl8nP717ah8C9uiDPuZ0QqFNX3Ime3KnUyztLirfLndlvhToEs5yMptDq8WPhaXGmaoNjzM8wUMhf7ENG"},
+    {"id": "F02", "domain": "epoch-inc.jp", "title": "EPOCH Inc. Member Profile — Tomotaka Wakumoto (joined June 2025, OSERU IMG., WORKS)", "checked_date": "2026-12-24", "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFV6cqvVfKduV4MXGYh5uK_m8x-yA7c_MJt3nWxeIo0k4_iTrFkelBlPYr8Lom36sn_xUgqxrRFwApAzQTSt0zgwU-7Kwh2aKPdOsdku3r2Fffz9v2JJyUVwQ=="},
+    {"id": "F03", "domain": "flatstudio.jp", "title": "FLAT STUDIO — Summer Ghost (撮影監督: 涌元トモタカ) & Z-Kai 一番近くて遠い星 & 花譜 物語を君へ", "checked_date": "2026-12-24", "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJAvnPYpumRKY_wK1hbUDqXIvdbL4wqLLzRIMaYxQQXIll7KQLP8GrNdldS5VihF05pxz6NqrGJJuorOQlqCTHLsqXLC7GaSMbGk2n_u0uRvB9VQeLU4FCh5jDR97RBxcheLXPO-ZGOS5UQYw5r3_MEQruqkAWv_s="},
+    {"id": "F04", "domain": "allcinema.net", "title": "allcinema Staff Database — 涌元トモタカ (サマーゴースト 撮影監督 / ガールズバンドクライ ビジュアルディレクター)", "checked_date": "2026-12-24", "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHgjmpI00z1b0oLNUwwVmPl2BIQVpM4j00LjVP21vdIMMnTo66gf_Q1u93yicSYnheZbOKyItEwwr4PRoyYUTSCpiLmDyCkAzyp8RIFRsBSdkl0HLAgB4Q5Trih8FQ9"},
+    {"id": "F05", "domain": "eizo100.jp", "title": "映像作家100人 — 涌元トモタカ / syo5 / Milk scope / usahori / Yuika Koyama", "checked_date": "2026-12-24", "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9nnd7clUWzQq7TUsR5R0nSElCHo3IaUHW7V2pxe_ABpXwz4lifcdFbzfzTEb-kbsKwMh0n6_E76HrLjwojYhEo241k7z4NPL21tJnPhXhRDJbP-Um2ZQeyFAxd_L6eQA1KA=="},
+    {"id": "F06", "domain": "noonsyo5.com", "title": "syo5 Official Website (Profile & Works Archive)", "checked_date": "2026-12-24", "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0Jj2zFUxH3KNpcXOnPh_7dQiTejWzdcJF0bz9q84bZczlfUUa6-C2L348UcobpMFVFbxzl0qzxmeo7P1eQWKB6VDXtGoQeaksyiBQ0buKoKg="},
+    {"id": "F07", "domain": "bookwall.jp", "title": "ブックウォール — イラストレーター syo5さんインタビュー（前編・後編）", "checked_date": "2026-12-24", "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVQIDDnUimMaOI1moI-crQUGCXxK5hISJTdc638BFHdWnEmYZPVbKmEoowv6LotO4Pqb0jiiDwz_Ti3LRYnG1JTRKHmxQJZ23GnHUIv3EEVAc7ouMjzh7Qq3-NTaVZK58="},
+    {"id": "F08", "domain": "geidai.ac.jp", "title": "東京藝術大学 大学院映像研究科アニメーション専攻 — syo5 関連記録", "checked_date": "2026-12-24", "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhY1eCKifQW9IbKbjvo_63CaRu_DEj0IkzGuCkQktIi7h7nW9iU3Og9llzhDiZhodn03wABpH7THZhsqqizn36zJjB--ZA3NdB7m3BijH6G8nhgYArs09hSAmUCQGpL9ynjXCrOmtk"},
+    {"id": "F09", "domain": "animeanime.jp", "title": "アニメ！アニメ！ — スタジオ春となり『藍の約束』制作フロー・作画・3Dレタッチインタビュー", "checked_date": "2026-12-24", "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQErzUttIJh60TNNjrJfnfRPMHPZ3HfZOTtWj0RdfvR4DU15BoWHGcvTAK6t1zFkMtStrcES9LC_WZyZasodhxwJuGbTYMptJXNOtJeCt5Rw8dpArddy8BNoQLyUbwQb3rZMtIz0UY4QLZM="},
+    {"id": "F10", "domain": "branc.jp / creators-station.jp", "title": "Branc & クリエイターズステーション — スタジオ春となり（TIMTOM・新渡つもり）『藍の約束』特集", "checked_date": "2026-12-24", "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFEKJbWXYRS0ONYd8tvsOBheOmRjeLryoQbEZ6eknjW-FLE01T4l-8atuMQTghLdn889xGcOebr0ZhC_o3mTe80MgxVQZ3mv3oFtWN2QZPI_b3ZoM5br7AhGKLspbnZl7lGWyo="},
+    {"id": "F11", "domain": "lit.link", "title": "だねまる (Danemaru) 公式ワークス一覧（星街すいせい『だって僕は』MV 作画監督 / Fate/strange Fake）", "checked_date": "2026-12-24", "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhSYOWrVUZW5yEoLp9MR4h1SPUll6u114XN9iJwKZEcy2ydIzPwuYY8QL0WphaAPLYF_YNOs-AY_0_yG2HoN0qDdRkfxhf_2Wv0-HLD1Wz"},
+    {"id": "F12", "domain": "obake.blue / signif.jp / falcema.com", "title": "Midnight Grand Orchestra 1st LIVE『Midnight Mission』Credits — Motion Graphics Designer: Kazuhiro Niwa", "checked_date": "2026-12-24", "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENSAivbZUsFq0MYJ-fxVOd2nEe6xjIX2jiPqJmh6GquL44f_vMubUpsekPl2EE1EJeBhZ5Al_x5u04cgjxHTTz3KpoZfUfdQ_B2YeDNzi7RDHYAT3hHIlGycvq4WD2yw=="},
+    {"id": "F13", "domain": "ribbon-world.art / demoreel.mov", "title": "Kazuhiro Niwa Motion Design Credits (HUMAN MADE × SHAKE SHACK, Kao MEMEME, i.Adore IDOLIZE, CEKAI)", "checked_date": "2026-12-24", "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhOmn7SgLQ4aofpNVyqcOmUHx5aXyavAoCxO-RJVOHdNstWvOGdUjy-bo-VhCHdDq7nnQxzNs6xT7A1jEypl0Xjpn-Mat5_w5IDkrdB8E="},
+    {"id": "F14", "domain": "youtube.com", "title": "RADWIMPS『汝、星のごとく / You, Like a Star』Official MV (Oct 2026) — Title Design: Kazuhiro Niwa", "checked_date": "2026-12-24", "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFGJHQ0YrH4caRSxUAmopbOFVlSapWl9DK5EG7nULo0IcJse3Ri5uKUXVvx3W1zvQMF69_0Rdlz9N9j1MDNLiYGaTR3hUIpTSYeiT68Dhm8Jee8MrgCbV86XHyZNbIYDxLr"},
+    {"id": "F15", "domain": "wikipedia.org / wantedly.com / noren-showcase.jp", "title": "小山唯香 (Yuika Koyama / KAKE) — HOSHIMACHI SUISEI ARENA TOUR 2026 'Once Upon a Stellar' Art Director", "checked_date": "2026-12-24", "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9LVM-pnGMe5H-AOcXCTG17LgdNEEKrbMfjrUziJDmxuXKAWnw9EyO8xFU27BZylMb3cl2cQMchju9_s_roEFM1EPAC-cUTkpUIyMN942Hpra0mw3n4bCJRexustJ1Ilc9gmzEbiG3O4uhdQifmONjyGcRZRfIgNBsDao5YVn3_9ZUkFpw_5BRPA=="},
+    {"id": "F16", "domain": "studio-atmos.jp", "title": "Studio Atmos（代表：新井佳奈 / Arai Kana）公式実績（ReGLOSS Midsummer Citrus、ブルーロック、ざつ旅、FGO 10周年）", "checked_date": "2026-12-24", "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEkEU9Rt8W7bQMjVlppwxzRQHl6B6e1lPQigrirKDilHeFnW-TAvYN2FIoUPekXf4fFGnDaRu7zxdELaFduXfuuzQkw3KkLfmPJjevGCg=="},
+    {"id": "F17", "domain": "graph77.com", "title": "STUDIO GRAPH77（FLAGSHIP LINE 設立アニメーションスタジオ）公式実績", "checked_date": "2026-12-24", "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGcQiN0GngcywmjWKcO2oDwPoe4ZwLGcxQaT4svrg1dlsiXH7qcjWe98aAk7jlQk20VkTtooFmdBEE44CwIsugF1h_Q4bJaB-3riujkDEZOCfhDKGZWonvZ_DueRqXNhifmJDGh"},
+    {"id": "F18", "domain": "coloso.jp / tamabi.ac.jp", "title": "go-shu 公式プロフィール・Coloso Blender×2D講座・多摩美術大学卒業制作『Defonima』", "checked_date": "2026-12-24", "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrRhADgedowSxbhlw28UMLjO9AhlFCv6Evdmt18ktPC745oNj0VbVAIz9ixVkYGDP0fscZoM7MWxTYaLIDI3jo74GsqaAD4rbkNKk8mb2RH-cUh9Guc0nUh-UeaTSOS46FevRDtEp_qA=="},
+    {"id": "F19", "domain": "keyframe-staff-list.com / bangumi.tv / andraft.com", "title": "アニメーター実績アーカイブ（huamichiki、gashika、神多洋 / kanda you、higoAraki、Seikatsuon、NENU）", "checked_date": "2026-12-24", "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHTUdqXKbKb67CMrY8lliWlqvCoYpzwXQIg8HatoHuero1M8rEbzL4526L0oz3yu0z4D1IVdiinUICjE7vtrzHkdqbIhPGyjssfdQlYT3N7Q63DudVEPP6yJ1XoykGfo6gGy2UT0nN4zGGaa1q"},
+    {"id": "F20", "domain": "turn-around.jp / youtube.com", "title": "酒向彩香（Ayaka Sakoh）東北芸術工科大学日本画コース経歴＆『藍の約束』背景クレジット", "checked_date": "2026-12-24", "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGuz8V2sFQaN-pyX7-J3tpEGbSznvfLfH-Kk1HeKJshSnNDRISXcaPRexEVV6AI3PIsAOtoTe1VY3A8FdpoEh7Fluy01zKm9fh_F5SpV2Pk2lBhnbnh8EhNHt9VRr0W"},
+    {"id": "F21", "domain": "realsound.jp", "title": "Real Sound — TAKU INOUE インタビュー（永山ひろなお弦編曲「複雑怪奇」＆生弦「トメハネ」波形処理）", "checked_date": "2026-12-24", "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0DBjxBTr7i0Mfb41pF2Sw7AM0ZYSS1TdDgvFezTXgM703q_GDj-UOI6Tm49VG5BPSB6QGzt1aqO1DZ2c6mDK39-zOTQWEIwfcTfbRAl6_1uwj39Fz8K9QxZxme-A8DcNEcHKTlipZ8Q=="},
+    {"id": "F22", "domain": "natalie.mu / denfaminicogamer.jp", "title": "音楽ナタリー Orangestar『Petals / 花筏』インタビュー（2026.05）＆『ray 超かぐや姫！Version』（2026）TAKU INOUE×永山ひろなおクレジット", "checked_date": "2026-12-24", "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFivses6ohMh-gtSDXg-uZYQ_f1nddevZPZic5OmZRw8nWM7BsSXxB91fqye2Gk8EMpfnrHf5Ku0TtdJVpRnlskhQ-4MtOwOd-KdxmaB-pr8SQH33L7n0by1NAIWJ7RAVXEZ31T-g=="},
+    {"id": "F23", "domain": "natalie.mu / barks.jp / ototoy.jp / thefirsttimes.jp", "title": "星街すいせい『だって僕は』特集インタビュー＆リリース報道・THE FIRST TAKE 第736回記事（2026年12月）", "checked_date": "2026-12-24", "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGF6NQgTxb1IGHXPZrczdT_COH8fIhwKlQI1RZb22mkYlknoSA7rP1Cv4dOh-YTdoUtQigHAgDjrhq6i18PlQMLfr7dooS_4UqYwdQku3ECsxgwKn9BGonUgul99q-4VZ4JzLi0PAQlxKPcGenKYg=="},
+    {"id": "F24", "domain": "nerd-creation.com / cover-corp.com / tech.ac.jp / gamebiz.jp / pics.tokyo", "title": "株式会社NERD（CEO 髙橋政記・COO/CD 大澤創太）Studio STELLAR 運営・カバー株式会社出資協業＆『ビビデバ』/ MGO『Hyper Vip』実績", "checked_date": "2026-12-24", "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1W3i7cy6GV2raFJjIB_1FKYBYsC6fkWI8rBCn4BZAqUZzajbJ9uMabxegLlrI72RfTgSGIb9L5bn-GS4Zaawkj93ECVqB1vdoOAVlFLfsHA=="},
+    {"id": "F25", "domain": "vgmdb.net / usen.com / seiko.co.jp", "title": "斎藤凜太郎（Rintaro Saito）トランペット奏者プロフィール（国立音楽大学 / Newtide Jazz Orchestra / スタジオ実績）", "checked_date": "2026-12-24", "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFN4_1l30hqOqC8X6P2TN37PTE9f_Othlw7opB3nT7TVwKm5TRaTw5UNEP69PwDyGSUVR4rJVrCcZuj4g-YTlCPV1g9DicLirrVtebt2xUkzoXoaMs="},
+    {"id": "F26", "domain": "aobadaistudio.co.jp / toki.work / tsubasayamazaki.jp", "title": "青葉台スタジオ（Minori Ishikawa / 石川実乃里）・土岐彩香（元青葉台スタジオ / BLOCKPARTY LLC.）・山崎翼（Flugel Mastering）アーカイブ", "checked_date": "2026-12-24", "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnQSys-H4ZdrRqeySQW39-Wp3q_mdirs4EuKr2Sw9p7tKZyEQdWo5wzuAHHhik1Cq0RNQ-bKzys2YcSv7x5zdBljvQMY1ospytu196IPU="}
+  ]
+}
