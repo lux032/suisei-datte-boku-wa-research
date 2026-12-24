@@ -973,6 +973,42 @@
                 </tr>`).join("")}</tbody>
             </table>
           </div>`;
+      } else if (tab === "credits") {
+        const creditRows = [
+          ["Main Coordinator（主控编排与交付）", "gemini-4-neon-xhigh", "全案拆解、隐藏副音声提取、18 子智能体调度、总报告/终章长文撰稿、v2.0 网站开发与发布", "198 轮 / 341 工具", "新输入 1,888,722 · 缓存 46,776,640 · 输出 402,003（计 49,067,365）", "活跃 117.0 min"],
+          ["Phase I · 6 组 /swarm 并行实验室", "gemini-4-neon-xhigh × 6", "acoustics / cinematography / narrative / philology / biography / sync_reviewer 六组基线实证", "317 轮 / 840 工具", "新输入 2,731,513 · 缓存 52,769,009 · 输出 802,867（计 56,303,389）", "并行累计 221.4 min"],
+          ["Group A · 逐帧视觉考古", "gemini-4-neon-xhigh", "5,769 帧 4K 考古、145 张无损裁切、02:20 幽灵残影、P04 英文信、手机 -2:39 数学证伪", "35 轮 / 139 工具", "新输入 391,589 · 缓存 6,037,307 · 输出 166,815（计 6,595,711）", "28.4 min"],
+          ["Group B · 终场软木板专项", "gemini-4-neon-xhigh", "33 对象亚像素测绘、P16 压底配准 (NCC=0.7658)、5 环向心塌缩、P14 去 HUD 重绘", "35 轮 / 99 工具", "新输入 321,718 · 缓存 5,616,235 · 输出 161,788（计 6,099,741）", "26.6 min"],
+          ["Group C · 个人史日文考古", "gemini-4-neon-xhigh", "39 条核验日文一手原话、INNK/友人A/JTB 访谈与 6 项年表实物纠偏", "22 轮 / 129 工具", "新输入 436,066 · 缓存 5,124,262 · 输出 120,473（计 5,680,801）", "16.0 min"],
+          ["Group D · 八年音乐互文", "gemini-4-neon-xhigh", "32 曲 × 23 意象星图、Stellar Stellar × 綺麗事 × だって僕は 辩证三角", "24 轮 / 89 工具", "新输入 346,496 · 缓存 4,733,756 · 输出 120,180（计 5,200,432）", "活跃 9.7 min"],
+          ["Group E · 日语文学精读", "gemini-4-neon-xhigh", "42 单元显微镜语法/表記/实听音拍精注（ほほを、6 拍迷っている、のに→けど）", "22 轮 / 65 工具", "新输入 362,585 · 缓存 1,999,909 · 输出 118,709（计 2,481,203）", "活跃 14.9 min"],
+          ["Group F · 导演与主创剥离", "gemini-4-neon-xhigh", "涌元/syo5/NERD 七人班底与青叶台 11 乐手档案考证、十项署名勘误", "24 轮 / 104 工具", "新输入 275,432 · 缓存 3,084,990 · 输出 133,099（计 3,493,521）", "18.0 min"],
+          ["Group G · 声乐微声学", "gemini-4-neon-xhigh", "24-bit 全 42 句 DSP、重定位真声 F5/F♯5 甩音、反证 C5 F1:2f0 与克制法则", "35 轮 / 61 工具", "新输入 543,645 · 缓存 5,834,903 · 输出 145,051（计 6,523,599）", "31.3 min"],
+          ["Group H · 心理叙事与时间", "gemini-4-neon-xhigh", "螺旋羊皮纸时间本体论、6 重时间层、无摄影师快照与 8 大互竞模型", "14 轮 / 58 工具", "新输入 159,324 · 缓存 1,649,801 · 输出 87,588（计 1,896,713）", "活跃 7.7 min"],
+          ["Group I · 全球社群考古", "gemini-4-neon-xhigh", "1,180 净评 + 22 篇 note + 507 楼 5ch 深挖，首个捕捉隐藏官方副音声线索", "39 轮 / 259 工具", "新输入 611,482 · 缓存 8,194,693 · 输出 143,202（计 8,949,377）", "23.0 min"],
+          ["Group X · X/Twitter 考古", "grok-4.7 (High, Cursor CLI)", "逐条核验 78 条带 Status ID 主创/官方一手推文、镜头级分工与睡衣周边实物对照", "1 长程会话 / 79 工具", "未由 Cursor CLI 日志导出（严守零估算原则，不编造）", "16.6 min"],
+          ["Group K · 官方副音声破译", "gemini-4-neon-xhigh", "双轮盲听逐字转录 YouTube 251-0 官方副音声 36 段口述史，锁定 9 项 S 级实锤", "24 轮 / 35 工具", "新输入 167,183 · 缓存 786,870 · 输出 52,539（计 1,006,592）", "13.5 min"],
+          ["Group J · 两轮反方对抗终审", "gemini-4-neon-xhigh", "推翻 12.5:1 编解码伪影与 10 项站点缺陷；跨 11 组复测与公开自我纠错，锁定 24 基石与 21 勘误", "39 轮 / 174 工具", "新输入 1,003,637 · 缓存 7,965,861 · 输出 205,544（计 9,175,042）", "活跃 33.8 min"]
+        ];
+        contentEl.innerHTML = `
+          <div class="archive-table-wrap">
+            <table class="archive-table">
+              <thead><tr><th>署名角色</th><th>模型</th><th>承担工作</th><th>轮次 / 工具</th><th>日志实测 Token 计量</th><th>活跃耗时</th></tr></thead>
+              <tbody>${creditRows.map((r) => `
+                <tr>
+                  <td><strong>${esc(r[0])}</strong></td>
+                  <td class="mono" style="white-space:nowrap;">${esc(r[1])}</td>
+                  <td>${esc(r[2])}</td>
+                  <td class="mono" style="white-space:nowrap;">${esc(r[3])}</td>
+                  <td class="mono" style="font-size:0.78rem;">${esc(r[4])}</td>
+                  <td class="mono" style="white-space:nowrap;">${esc(r[5])}</td>
+                </tr>`).join("")}</tbody>
+            </table>
+          </div>
+          <div class="commentary-boundary-note">
+            <strong>全案算力与人类署名总计（2026-12-24 实测）：</strong>人类发起、数据授权与总审阅：<strong>@lux032</strong> · Phase II 研究蓝图设计：<strong>Astra</strong>。<br>
+            AI 共调度 <strong>19 个智能体</strong>（18 × <code>gemini-4-neon-xhigh</code> + 1 × <code>grok-4.7</code>），工具调用 <strong>2,472 次</strong>；Antigravity 18 实例精确总吞吐 <strong>162,473,486 tokens</strong>（非缓存新输入 <code>9,239,392</code> + 缓存读取 <code>150,574,236</code> + 生成输出 <code>2,659,858</code>；不含缓存净计 <code>11,899,250</code>）。有效活跃挂钟耗时约 <strong>2 小时 55 分钟</strong>（Phase I 1h32m + Phase II 1h18m + 发布 4.5m），等效并行累计单核研究工时 <strong>577.9 agent-min（约 9 小时 38 分钟）</strong>。
+          </div>`;
       } else {
         contentEl.innerHTML = `
           <div class="archive-table-wrap">
