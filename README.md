@@ -33,8 +33,8 @@
   - [终章文学长评（FINALE_当那颗星终于等到了天亮.md）](reports/FINALE_当那颗星终于等到了天亮.md)
   - [反方终审裁决报告（group_J_final_adversarial_review.md）](reports/group_J_final_adversarial_review.md)
   - [官方隐藏副音声口述史（group_K_official_audio_commentary.md）](reports/group_K_official_audio_commentary.md)
-  - 独立分册：`group_A` 至 `group_I`、`group_X`（X/Twitter 78 帖核验）及 `00_PHASE1_INVENTORY_AND_GAPS.md`
-- [`data/`](data/)：经核验的结构化 JSON 研究数据集（含 `group_J_audit_verdicts.json`、`group_B_corkboard_layout.json`、`group_D_motif_matrix.json`、`group_E_linguistic_annotations.json`、`group_G_micro_acoustics.json`、`group_K_commentary_transcript.json` 等）
+  - 独立分册：`group_A` 至 `group_I`、`group_X`（首轮 78 帖）＋ [`group_X2_grok_cli_supplement.md`](reports/group_X2_grok_cli_supplement.md)（原生 Grok CLI 补全 +110 帖，合并 188 条核验推文）及 `00_PHASE1_INVENTORY_AND_GAPS.md`
+- [`data/`](data/)：经核验的结构化 JSON 研究数据集（含 `group_J_audit_verdicts.json`、`group_B_corkboard_layout.json`、`group_D_motif_matrix.json`、`group_E_linguistic_annotations.json`、`group_G_micro_acoustics.json`、`group_K_commentary_transcript.json`、`group_X2_grok_cli_supplement.json` 等）
 
 ---
 
@@ -43,9 +43,10 @@
 本项目采用**人类主导选题与把关 × 多模型并行独立科研 × 反方对抗终审**的协作范式（详见完整逐智能体计量账本 [**CREDITS.md**](CREDITS.md)）：
 
 - **人类发起与策划**：**@lux032**（项目发起、4K 真源与 YouTube Cookie 授权、方向审阅与发布）· **Astra**（Phase II 十组研究蓝图与证据分级框架设计）
-- **AI 多智能体规模**：共调度 **19 个 AI 智能体实例**，累计工具调用 **`2,472` 次**，全项目有效活跃挂钟耗时 **约 2 小时 55 分钟**（Phase I 约 1h32m + Phase II 约 1h18m + 开源发布 4.5m），等效并行累计单核研究工时 **`577.9` agent-min（约 9 小时 38 分钟）**。
+- **AI 多智能体规模**：共调度 **24 个 AI 实例**（Phase I/II 19 实例 + Group X-2 原生 Grok CLI 5 实例），累计工具调用 **`2,526+` 次**，全项目有效活跃挂钟耗时 **约 3 小时 15 分钟**，等效并行累计单核研究工时 **`608.2` agent-min（约 10 小时 08 分钟）**。
   - **Gemini Neon (`gemini-4-neon-xhigh`，Antigravity，18 个实例)**：承担主控编排、Phase I 6 组 `/swarm` 协同、Phase II 11 个独立研究组（A–I / 突发 K 组官方副音声破译 / J 组两轮反方终审）、总报告、终章长文《当那颗星终于等到了天亮》与数字纪念馆 v2.0 工程交付。本地会话日志精确计量：**规划推理 `828` 轮**，**工具调用 `2,393` 次**，**非缓存新输入 `9,239,392` tokens** + **上下文缓存读取 `150,574,236` tokens** + **生成输出 `2,659,858` tokens** = **全量吞吐 `162,473,486` tokens**（不含缓存复用净计 `11,899,250` tokens）。
-  - **Grok 4.7 (`grok-4.7` @ High effort，Cursor CLI，1 个实例)**：承担 Group X 专项 X / Twitter 考古，耗时 **`16.6` 分钟**（`07:37–07:53 UTC`），工具调用 **`79` 次**，逐条核验 78 条带 Status ID 的主创/官方一手推文与睡衣周边实物（Token 计量未由 Cursor CLI 日志公开导出，不予估算）。
+  - **Grok 4.7 (`grok-4.7` @ High effort，Cursor CLI，1 个实例)**：承担 Group X v1 专项 X / Twitter 考古，耗时 **`16.6` 分钟**（`07:37–07:53 UTC`），工具调用 **`79` 次**，逐条核验 78 条带 Status ID 的主创/官方一手推文与睡衣周边实物（Token 计量未由 Cursor CLI 日志公开导出，不予估算）。
+  - **Grok 4.7 (`grok-4.7-build` @ High effort，本机原生 `grok` CLI 1.0.116，5 个实例)**：承担 Group X-2 四路并行原生 X 搜索补全（`x_keyword_search` / `x_thread_fetch`），4 路并行挂钟 **`9 分 29 秒`**（累计 `30.3` agent-min），模型调用 `45` 轮 / 本地工具 `54` 次，实测总吞吐 **`8,346,317` tokens**（非缓存新输入 `1,090,506` + 缓存读取 `7,070,976` + 生成输出 `184,835` [含推理 `96,848`]；不含缓存净计 `1,275,341`），去重净新增 **110 条** 带 Status ID 推文（合并达 **188 条**）。
 
 ---
 

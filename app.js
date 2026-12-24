@@ -986,7 +986,8 @@
           ["Group G · 声乐微声学", "gemini-4-neon-xhigh", "24-bit 全 42 句 DSP、重定位真声 F5/F♯5 甩音、反证 C5 F1:2f0 与克制法则", "35 轮 / 61 工具", "新输入 543,645 · 缓存 5,834,903 · 输出 145,051（计 6,523,599）", "31.3 min"],
           ["Group H · 心理叙事与时间", "gemini-4-neon-xhigh", "螺旋羊皮纸时间本体论、6 重时间层、无摄影师快照与 8 大互竞模型", "14 轮 / 58 工具", "新输入 159,324 · 缓存 1,649,801 · 输出 87,588（计 1,896,713）", "活跃 7.7 min"],
           ["Group I · 全球社群考古", "gemini-4-neon-xhigh", "1,180 净评 + 22 篇 note + 507 楼 5ch 深挖，首个捕捉隐藏官方副音声线索", "39 轮 / 259 工具", "新输入 611,482 · 缓存 8,194,693 · 输出 143,202（计 8,949,377）", "23.0 min"],
-          ["Group X · X/Twitter 考古", "grok-4.7 (High, Cursor CLI)", "逐条核验 78 条带 Status ID 主创/官方一手推文、镜头级分工与睡衣周边实物对照", "1 长程会话 / 79 工具", "未由 Cursor CLI 日志导出（严守零估算原则，不编造）", "16.6 min"],
+          ["Group X · X/Twitter 考古 (v1)", "grok-4.7 (High, Cursor CLI)", "逐条核验 78 条带 Status ID 主创/官方一手推文、镜头级分工与睡衣周边实物对照", "1 长程会话 / 79 工具", "未由 Cursor CLI 日志导出（严守零估算原则，不编造）", "16.6 min"],
+          ["Group X-2 · 原生 Grok CLI 补全", "grok-4.7-build (High, 原生 grok CLI × 5)", "原生 x_keyword_search/x_thread_fetch 四路并行净增 110 条带 ID 推文（合并 188 条）：2018–2026 历史原推、副号感怀、实录弦乐与 TFT #736 四人证言、日语老粉冷门考据全网普查", "45 模型轮 / 54 本地工具", "新输入 1,090,506 · 缓存 7,070,976 · 输出 184,835（含推理 96,848；计 8,346,317）", "并行 9.5m / 累计 30.3 min"],
           ["Group K · 官方副音声破译", "gemini-4-neon-xhigh", "双轮盲听逐字转录 YouTube 251-0 官方副音声 36 段口述史，锁定 9 项 S 级实锤", "24 轮 / 35 工具", "新输入 167,183 · 缓存 786,870 · 输出 52,539（计 1,006,592）", "13.5 min"],
           ["Group J · 两轮反方对抗终审", "gemini-4-neon-xhigh", "推翻 12.5:1 编解码伪影与 10 项站点缺陷；跨 11 组复测与公开自我纠错，锁定 24 基石与 21 勘误", "39 轮 / 174 工具", "新输入 1,003,637 · 缓存 7,965,861 · 输出 205,544（计 9,175,042）", "活跃 33.8 min"]
         ];
@@ -1007,7 +1008,7 @@
           </div>
           <div class="commentary-boundary-note">
             <strong>全案算力与人类署名总计（2026-12-24 实测）：</strong>人类发起、数据授权与总审阅：<strong>@lux032</strong> · Phase II 研究蓝图设计：<strong>Astra</strong>。<br>
-            AI 共调度 <strong>19 个智能体</strong>（18 × <code>gemini-4-neon-xhigh</code> + 1 × <code>grok-4.7</code>），工具调用 <strong>2,472 次</strong>；Antigravity 18 实例精确总吞吐 <strong>162,473,486 tokens</strong>（非缓存新输入 <code>9,239,392</code> + 缓存读取 <code>150,574,236</code> + 生成输出 <code>2,659,858</code>；不含缓存净计 <code>11,899,250</code>）。有效活跃挂钟耗时约 <strong>2 小时 55 分钟</strong>（Phase I 1h32m + Phase II 1h18m + 发布 4.5m），等效并行累计单核研究工时 <strong>577.9 agent-min（约 9 小时 38 分钟）</strong>。
+            AI 共调度 <strong>24 个实例</strong>（18 × <code>gemini-4-neon-xhigh</code> + 1 × Cursor <code>grok-4.7</code> + 5 × 原生 <code>grok</code> CLI <code>grok-4.7-build</code>），工具调用 <strong>2,526+ 次</strong>；日志实测总吞吐 <strong>170,819,803+ tokens</strong>（Gemini Neon <code>162,473,486</code> + 原生 Grok CLI <code>8,346,317</code>；不含缓存净计 <code>13,174,591+</code>）。有效活跃挂钟耗时约 <strong>3 小时 15 分钟</strong>，等效并行累计单核研究工时 <strong>608.2 agent-min（约 10 小时 08 分钟）</strong>。
           </div>`;
       } else {
         contentEl.innerHTML = `
